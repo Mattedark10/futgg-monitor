@@ -1,5 +1,83 @@
 [
   {
+    "name": "Güler",
+    "rating": 85,
+    "position": "CAM",
+    "rarity": "Star Performer",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117704821.8f2d3c787d466cde894acc2ffcb6fd74dc44d00db7776c4cbcc3d8a58162768d.webp",
+    "url": "https://www.fut.gg/players/264309-arda-guler/27-117704821/",
+    "eaId": 117704821,
+    "slug": "27-117704821",
+    "price": null
+  },
+  {
+    "name": "Nico Williams",
+    "rating": 87,
+    "position": "LW",
+    "rarity": "Thunderstruck",
+    "club": "Athletic Club",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67365380.6fd9b156470e89be1b862bed1cadf9071dd5ea76966f02ec28bf6d1ec88e61a3.webp",
+    "url": "https://www.fut.gg/players/256516-nico-williams/27-67365380/",
+    "eaId": 67365380,
+    "slug": "27-67365380",
+    "price": null
+  },
+  {
+    "name": "Lahm",
+    "rating": 90,
+    "position": "RB",
+    "rarity": "Thunderstruck ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84008019.97a6071702d943408c0cb4f3aa4dbd40bcd72a437f0039418f465dfba36b43f2.webp",
+    "url": "https://www.fut.gg/players/121939-philipp-lahm/27-84008019/",
+    "eaId": 84008019,
+    "slug": "27-84008019",
+    "price": 394395
+  },
+  {
+    "name": "Gordon",
+    "rating": 87,
+    "position": "LW",
+    "rarity": "Star Performer",
+    "club": "FC Barcelona",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84129044.8f436cac75c10a41d472059ab30a472a99015b633da615bdf57022cca914b84b.webp",
+    "url": "https://www.fut.gg/players/242964-anthony-gordon/27-84129044/",
+    "eaId": 84129044,
+    "slug": "27-84129044",
+    "price": 338000
+  },
+  {
+    "name": "Isak",
+    "rating": 89,
+    "position": "ST",
+    "rarity": "Star Performer",
+    "club": "Liverpool",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84119811.9a2a164f04ca3ed073dd90602adb8e4464bda92d7737a46c588541e13a6ba430.webp",
+    "url": "https://www.fut.gg/players/233731-alexander-isak/27-84119811/",
+    "eaId": 84119811,
+    "slug": "27-84119811",
+    "price": 600000
+  },
+  {
+    "name": "Hutchinson",
+    "rating": 86,
+    "position": "RM",
+    "rarity": "Star Performer",
+    "club": "Milano FC",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67369009.7aa570b8fd7eef98bb253d3ba1b180a45d42c1723ac6746d718b25aa8ce99913.webp",
+    "url": "https://www.fut.gg/players/260145-omari-hutchinson/27-67369009/",
+    "eaId": 67369009,
+    "slug": "27-67369009",
+    "price": null
+  },
+  {
     "name": "Cherki",
     "rating": 88,
     "position": "CAM",
@@ -10,19 +88,6 @@
     "url": "https://www.fut.gg/players/251570-rayan-cherki/27-50583218/",
     "eaId": 50583218,
     "slug": "27-50583218",
-    "price": null
-  },
-  {
-    "name": "Irankunda",
-    "rating": 86,
-    "position": "RM",
-    "rarity": "Thunderstruck",
-    "club": "Sporting CP",
-    "league": "Liga Portugal",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50597893.97b1c5ebdd0a41d277787892b6e6180e7e87617fd284060bc1a80a72e933aacd.webp",
-    "url": "https://www.fut.gg/players/266245-nestory-irankunda/27-50597893/",
-    "eaId": 50597893,
-    "slug": "27-50597893",
     "price": null
   },
   {
@@ -49,7 +114,20 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 309000
+    "price": 325000
+  },
+  {
+    "name": "Mazurek",
+    "rating": 85,
+    "position": "CDM",
+    "rarity": "Star Performer",
+    "club": "RB Salzburg",
+    "league": "Österreichische Fußball-Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50409024.095bddc26950d5dd4a0875990a7b7dafde6f39344794735dec6ee70664a6bbb0.webp",
+    "url": "https://www.fut.gg/players/77376-bartosz-mazurek/27-50409024/",
+    "eaId": 50409024,
+    "slug": "27-50409024",
+    "price": null
   },
   {
     "name": "Salah",
@@ -75,7 +153,7 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 750000
+    "price": 740000
   },
   {
     "name": "Hasegawa",
@@ -88,6 +166,19 @@
     "url": "https://www.fut.gg/players/245830-yui-hasegawa/27-50577478/",
     "eaId": 50577478,
     "slug": "27-50577478",
+    "price": null
+  },
+  {
+    "name": "Cucho Hernández",
+    "rating": 85,
+    "position": "ST",
+    "rarity": "Star Performer",
+    "club": "Real Betis",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50568682.ede3772f88dc50e56f6068a20ff29a59d1786bed36a32fa30050b1ad1ec13657.webp",
+    "url": "https://www.fut.gg/players/237034-cucho-hernandez/27-50568682/",
+    "eaId": 50568682,
+    "slug": "27-50568682",
     "price": null
   },
   {
@@ -114,7 +205,7 @@
     "url": "https://www.fut.gg/players/238443-laurent-blanc/27-84124523/",
     "eaId": 84124523,
     "slug": "27-84124523",
-    "price": 300000
+    "price": 310000
   },
   {
     "name": "Estêvão",
@@ -127,6 +218,19 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
+    "price": null
+  },
+  {
+    "name": "Kika Nazareth",
+    "rating": 86,
+    "position": "CM",
+    "rarity": "Destined for Glory",
+    "club": "FC Barcelona",
+    "league": "Liga F",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50593503.7bf75e9c644c29bc7e5f8a20503c733e20230f421e209cef07cbd4aab0c1f55e.webp",
+    "url": "https://www.fut.gg/players/261855-kika-nazareth/27-50593503/",
+    "eaId": 50593503,
+    "slug": "27-50593503",
     "price": null
   },
   {
@@ -143,32 +247,6 @@
     "price": null
   },
   {
-    "name": "van Dijk",
-    "rating": 90,
-    "position": "CB",
-    "rarity": "Thunderstruck",
-    "club": "Liverpool",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50535024.e6e019dbcf9291ef8b1e28f68ea9a7a73ba6c827142b7a146214884022565992.webp",
-    "url": "https://www.fut.gg/players/203376-virgil-van-dijk/27-50535024/",
-    "eaId": 50535024,
-    "slug": "27-50535024",
-    "price": 440000
-  },
-  {
-    "name": "Mateo",
-    "rating": 88,
-    "position": "ST",
-    "rarity": "Thunderstruck",
-    "club": "Paris FC",
-    "league": "Arkema Première Ligue",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50577345.e70aa96adbd7a877820b50a4c219736b4cbdfdabff30bfcb8dbebfdac52a678e.webp",
-    "url": "https://www.fut.gg/players/245697-clara-mateo/27-50577345/",
-    "eaId": 50577345,
-    "slug": "27-50577345",
-    "price": null
-  },
-  {
     "name": "Vitinha",
     "rating": 92,
     "position": "CM",
@@ -179,84 +257,6 @@
     "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
     "eaId": 50586901,
     "slug": "27-50586901",
-    "price": 1065000
-  },
-  {
-    "name": "James",
-    "rating": 87,
-    "position": "RB",
-    "rarity": "Thunderstruck",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50569722.b0bbd8c1c1747ab1bb7c0d28a7dc53a2b49051a6dc0ec0adba3d5fdb9adfe683.webp",
-    "url": "https://www.fut.gg/players/238074-reece-james/27-50569722/",
-    "eaId": 50569722,
-    "slug": "27-50569722",
-    "price": null
-  },
-  {
-    "name": "Ronaldo",
-    "rating": 95,
-    "position": "ST",
-    "rarity": "Thunderstruck ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83923656.efdc342615f2b6da5d962d718637ad619f71a59e6e2c13edab2bc385fae0cad4.webp",
-    "url": "https://www.fut.gg/players/37576-ronaldo/27-83923656/",
-    "eaId": 83923656,
-    "slug": "27-83923656",
-    "price": null
-  },
-  {
-    "name": "Sawa",
-    "rating": 92,
-    "position": "CM",
-    "rarity": "Thunderstruck ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84113086.d9101ba2c39c88086fae3470a25f414ef234d8aa45d100fb516e92bde7d65792.webp",
-    "url": "https://www.fut.gg/players/227006-homare-sawa/27-84113086/",
-    "eaId": 84113086,
-    "slug": "27-84113086",
-    "price": 738000
-  },
-  {
-    "name": "Kika Nazareth",
-    "rating": 86,
-    "position": "CM",
-    "rarity": "Destined for Glory",
-    "club": "FC Barcelona",
-    "league": "Liga F",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50593503.7bf75e9c644c29bc7e5f8a20503c733e20230f421e209cef07cbd4aab0c1f55e.webp",
-    "url": "https://www.fut.gg/players/261855-kika-nazareth/27-50593503/",
-    "eaId": 50593503,
-    "slug": "27-50593503",
-    "price": null
-  },
-  {
-    "name": "Karchaoui",
-    "rating": 88,
-    "position": "RM",
-    "rarity": "UEFA Women's Champions League RTTK",
-    "club": "PSG",
-    "league": "Arkema Première Ligue",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50565310.3a41ea618415eddc24ab0987f2e8824e38b68c215d50a3575d01d45375a098a9.webp",
-    "url": "https://www.fut.gg/players/233662-sakina-karchaoui/27-50565310/",
-    "eaId": 50565310,
-    "slug": "27-50565310",
-    "price": null
-  },
-  {
-    "name": "Khusanov",
-    "rating": 89,
-    "position": "CB",
-    "rarity": "Thunderstruck",
-    "club": "Manchester City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50608679.a48c96151512c4ce2f92eff62ad8fb155618c1506d0946cb75712bb998182959.webp",
-    "url": "https://www.fut.gg/players/277031-abdukodir-khusanov/27-50608679/",
-    "eaId": 50608679,
-    "slug": "27-50608679",
-    "price": 295000
+    "price": 1186000
   }
 ]
