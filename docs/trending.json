@@ -39,6 +39,19 @@
     "price": null
   },
   {
+    "name": "de Jong",
+    "rating": 90,
+    "position": "CM",
+    "rarity": "Thunderstruck",
+    "club": "FC Barcelona",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.4720e3465db6ed17c8dd72dbbfc7fbaebb47fb3bd6800ff4b89407d178b88998.webp",
+    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
+    "eaId": 50560350,
+    "slug": "27-50560350",
+    "price": 309000
+  },
+  {
     "name": "Salah",
     "rating": 90,
     "position": "RM",
@@ -62,20 +75,20 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 723000
+    "price": 750000
   },
   {
-    "name": "de Jong",
-    "rating": 90,
-    "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.4720e3465db6ed17c8dd72dbbfc7fbaebb47fb3bd6800ff4b89407d178b88998.webp",
-    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
-    "eaId": 50560350,
-    "slug": "27-50560350",
-    "price": 290000
+    "name": "Hasegawa",
+    "rating": 89,
+    "position": "CDM",
+    "rarity": "UEFA Women's Champions League RTTK",
+    "club": "Manchester City",
+    "league": "Barclays Women’s Super League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50577478.ea5716e1b15453338398c27191943b9ac14d07d6c9543186a7b389533f83b992.webp",
+    "url": "https://www.fut.gg/players/245830-yui-hasegawa/27-50577478/",
+    "eaId": 50577478,
+    "slug": "27-50577478",
+    "price": null
   },
   {
     "name": "Alvarez",
@@ -101,33 +114,7 @@
     "url": "https://www.fut.gg/players/238443-laurent-blanc/27-84124523/",
     "eaId": 84124523,
     "slug": "27-84124523",
-    "price": 275000
-  },
-  {
-    "name": "Hasegawa",
-    "rating": 89,
-    "position": "CDM",
-    "rarity": "UEFA Women's Champions League RTTK",
-    "club": "Manchester City",
-    "league": "Barclays Women’s Super League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50577478.ea5716e1b15453338398c27191943b9ac14d07d6c9543186a7b389533f83b992.webp",
-    "url": "https://www.fut.gg/players/245830-yui-hasegawa/27-50577478/",
-    "eaId": 50577478,
-    "slug": "27-50577478",
-    "price": null
-  },
-  {
-    "name": "James",
-    "rating": 87,
-    "position": "RB",
-    "rarity": "Thunderstruck",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50569722.b0bbd8c1c1747ab1bb7c0d28a7dc53a2b49051a6dc0ec0adba3d5fdb9adfe683.webp",
-    "url": "https://www.fut.gg/players/238074-reece-james/27-50569722/",
-    "eaId": 50569722,
-    "slug": "27-50569722",
-    "price": null
+    "price": 300000
   },
   {
     "name": "Estêvão",
@@ -166,7 +153,7 @@
     "url": "https://www.fut.gg/players/203376-virgil-van-dijk/27-50535024/",
     "eaId": 50535024,
     "slug": "27-50535024",
-    "price": 405000
+    "price": 440000
   },
   {
     "name": "Mateo",
@@ -182,17 +169,30 @@
     "price": null
   },
   {
-    "name": "Baggio",
+    "name": "Vitinha",
     "rating": 92,
-    "position": "CAM",
-    "rarity": "Thunderstruck ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83887194.3215273dc52874273bd558c8d85a0f99d0bead2bb6f09575cfa134ed7a57edbf.webp",
-    "url": "https://www.fut.gg/players/1114-roberto-baggio/27-83887194/",
-    "eaId": 83887194,
-    "slug": "27-83887194",
-    "price": 306285
+    "position": "CM",
+    "rarity": "Thunderstruck",
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50586901.430ee83caf5e5d0f71cfc8dd900c5ee0a5c80786c3fbbc1f38dd0a0c2712cb14.webp",
+    "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
+    "eaId": 50586901,
+    "slug": "27-50586901",
+    "price": 1065000
+  },
+  {
+    "name": "James",
+    "rating": 87,
+    "position": "RB",
+    "rarity": "Thunderstruck",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50569722.b0bbd8c1c1747ab1bb7c0d28a7dc53a2b49051a6dc0ec0adba3d5fdb9adfe683.webp",
+    "url": "https://www.fut.gg/players/238074-reece-james/27-50569722/",
+    "eaId": 50569722,
+    "slug": "27-50569722",
+    "price": null
   },
   {
     "name": "Ronaldo",
@@ -208,29 +208,42 @@
     "price": null
   },
   {
-    "name": "Vitinha",
+    "name": "Sawa",
     "rating": 92,
     "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50586901.430ee83caf5e5d0f71cfc8dd900c5ee0a5c80786c3fbbc1f38dd0a0c2712cb14.webp",
-    "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
-    "eaId": 50586901,
-    "slug": "27-50586901",
-    "price": 985000
+    "rarity": "Thunderstruck ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84113086.d9101ba2c39c88086fae3470a25f414ef234d8aa45d100fb516e92bde7d65792.webp",
+    "url": "https://www.fut.gg/players/227006-homare-sawa/27-84113086/",
+    "eaId": 84113086,
+    "slug": "27-84113086",
+    "price": 738000
   },
   {
-    "name": "Kelly",
+    "name": "Kika Nazareth",
+    "rating": 86,
+    "position": "CM",
+    "rarity": "Destined for Glory",
+    "club": "FC Barcelona",
+    "league": "Liga F",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50593503.7bf75e9c644c29bc7e5f8a20503c733e20230f421e209cef07cbd4aab0c1f55e.webp",
+    "url": "https://www.fut.gg/players/261855-kika-nazareth/27-50593503/",
+    "eaId": 50593503,
+    "slug": "27-50593503",
+    "price": null
+  },
+  {
+    "name": "Karchaoui",
     "rating": 88,
     "position": "RM",
-    "rarity": "Flashback",
-    "club": "Arsenal",
-    "league": "Barclays Women’s Super League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50588649.778e84a7604c7b38f3649ba952235c706932aa06e8f02f6b60cea8026d2d823a.webp",
-    "url": "https://www.fut.gg/players/257001-chloe-kelly/27-50588649/",
-    "eaId": 50588649,
-    "slug": "27-50588649",
+    "rarity": "UEFA Women's Champions League RTTK",
+    "club": "PSG",
+    "league": "Arkema Première Ligue",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50565310.3a41ea618415eddc24ab0987f2e8824e38b68c215d50a3575d01d45375a098a9.webp",
+    "url": "https://www.fut.gg/players/233662-sakina-karchaoui/27-50565310/",
+    "eaId": 50565310,
+    "slug": "27-50565310",
     "price": null
   },
   {
@@ -244,19 +257,6 @@
     "url": "https://www.fut.gg/players/277031-abdukodir-khusanov/27-50608679/",
     "eaId": 50608679,
     "slug": "27-50608679",
-    "price": 288000
-  },
-  {
-    "name": "Sawa",
-    "rating": 92,
-    "position": "CM",
-    "rarity": "Thunderstruck ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84113086.d9101ba2c39c88086fae3470a25f414ef234d8aa45d100fb516e92bde7d65792.webp",
-    "url": "https://www.fut.gg/players/227006-homare-sawa/27-84113086/",
-    "eaId": 84113086,
-    "slug": "27-84113086",
-    "price": 698000
+    "price": 295000
   }
 ]
