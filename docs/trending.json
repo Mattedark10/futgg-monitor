@@ -62,7 +62,20 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 731000
+    "price": 723000
+  },
+  {
+    "name": "de Jong",
+    "rating": 90,
+    "position": "CM",
+    "rarity": "Thunderstruck",
+    "club": "FC Barcelona",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.4720e3465db6ed17c8dd72dbbfc7fbaebb47fb3bd6800ff4b89407d178b88998.webp",
+    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
+    "eaId": 50560350,
+    "slug": "27-50560350",
+    "price": 290000
   },
   {
     "name": "Alvarez",
@@ -78,19 +91,6 @@
     "price": null
   },
   {
-    "name": "de Jong",
-    "rating": 90,
-    "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.4720e3465db6ed17c8dd72dbbfc7fbaebb47fb3bd6800ff4b89407d178b88998.webp",
-    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
-    "eaId": 50560350,
-    "slug": "27-50560350",
-    "price": 316000
-  },
-  {
     "name": "Blanc",
     "rating": 90,
     "position": "CDM",
@@ -101,20 +101,7 @@
     "url": "https://www.fut.gg/players/238443-laurent-blanc/27-84124523/",
     "eaId": 84124523,
     "slug": "27-84124523",
-    "price": 310000
-  },
-  {
-    "name": "James",
-    "rating": 87,
-    "position": "RB",
-    "rarity": "Thunderstruck",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50569722.b0bbd8c1c1747ab1bb7c0d28a7dc53a2b49051a6dc0ec0adba3d5fdb9adfe683.webp",
-    "url": "https://www.fut.gg/players/238074-reece-james/27-50569722/",
-    "eaId": 50569722,
-    "slug": "27-50569722",
-    "price": null
+    "price": 275000
   },
   {
     "name": "Hasegawa",
@@ -127,6 +114,19 @@
     "url": "https://www.fut.gg/players/245830-yui-hasegawa/27-50577478/",
     "eaId": 50577478,
     "slug": "27-50577478",
+    "price": null
+  },
+  {
+    "name": "James",
+    "rating": 87,
+    "position": "RB",
+    "rarity": "Thunderstruck",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50569722.b0bbd8c1c1747ab1bb7c0d28a7dc53a2b49051a6dc0ec0adba3d5fdb9adfe683.webp",
+    "url": "https://www.fut.gg/players/238074-reece-james/27-50569722/",
+    "eaId": 50569722,
+    "slug": "27-50569722",
     "price": null
   },
   {
@@ -166,20 +166,7 @@
     "url": "https://www.fut.gg/players/203376-virgil-van-dijk/27-50535024/",
     "eaId": 50535024,
     "slug": "27-50535024",
-    "price": 433000
-  },
-  {
-    "name": "Baggio",
-    "rating": 92,
-    "position": "CAM",
-    "rarity": "Thunderstruck ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83887194.3215273dc52874273bd558c8d85a0f99d0bead2bb6f09575cfa134ed7a57edbf.webp",
-    "url": "https://www.fut.gg/players/1114-roberto-baggio/27-83887194/",
-    "eaId": 83887194,
-    "slug": "27-83887194",
-    "price": 311480
+    "price": 405000
   },
   {
     "name": "Mateo",
@@ -193,6 +180,19 @@
     "eaId": 50577345,
     "slug": "27-50577345",
     "price": null
+  },
+  {
+    "name": "Baggio",
+    "rating": 92,
+    "position": "CAM",
+    "rarity": "Thunderstruck ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83887194.3215273dc52874273bd558c8d85a0f99d0bead2bb6f09575cfa134ed7a57edbf.webp",
+    "url": "https://www.fut.gg/players/1114-roberto-baggio/27-83887194/",
+    "eaId": 83887194,
+    "slug": "27-83887194",
+    "price": 306285
   },
   {
     "name": "Ronaldo",
@@ -218,7 +218,7 @@
     "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
     "eaId": 50586901,
     "slug": "27-50586901",
-    "price": 1090000
+    "price": 985000
   },
   {
     "name": "Kelly",
@@ -244,7 +244,7 @@
     "url": "https://www.fut.gg/players/277031-abdukodir-khusanov/27-50608679/",
     "eaId": 50608679,
     "slug": "27-50608679",
-    "price": 335000
+    "price": 288000
   },
   {
     "name": "Sawa",
@@ -257,6 +257,6 @@
     "url": "https://www.fut.gg/players/227006-homare-sawa/27-84113086/",
     "eaId": 84113086,
     "slug": "27-84113086",
-    "price": 720000
+    "price": 698000
   }
 ]
