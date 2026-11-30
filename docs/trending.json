@@ -36,7 +36,7 @@
     "url": "https://www.fut.gg/players/121939-philipp-lahm/27-84008019/",
     "eaId": 84008019,
     "slug": "27-84008019",
-    "price": 394395
+    "price": 403255
   },
   {
     "name": "Gordon",
@@ -49,7 +49,7 @@
     "url": "https://www.fut.gg/players/242964-anthony-gordon/27-84129044/",
     "eaId": 84129044,
     "slug": "27-84129044",
-    "price": 338000
+    "price": 293000
   },
   {
     "name": "Isak",
@@ -78,6 +78,19 @@
     "price": null
   },
   {
+    "name": "Mazurek",
+    "rating": 85,
+    "position": "CDM",
+    "rarity": "Star Performer",
+    "club": "RB Salzburg",
+    "league": "Österreichische Fußball-Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50409024.095bddc26950d5dd4a0875990a7b7dafde6f39344794735dec6ee70664a6bbb0.webp",
+    "url": "https://www.fut.gg/players/77376-bartosz-mazurek/27-50409024/",
+    "eaId": 50409024,
+    "slug": "27-50409024",
+    "price": null
+  },
+  {
     "name": "Cherki",
     "rating": 88,
     "position": "CAM",
@@ -88,6 +101,19 @@
     "url": "https://www.fut.gg/players/251570-rayan-cherki/27-50583218/",
     "eaId": 50583218,
     "slug": "27-50583218",
+    "price": null
+  },
+  {
+    "name": "Cucho Hernández",
+    "rating": 85,
+    "position": "ST",
+    "rarity": "Star Performer",
+    "club": "Real Betis",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50568682.ede3772f88dc50e56f6068a20ff29a59d1786bed36a32fa30050b1ad1ec13657.webp",
+    "url": "https://www.fut.gg/players/237034-cucho-hernandez/27-50568682/",
+    "eaId": 50568682,
+    "slug": "27-50568682",
     "price": null
   },
   {
@@ -114,20 +140,7 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 325000
-  },
-  {
-    "name": "Mazurek",
-    "rating": 85,
-    "position": "CDM",
-    "rarity": "Star Performer",
-    "club": "RB Salzburg",
-    "league": "Österreichische Fußball-Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50409024.095bddc26950d5dd4a0875990a7b7dafde6f39344794735dec6ee70664a6bbb0.webp",
-    "url": "https://www.fut.gg/players/77376-bartosz-mazurek/27-50409024/",
-    "eaId": 50409024,
-    "slug": "27-50409024",
-    "price": null
+    "price": 319000
   },
   {
     "name": "Salah",
@@ -153,7 +166,7 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 740000
+    "price": 750000
   },
   {
     "name": "Hasegawa",
@@ -166,19 +179,6 @@
     "url": "https://www.fut.gg/players/245830-yui-hasegawa/27-50577478/",
     "eaId": 50577478,
     "slug": "27-50577478",
-    "price": null
-  },
-  {
-    "name": "Cucho Hernández",
-    "rating": 85,
-    "position": "ST",
-    "rarity": "Star Performer",
-    "club": "Real Betis",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50568682.ede3772f88dc50e56f6068a20ff29a59d1786bed36a32fa30050b1ad1ec13657.webp",
-    "url": "https://www.fut.gg/players/237034-cucho-hernandez/27-50568682/",
-    "eaId": 50568682,
-    "slug": "27-50568682",
     "price": null
   },
   {
@@ -205,7 +205,7 @@
     "url": "https://www.fut.gg/players/238443-laurent-blanc/27-84124523/",
     "eaId": 84124523,
     "slug": "27-84124523",
-    "price": 310000
+    "price": 289000
   },
   {
     "name": "Estêvão",
@@ -234,6 +234,19 @@
     "price": null
   },
   {
+    "name": "Vitinha",
+    "rating": 92,
+    "position": "CM",
+    "rarity": "Thunderstruck",
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50586901.430ee83caf5e5d0f71cfc8dd900c5ee0a5c80786c3fbbc1f38dd0a0c2712cb14.webp",
+    "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
+    "eaId": 50586901,
+    "slug": "27-50586901",
+    "price": 1130000
+  },
+  {
     "name": "Cha Bum Kun",
     "rating": 89,
     "position": "ST",
@@ -245,18 +258,5 @@
     "eaId": 84077288,
     "slug": "27-84077288",
     "price": null
-  },
-  {
-    "name": "Vitinha",
-    "rating": 92,
-    "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50586901.430ee83caf5e5d0f71cfc8dd900c5ee0a5c80786c3fbbc1f38dd0a0c2712cb14.webp",
-    "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
-    "eaId": 50586901,
-    "slug": "27-50586901",
-    "price": 1186000
   }
 ]
