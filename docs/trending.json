@@ -36,7 +36,7 @@
     "url": "https://www.fut.gg/players/121939-philipp-lahm/27-84008019/",
     "eaId": 84008019,
     "slug": "27-84008019",
-    "price": 403255
+    "price": 430230
   },
   {
     "name": "Gordon",
@@ -49,7 +49,7 @@
     "url": "https://www.fut.gg/players/242964-anthony-gordon/27-84129044/",
     "eaId": 84129044,
     "slug": "27-84129044",
-    "price": 293000
+    "price": null
   },
   {
     "name": "Isak",
@@ -62,7 +62,7 @@
     "url": "https://www.fut.gg/players/233731-alexander-isak/27-84119811/",
     "eaId": 84119811,
     "slug": "27-84119811",
-    "price": 600000
+    "price": 450000
   },
   {
     "name": "Hutchinson",
@@ -88,19 +88,6 @@
     "url": "https://www.fut.gg/players/77376-bartosz-mazurek/27-50409024/",
     "eaId": 50409024,
     "slug": "27-50409024",
-    "price": null
-  },
-  {
-    "name": "Cherki",
-    "rating": 88,
-    "position": "CAM",
-    "rarity": "Thunderstruck",
-    "club": "Manchester City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50583218.35d15f1e6c03066b773b1956f3e94e32f7208db57b19232ceaa700bc568c92dc.webp",
-    "url": "https://www.fut.gg/players/251570-rayan-cherki/27-50583218/",
-    "eaId": 50583218,
-    "slug": "27-50583218",
     "price": null
   },
   {
@@ -140,19 +127,19 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 319000
+    "price": 360000
   },
   {
-    "name": "Salah",
-    "rating": 90,
-    "position": "RM",
+    "name": "Cherki",
+    "rating": 88,
+    "position": "CAM",
     "rarity": "Thunderstruck",
-    "club": "Trabzonspor",
-    "league": "Trendyol Süper Lig",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100872627.95d1c50804284c32433479e47fd5cfa48c2c29344352ad2ef4e3c24628128e7f.webp",
-    "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
-    "eaId": 100872627,
-    "slug": "27-100872627",
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50583218.35d15f1e6c03066b773b1956f3e94e32f7208db57b19232ceaa700bc568c92dc.webp",
+    "url": "https://www.fut.gg/players/251570-rayan-cherki/27-50583218/",
+    "eaId": 50583218,
+    "slug": "27-50583218",
     "price": null
   },
   {
@@ -166,7 +153,20 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 750000
+    "price": 839000
+  },
+  {
+    "name": "Salah",
+    "rating": 90,
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Trabzonspor",
+    "league": "Trendyol Süper Lig",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100872627.95d1c50804284c32433479e47fd5cfa48c2c29344352ad2ef4e3c24628128e7f.webp",
+    "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
+    "eaId": 100872627,
+    "slug": "27-100872627",
+    "price": null
   },
   {
     "name": "Hasegawa",
@@ -195,19 +195,6 @@
     "price": null
   },
   {
-    "name": "Blanc",
-    "rating": 90,
-    "position": "CDM",
-    "rarity": "Thunderstruck ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84124523.bbdcc39872c75f4b9bde24330295931f70e49688775090864defc1941080489e.webp",
-    "url": "https://www.fut.gg/players/238443-laurent-blanc/27-84124523/",
-    "eaId": 84124523,
-    "slug": "27-84124523",
-    "price": 289000
-  },
-  {
     "name": "Estêvão",
     "rating": 89,
     "position": "RM",
@@ -234,6 +221,19 @@
     "price": null
   },
   {
+    "name": "Blanc",
+    "rating": 90,
+    "position": "CDM",
+    "rarity": "Thunderstruck ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84124523.bbdcc39872c75f4b9bde24330295931f70e49688775090864defc1941080489e.webp",
+    "url": "https://www.fut.gg/players/238443-laurent-blanc/27-84124523/",
+    "eaId": 84124523,
+    "slug": "27-84124523",
+    "price": null
+  },
+  {
     "name": "Vitinha",
     "rating": 92,
     "position": "CM",
@@ -244,19 +244,19 @@
     "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
     "eaId": 50586901,
     "slug": "27-50586901",
-    "price": 1130000
+    "price": 1157000
   },
   {
-    "name": "Cha Bum Kun",
-    "rating": 89,
-    "position": "ST",
-    "rarity": "Thunderstruck ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84077288.971ab70b592780400e4cd71bb56db8d2b3f5a3e09dd663a063f1cc4479ce059d.webp",
-    "url": "https://www.fut.gg/players/191208-cha-bum-kun/27-84077288/",
-    "eaId": 84077288,
-    "slug": "27-84077288",
+    "name": "Karchaoui",
+    "rating": 88,
+    "position": "RM",
+    "rarity": "UEFA Women's Champions League RTTK",
+    "club": "PSG",
+    "league": "Arkema Première Ligue",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50565310.3a41ea618415eddc24ab0987f2e8824e38b68c215d50a3575d01d45375a098a9.webp",
+    "url": "https://www.fut.gg/players/233662-sakina-karchaoui/27-50565310/",
+    "eaId": 50565310,
+    "slug": "27-50565310",
     "price": null
   }
 ]
