@@ -26,6 +26,19 @@
     "price": null
   },
   {
+    "name": "Sturridge",
+    "rating": 89,
+    "position": "ST",
+    "rarity": "PL Barclaysmen Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67280697.ebe0220ecba5a7240ff0f0d957dc4ee435a9937f007d56e5164f9b81de9bbc94.webp",
+    "url": "https://www.fut.gg/players/171833-daniel-sturridge/27-67280697/",
+    "eaId": 67280697,
+    "slug": "27-67280697",
+    "price": 505000
+  },
+  {
     "name": "Gilberto Silva",
     "rating": 86,
     "position": "CDM",
@@ -52,17 +65,17 @@
     "price": null
   },
   {
-    "name": "Sturridge",
-    "rating": 89,
-    "position": "ST",
+    "name": "Ramires",
+    "rating": 87,
+    "position": "CDM",
     "rarity": "PL Barclaysmen Hero",
     "club": "HERO",
     "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67280697.ebe0220ecba5a7240ff0f0d957dc4ee435a9937f007d56e5164f9b81de9bbc94.webp",
-    "url": "https://www.fut.gg/players/171833-daniel-sturridge/27-67280697/",
-    "eaId": 67280697,
-    "slug": "27-67280697",
-    "price": 565000
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84071023.08b900d263a6c54193dd30dafae8f8714d20b258d8db50d99c41df5ef4c1c67c.webp",
+    "url": "https://www.fut.gg/players/184943-ramires/27-84071023/",
+    "eaId": 84071023,
+    "slug": "27-84071023",
+    "price": 508000
   },
   {
     "name": "David Silva",
@@ -75,33 +88,7 @@
     "url": "https://www.fut.gg/players/168542-david-silva/27-67277406/",
     "eaId": 67277406,
     "slug": "27-67277406",
-    "price": 1430000
-  },
-  {
-    "name": "Ramires",
-    "rating": 87,
-    "position": "CDM",
-    "rarity": "PL Barclaysmen Hero",
-    "club": "HERO",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84071023.08b900d263a6c54193dd30dafae8f8714d20b258d8db50d99c41df5ef4c1c67c.webp",
-    "url": "https://www.fut.gg/players/184943-ramires/27-84071023/",
-    "eaId": 84071023,
-    "slug": "27-84071023",
-    "price": 495000
-  },
-  {
-    "name": "van der Vaart",
-    "rating": 86,
-    "position": "CAM",
-    "rarity": "Premier League Barclaysmen",
-    "club": "HERO",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83931654.ec74a986a687a13836a6d08b12476176ea605538c7db4ee0315e4cfdcd940b7e.webp",
-    "url": "https://www.fut.gg/players/45574-rafael-van-der-vaart/27-83931654/",
-    "eaId": 83931654,
-    "slug": "27-83931654",
-    "price": null
+    "price": 1440000
   },
   {
     "name": "Defoe",
@@ -127,7 +114,33 @@
     "url": "https://www.fut.gg/players/13743-steven-gerrard/27-83899823/",
     "eaId": 83899823,
     "slug": "27-83899823",
-    "price": 420000
+    "price": 440000
+  },
+  {
+    "name": "van der Vaart",
+    "rating": 88,
+    "position": "CAM",
+    "rarity": "PL Barclaysmen Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67154438.054b382e07ab0985ce4c0263bbfa923f2a9e53846ffafe688aff781fbbd46591.webp",
+    "url": "https://www.fut.gg/players/45574-rafael-van-der-vaart/27-67154438/",
+    "eaId": 67154438,
+    "slug": "27-67154438",
+    "price": null
+  },
+  {
+    "name": "van der Vaart",
+    "rating": 86,
+    "position": "CAM",
+    "rarity": "Premier League Barclaysmen",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83931654.ec74a986a687a13836a6d08b12476176ea605538c7db4ee0315e4cfdcd940b7e.webp",
+    "url": "https://www.fut.gg/players/45574-rafael-van-der-vaart/27-83931654/",
+    "eaId": 83931654,
+    "slug": "27-83931654",
+    "price": null
   },
   {
     "name": "Touré",
@@ -143,19 +156,6 @@
     "price": 660000
   },
   {
-    "name": "van der Vaart",
-    "rating": 88,
-    "position": "CAM",
-    "rarity": "PL Barclaysmen Hero",
-    "club": "HERO",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67154438.054b382e07ab0985ce4c0263bbfa923f2a9e53846ffafe688aff781fbbd46591.webp",
-    "url": "https://www.fut.gg/players/45574-rafael-van-der-vaart/27-67154438/",
-    "eaId": 67154438,
-    "slug": "27-67154438",
-    "price": 310000
-  },
-  {
     "name": "Henry",
     "rating": 92,
     "position": "ST",
@@ -166,7 +166,46 @@
     "url": "https://www.fut.gg/players/1625-thierry-henry/27-83887705/",
     "eaId": 83887705,
     "slug": "27-83887705",
-    "price": 5499000
+    "price": 5300000
+  },
+  {
+    "name": "King",
+    "rating": 87,
+    "position": "CB",
+    "rarity": "PL Barclaysmen Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83936832.b8f2745c35b1df164ed09c640c488375ed5cf5199bc4ca776f635d9211ea89d4.webp",
+    "url": "https://www.fut.gg/players/50752-ledley-king/27-83936832/",
+    "eaId": 83936832,
+    "slug": "27-83936832",
+    "price": null
+  },
+  {
+    "name": "Fernando Torres",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "PL Barclaysmen ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117489881.21d00f62e42ed98d2a04cade923dcc8deaec570b05d43d0500ee359cf5ca641e.webp",
+    "url": "https://www.fut.gg/players/49369-fernando-torres/27-117489881/",
+    "eaId": 117489881,
+    "slug": "27-117489881",
+    "price": 511000
+  },
+  {
+    "name": "Tévez",
+    "rating": 89,
+    "position": "ST",
+    "rarity": "PL Barclaysmen Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84161046.dbdf5b28cabef437bfc38ab7fc144800ab49a190adbd61e082341ace4dfbd01b.webp",
+    "url": "https://www.fut.gg/players/274966-carlos-tevez/27-84161046/",
+    "eaId": 84161046,
+    "slug": "27-84161046",
+    "price": null
   },
   {
     "name": "Pedersen",
@@ -195,68 +234,29 @@
     "price": null
   },
   {
-    "name": "Zabiri",
-    "rating": 86,
-    "position": "ST",
-    "rarity": "POTM LaLiga EA Sports",
-    "club": "R. Racing Club",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117515210.781ded901d58e90b3022c4fd8239b96a107f3f0387518cd1ecad9cf3894e23e6.webp",
-    "url": "https://www.fut.gg/players/74698-yassir-zabiri/27-117515210/",
-    "eaId": 117515210,
-    "slug": "27-117515210",
-    "price": null
-  },
-  {
-    "name": "King",
-    "rating": 87,
-    "position": "CB",
-    "rarity": "PL Barclaysmen Hero",
-    "club": "HERO",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83936832.b8f2745c35b1df164ed09c640c488375ed5cf5199bc4ca776f635d9211ea89d4.webp",
-    "url": "https://www.fut.gg/players/50752-ledley-king/27-83936832/",
-    "eaId": 83936832,
-    "slug": "27-83936832",
-    "price": null
-  },
-  {
-    "name": "Fernando Torres",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "PL Barclaysmen ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117489881.21d00f62e42ed98d2a04cade923dcc8deaec570b05d43d0500ee359cf5ca641e.webp",
-    "url": "https://www.fut.gg/players/49369-fernando-torres/27-117489881/",
-    "eaId": 117489881,
-    "slug": "27-117489881",
-    "price": 480000
-  },
-  {
-    "name": "Ferdinand",
-    "rating": 90,
-    "position": "CB",
-    "rarity": "PL Barclaysmen ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83893369.fc0ed1bad076599407d95499a7ab30a27ec958532956b98cd22b72c24a97740e.webp",
-    "url": "https://www.fut.gg/players/7289-rio-ferdinand/27-83893369/",
-    "eaId": 83893369,
-    "slug": "27-83893369",
-    "price": 3000000
-  },
-  {
-    "name": "Tévez",
+    "name": "van der Sar",
     "rating": 89,
-    "position": "ST",
-    "rarity": "PL Barclaysmen Hero",
-    "club": "HERO",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84161046.dbdf5b28cabef437bfc38ab7fc144800ab49a190adbd61e082341ace4dfbd01b.webp",
-    "url": "https://www.fut.gg/players/274966-carlos-tevez/27-84161046/",
-    "eaId": 84161046,
-    "slug": "27-84161046",
-    "price": null
+    "position": "GK",
+    "rarity": "PL Barclaysmen ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83937619.a949681a3245100beb3e82f9021044c9fca935b9c0edeebe4970c3140cdf4bd6.webp",
+    "url": "https://www.fut.gg/players/51539-edwin-van-der-sar/27-83937619/",
+    "eaId": 83937619,
+    "slug": "27-83937619",
+    "price": 350000
+  },
+  {
+    "name": "Essien",
+    "rating": 89,
+    "position": "CDM",
+    "rarity": "PL Barclaysmen ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83931754.a863a33ebe5738cbaae95b0b1d727c02c38ba65254a46c2b7c79361513f2a0ab.webp",
+    "url": "https://www.fut.gg/players/45674-michael-essien/27-83931754/",
+    "eaId": 83931754,
+    "slug": "27-83931754",
+    "price": 488000
   }
 ]
