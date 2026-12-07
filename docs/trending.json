@@ -23,7 +23,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 570000
+    "price": 550000
   },
   {
     "name": "Lampard",
@@ -62,7 +62,7 @@
     "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
     "eaId": 100872627,
     "slug": "27-100872627",
-    "price": 310000
+    "price": null
   },
   {
     "name": "Nasri",
@@ -88,20 +88,7 @@
     "url": "https://www.fut.gg/players/171833-daniel-sturridge/27-67280697/",
     "eaId": 67280697,
     "slug": "27-67280697",
-    "price": 450000
-  },
-  {
-    "name": "Nico Williams",
-    "rating": 87,
-    "position": "LW",
-    "rarity": "Thunderstruck",
-    "club": "Athletic Club",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67365380.6fd9b156470e89be1b862bed1cadf9071dd5ea76966f02ec28bf6d1ec88e61a3.webp",
-    "url": "https://www.fut.gg/players/256516-nico-williams/27-67365380/",
-    "eaId": 67365380,
-    "slug": "27-67365380",
-    "price": null
+    "price": 426000
   },
   {
     "name": "Fernández",
@@ -117,6 +104,19 @@
     "price": null
   },
   {
+    "name": "Nico Williams",
+    "rating": 87,
+    "position": "LW",
+    "rarity": "Thunderstruck",
+    "club": "Athletic Club",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67365380.6fd9b156470e89be1b862bed1cadf9071dd5ea76966f02ec28bf6d1ec88e61a3.webp",
+    "url": "https://www.fut.gg/players/256516-nico-williams/27-67365380/",
+    "eaId": 67365380,
+    "slug": "27-67365380",
+    "price": null
+  },
+  {
     "name": "de Jong",
     "rating": 90,
     "position": "CM",
@@ -127,7 +127,7 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 398000
+    "price": 403000
   },
   {
     "name": "Touré",
@@ -169,6 +169,19 @@
     "price": 685000
   },
   {
+    "name": "Alvarez",
+    "rating": 88,
+    "position": "ST",
+    "rarity": "Thunderstruck",
+    "club": "Atlético de Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50577839.735684de6ae8bf1227d65a008ab0ffd8adbbcbf3bd0196c79a2dff88981da0a8.webp",
+    "url": "https://www.fut.gg/players/246191-julian-alvarez/27-50577839/",
+    "eaId": 50577839,
+    "slug": "27-50577839",
+    "price": null
+  },
+  {
     "name": "Defoe",
     "rating": 88,
     "position": "ST",
@@ -192,7 +205,7 @@
     "url": "https://www.fut.gg/players/13743-steven-gerrard/27-83899823/",
     "eaId": 83899823,
     "slug": "27-83899823",
-    "price": 390000
+    "price": 372000
   },
   {
     "name": "Ramires",
@@ -205,20 +218,7 @@
     "url": "https://www.fut.gg/players/184943-ramires/27-84071023/",
     "eaId": 84071023,
     "slug": "27-84071023",
-    "price": 504000
-  },
-  {
-    "name": "Alvarez",
-    "rating": 88,
-    "position": "ST",
-    "rarity": "Thunderstruck",
-    "club": "Atlético de Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50577839.735684de6ae8bf1227d65a008ab0ffd8adbbcbf3bd0196c79a2dff88981da0a8.webp",
-    "url": "https://www.fut.gg/players/246191-julian-alvarez/27-50577839/",
-    "eaId": 50577839,
-    "slug": "27-50577839",
-    "price": null
+    "price": 520000
   },
   {
     "name": "Cole",
@@ -234,19 +234,6 @@
     "price": null
   },
   {
-    "name": "Sturridge",
-    "rating": 86,
-    "position": "ST",
-    "rarity": "Premier League Barclaysmen",
-    "club": "HERO",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84057913.d8d884507700b29639128eec9cb77a16a924cde59ef0dc30334c9692b4329f11.webp",
-    "url": "https://www.fut.gg/players/171833-daniel-sturridge/27-84057913/",
-    "eaId": 84057913,
-    "slug": "27-84057913",
-    "price": null
-  },
-  {
     "name": "Kerimoğlu",
     "rating": 87,
     "position": "CDM",
@@ -257,6 +244,19 @@
     "url": "https://www.fut.gg/players/5739-tugay-kerimoglu/27-67114603/",
     "eaId": 67114603,
     "slug": "27-67114603",
+    "price": null
+  },
+  {
+    "name": "Richards",
+    "rating": 85,
+    "position": "RB",
+    "rarity": "Base Hall of FUT",
+    "club": "HALL OF FUT",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-169721.0a4b607bebed2a6452d8d0aaf0c06e46c6386f019c7024a55b2fb55df33ce179.webp",
+    "url": "https://www.fut.gg/players/169721-micah-richards/27-169721/",
+    "eaId": 169721,
+    "slug": "27-169721",
     "price": null
   }
 ]
