@@ -78,17 +78,17 @@
     "price": null
   },
   {
-    "name": "Lampard",
-    "rating": 88,
+    "name": "de Jong",
+    "rating": 90,
     "position": "CM",
-    "rarity": "PL Barclaysmen ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83891551.7904eaccc51cb86f68293d456784fecdd5ec9b213a4fa10c2fe8c48bb99b353f.webp",
-    "url": "https://www.fut.gg/players/5471-frank-lampard/27-83891551/",
-    "eaId": 83891551,
-    "slug": "27-83891551",
-    "price": null
+    "rarity": "Thunderstruck",
+    "club": "FC Barcelona",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.7504e81c61012d8904f17ded265f274975f76867fb557638cd841f1f35073d9e.webp",
+    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
+    "eaId": 50560350,
+    "slug": "27-50560350",
+    "price": 427000
   },
   {
     "name": "Okocha",
@@ -104,30 +104,17 @@
     "price": null
   },
   {
-    "name": "Estêvão",
-    "rating": 89,
-    "position": "RM",
-    "rarity": "Thunderstruck",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.fdde5c874432d64e93c559e7be545801783c55178b37b29fa3c0e545b4fee87a.webp",
-    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
-    "eaId": 50408335,
-    "slug": "27-50408335",
-    "price": 595000
-  },
-  {
-    "name": "de Jong",
-    "rating": 90,
+    "name": "Lampard",
+    "rating": 88,
     "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.7504e81c61012d8904f17ded265f274975f76867fb557638cd841f1f35073d9e.webp",
-    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
-    "eaId": 50560350,
-    "slug": "27-50560350",
-    "price": 435000
+    "rarity": "PL Barclaysmen ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83891551.7904eaccc51cb86f68293d456784fecdd5ec9b213a4fa10c2fe8c48bb99b353f.webp",
+    "url": "https://www.fut.gg/players/5471-frank-lampard/27-83891551/",
+    "eaId": 83891551,
+    "slug": "27-83891551",
+    "price": null
   },
   {
     "name": "Salah",
@@ -140,7 +127,7 @@
     "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
     "eaId": 100872627,
     "slug": "27-100872627",
-    "price": 331000
+    "price": 353000
   },
   {
     "name": "Fernández",
@@ -156,17 +143,17 @@
     "price": null
   },
   {
-    "name": "Sturridge",
+    "name": "Estêvão",
     "rating": 89,
-    "position": "ST",
-    "rarity": "PL Barclaysmen Hero",
-    "club": "HERO",
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Chelsea",
     "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67280697.ebe0220ecba5a7240ff0f0d957dc4ee435a9937f007d56e5164f9b81de9bbc94.webp",
-    "url": "https://www.fut.gg/players/171833-daniel-sturridge/27-67280697/",
-    "eaId": 67280697,
-    "slug": "27-67280697",
-    "price": 408000
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.fdde5c874432d64e93c559e7be545801783c55178b37b29fa3c0e545b4fee87a.webp",
+    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
+    "eaId": 50408335,
+    "slug": "27-50408335",
+    "price": 573000
   },
   {
     "name": "Álvaro Carreras",
@@ -195,6 +182,19 @@
     "price": null
   },
   {
+    "name": "Sturridge",
+    "rating": 89,
+    "position": "ST",
+    "rarity": "PL Barclaysmen Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67280697.ebe0220ecba5a7240ff0f0d957dc4ee435a9937f007d56e5164f9b81de9bbc94.webp",
+    "url": "https://www.fut.gg/players/171833-daniel-sturridge/27-67280697/",
+    "eaId": 67280697,
+    "slug": "27-67280697",
+    "price": 413000
+  },
+  {
     "name": "Touré",
     "rating": 88,
     "position": "CB",
@@ -208,6 +208,19 @@
     "price": null
   },
   {
+    "name": "Álvaro Carreras",
+    "rating": 88,
+    "position": "LB",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.920999f3204f4a8421a42b02a45f4f35820b2e1b8a01f1c7cc1208493c3fb30d.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 705000
+  },
+  {
     "name": "Gerrard",
     "rating": 91,
     "position": "CM",
@@ -218,7 +231,7 @@
     "url": "https://www.fut.gg/players/13743-steven-gerrard/27-83899823/",
     "eaId": 83899823,
     "slug": "27-83899823",
-    "price": 399000
+    "price": 410000
   },
   {
     "name": "Rosický",
@@ -234,19 +247,6 @@
     "price": null
   },
   {
-    "name": "Álvaro Carreras",
-    "rating": 88,
-    "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.920999f3204f4a8421a42b02a45f4f35820b2e1b8a01f1c7cc1208493c3fb30d.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 700000
-  },
-  {
     "name": "Ramires",
     "rating": 87,
     "position": "CDM",
@@ -257,6 +257,6 @@
     "url": "https://www.fut.gg/players/184943-ramires/27-84071023/",
     "eaId": 84071023,
     "slug": "27-84071023",
-    "price": 538000
+    "price": 520000
   }
 ]
