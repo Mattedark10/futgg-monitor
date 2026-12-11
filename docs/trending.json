@@ -26,16 +26,29 @@
     "price": null
   },
   {
-    "name": "Pavlović",
-    "rating": 86,
-    "position": "CM",
-    "rarity": "Star Performer",
-    "club": "FC Bayern München",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50606946.838c44cf6264e9caca0df60a69b3c4b086f444a23e7342b18982c77607772b16.webp",
-    "url": "https://www.fut.gg/players/275298-aleksandar-pavlovic/27-50606946/",
-    "eaId": 50606946,
-    "slug": "27-50606946",
+    "name": "Sturridge",
+    "rating": 85,
+    "position": "ST",
+    "rarity": "Base Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-171833.eb0a4c37b358b3e0b59440e1e97393f1248d38afc3605a91a8297569fe03d189.webp",
+    "url": "https://www.fut.gg/players/171833-daniel-sturridge/27-171833/",
+    "eaId": 171833,
+    "slug": "27-171833",
+    "price": null
+  },
+  {
+    "name": "David Silva",
+    "rating": 88,
+    "position": "CAM",
+    "rarity": "Base Icon",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-168542.304a0b96fef8e9569652007fc8a6df2d3ef70b1501c94596ca2e2846a86e3928.webp",
+    "url": "https://www.fut.gg/players/168542-david-silva/27-168542/",
+    "eaId": 168542,
+    "slug": "27-168542",
     "price": null
   },
   {
@@ -52,6 +65,19 @@
     "price": null
   },
   {
+    "name": "Pavlović",
+    "rating": 86,
+    "position": "CM",
+    "rarity": "Star Performer",
+    "club": "FC Bayern München",
+    "league": "Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50606946.838c44cf6264e9caca0df60a69b3c4b086f444a23e7342b18982c77607772b16.webp",
+    "url": "https://www.fut.gg/players/275298-aleksandar-pavlovic/27-50606946/",
+    "eaId": 50606946,
+    "slug": "27-50606946",
+    "price": null
+  },
+  {
     "name": "Lampard",
     "rating": 88,
     "position": "CM",
@@ -63,6 +89,19 @@
     "eaId": 83891551,
     "slug": "27-83891551",
     "price": null
+  },
+  {
+    "name": "Nasri",
+    "rating": 86,
+    "position": "CAM",
+    "rarity": "Base Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-165239.73c766212e25feaa4bd929947e2a766d049ef43b64d5a1b0c5cd839c5e7e5c50.webp",
+    "url": "https://www.fut.gg/players/165239-samir-nasri/27-165239/",
+    "eaId": 165239,
+    "slug": "27-165239",
+    "price": 258000
   },
   {
     "name": "Nasri",
@@ -88,7 +127,20 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 530000
+    "price": 533000
+  },
+  {
+    "name": "Touré",
+    "rating": 86,
+    "position": "CB",
+    "rarity": "Base Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-119152.ba40961986455b754598dfcaeb50c1b880309b9c6b23762225e61109bb6ff0e5.webp",
+    "url": "https://www.fut.gg/players/119152-kolo-toure/27-119152/",
+    "eaId": 119152,
+    "slug": "27-119152",
+    "price": 300000
   },
   {
     "name": "Cole",
@@ -114,20 +166,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 619000
-  },
-  {
-    "name": "Nuno Mendes",
-    "rating": 90,
-    "position": "LB",
-    "rarity": "Team of the week",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84138225.07080a29b125f55bfa66caf81cc5e11aac9a7dca4aa1c326c3a4e2c34f2db0b4.webp",
-    "url": "https://www.fut.gg/players/252145-nuno-mendes/27-84138225/",
-    "eaId": 84138225,
-    "slug": "27-84138225",
-    "price": 932000
+    "price": 653000
   },
   {
     "name": "Kerimoğlu",
@@ -153,59 +192,7 @@
     "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
     "eaId": 100872627,
     "slug": "27-100872627",
-    "price": 387000
-  },
-  {
-    "name": "Caicedo",
-    "rating": 87,
-    "position": "CDM",
-    "rarity": "Team of the week",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50587727.d9eb6055c376401af37db91a8855bfc1f96bfddbc7486d4ad3442dca7b854d9e.webp",
-    "url": "https://www.fut.gg/players/256079-moises-caicedo/27-50587727/",
-    "eaId": 50587727,
-    "slug": "27-50587727",
-    "price": null
-  },
-  {
-    "name": "Bruno Fernandes",
-    "rating": 90,
-    "position": "CAM",
-    "rarity": "Team of the week",
-    "club": "Man Utd",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84098278.c3b7beae0480535cd39735353c73e4072d0614f1cc4458563717d3886af0bbf2.webp",
-    "url": "https://www.fut.gg/players/212198-bruno-fernandes/27-84098278/",
-    "eaId": 84098278,
-    "slug": "27-84098278",
-    "price": null
-  },
-  {
-    "name": "Fernández",
-    "rating": 89,
-    "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "Manchester City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67355954.5d60aed707923bcbce37cbb4a65c7b164d2b3812b28b33967347b23e07ed3245.webp",
-    "url": "https://www.fut.gg/players/247090-enzo-fernandez/27-67355954/",
-    "eaId": 67355954,
-    "slug": "27-67355954",
-    "price": null
-  },
-  {
-    "name": "Álvaro Carreras",
-    "rating": 88,
-    "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.920999f3204f4a8421a42b02a45f4f35820b2e1b8a01f1c7cc1208493c3fb30d.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 740000
+    "price": 400000
   },
   {
     "name": "Sturridge",
@@ -218,7 +205,33 @@
     "url": "https://www.fut.gg/players/171833-daniel-sturridge/27-67280697/",
     "eaId": 67280697,
     "slug": "27-67280697",
-    "price": 396000
+    "price": 393000
+  },
+  {
+    "name": "Carrick",
+    "rating": 86,
+    "position": "CM",
+    "rarity": "Base Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-21146.6f0bada79358e195f48ff7b80d276bfedea0d1424d844f946b06c38a53cf2907.webp",
+    "url": "https://www.fut.gg/players/21146-michael-carrick/27-21146/",
+    "eaId": 21146,
+    "slug": "27-21146",
+    "price": 109000
+  },
+  {
+    "name": "Álvaro Carreras",
+    "rating": 88,
+    "position": "LB",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.920999f3204f4a8421a42b02a45f4f35820b2e1b8a01f1c7cc1208493c3fb30d.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 747000
   },
   {
     "name": "Álvaro Carreras",
@@ -234,29 +247,16 @@
     "price": null
   },
   {
-    "name": "Correa",
-    "rating": 83,
-    "position": "CAM",
-    "rarity": "Team of the week",
-    "club": "River Plate",
-    "league": "Liga Profesional de Fútbol",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50546645.215cae7a503ddf74d02bf75a0b094d1848f9fb7900bf61fc57ec61f3537fcd8e.webp",
-    "url": "https://www.fut.gg/players/214997-angel-correa/27-50546645/",
-    "eaId": 50546645,
-    "slug": "27-50546645",
-    "price": null
-  },
-  {
-    "name": "Owen",
-    "rating": 88,
-    "position": "ST",
-    "rarity": "PL Barclaysmen ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83891499.5a906517c720ba21df48e5c60c1a38bb05f66707d10cfbe7f279c3cf15340b8d.webp",
-    "url": "https://www.fut.gg/players/5419-michael-owen/27-83891499/",
-    "eaId": 83891499,
-    "slug": "27-83891499",
+    "name": "Fernández",
+    "rating": 89,
+    "position": "CM",
+    "rarity": "Thunderstruck",
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67355954.5d60aed707923bcbce37cbb4a65c7b164d2b3812b28b33967347b23e07ed3245.webp",
+    "url": "https://www.fut.gg/players/247090-enzo-fernandez/27-67355954/",
+    "eaId": 67355954,
+    "slug": "27-67355954",
     "price": null
   }
 ]
