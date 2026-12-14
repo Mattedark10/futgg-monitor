@@ -26,19 +26,6 @@
     "price": null
   },
   {
-    "name": "Mbappé",
-    "rating": 92,
-    "position": "ST",
-    "rarity": "Star Performer",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-168003907.9353f421a349c2af780de60eb4e8a333a1de7c886fd7324d1a0f6dd2ed51b47a.webp",
-    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-168003907/",
-    "eaId": 168003907,
-    "slug": "27-168003907",
-    "price": 9975000
-  },
-  {
     "name": "Estêvão",
     "rating": 89,
     "position": "RM",
@@ -49,7 +36,72 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 580000
+    "price": 558000
+  },
+  {
+    "name": "Álvaro Carreras",
+    "rating": 88,
+    "position": "LB",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.920999f3204f4a8421a42b02a45f4f35820b2e1b8a01f1c7cc1208493c3fb30d.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 655000
+  },
+  {
+    "name": "Mbappé",
+    "rating": 92,
+    "position": "ST",
+    "rarity": "Star Performer",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-168003907.9353f421a349c2af780de60eb4e8a333a1de7c886fd7324d1a0f6dd2ed51b47a.webp",
+    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-168003907/",
+    "eaId": 168003907,
+    "slug": "27-168003907",
+    "price": 8500000
+  },
+  {
+    "name": "Dembélé",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
+    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
+    "eaId": 231443,
+    "slug": "27-231443",
+    "price": 785000
+  },
+  {
+    "name": "Salah",
+    "rating": 90,
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Trabzonspor",
+    "league": "Trendyol Süper Lig",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100872627.95d1c50804284c32433479e47fd5cfa48c2c29344352ad2ef4e3c24628128e7f.webp",
+    "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
+    "eaId": 100872627,
+    "slug": "27-100872627",
+    "price": null
+  },
+  {
+    "name": "Mbappé",
+    "rating": 91,
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
+    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
+    "eaId": 231747,
+    "slug": "27-231747",
+    "price": 1745000
   },
   {
     "name": "Yılmaz",
@@ -62,7 +114,7 @@
     "url": "https://www.fut.gg/players/263205-baris-alper-yilmaz/27-50594853/",
     "eaId": 50594853,
     "slug": "27-50594853",
-    "price": 889000
+    "price": 785000
   },
   {
     "name": "Okocha",
@@ -78,30 +130,17 @@
     "price": null
   },
   {
-    "name": "Álvaro Carreras",
-    "rating": 88,
-    "position": "LB",
+    "name": "de Jong",
+    "rating": 91,
+    "position": "CM",
     "rarity": "Thunderstruck",
-    "club": "Real Madrid",
+    "club": "FC Barcelona",
     "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.920999f3204f4a8421a42b02a45f4f35820b2e1b8a01f1c7cc1208493c3fb30d.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 717000
-  },
-  {
-    "name": "Salah",
-    "rating": 90,
-    "position": "RM",
-    "rarity": "Thunderstruck",
-    "club": "Trabzonspor",
-    "league": "Trendyol Süper Lig",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100872627.95d1c50804284c32433479e47fd5cfa48c2c29344352ad2ef4e3c24628128e7f.webp",
-    "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
-    "eaId": 100872627,
-    "slug": "27-100872627",
-    "price": 350000
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.f8e736c26d730f26e7caa402b38be20054cf83791d529e6549ccc92914524958.webp",
+    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
+    "eaId": 50560350,
+    "slug": "27-50560350",
+    "price": 384000
   },
   {
     "name": "Lampard",
@@ -117,17 +156,30 @@
     "price": null
   },
   {
-    "name": "de Jong",
-    "rating": 91,
+    "name": "Fernández",
+    "rating": 89,
     "position": "CM",
     "rarity": "Thunderstruck",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.f8e736c26d730f26e7caa402b38be20054cf83791d529e6549ccc92914524958.webp",
-    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
-    "eaId": 50560350,
-    "slug": "27-50560350",
-    "price": 406000
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67355954.5d60aed707923bcbce37cbb4a65c7b164d2b3812b28b33967347b23e07ed3245.webp",
+    "url": "https://www.fut.gg/players/247090-enzo-fernandez/27-67355954/",
+    "eaId": 67355954,
+    "slug": "27-67355954",
+    "price": null
+  },
+  {
+    "name": "Kanté",
+    "rating": 63,
+    "position": "CDM",
+    "rarity": "Rare",
+    "club": "West Ham",
+    "league": "EFL Championship",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609932.509ed610b54b241ceea408029ff6cd48809792af6f55d7df54e9c9eaf0f52111.webp",
+    "url": "https://www.fut.gg/players/278284-mohamadou-kante/27-50609932/",
+    "eaId": 50609932,
+    "slug": "27-50609932",
+    "price": null
   },
   {
     "name": "Nasri",
@@ -143,68 +195,29 @@
     "price": null
   },
   {
-    "name": "Dembélé",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
-    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
-    "eaId": 231443,
-    "slug": "27-231443",
-    "price": 789000
-  },
-  {
-    "name": "Mbappé",
-    "rating": 91,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
-    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
-    "eaId": 231747,
-    "slug": "27-231747",
-    "price": 1812000
-  },
-  {
-    "name": "Fernández",
-    "rating": 89,
+    "name": "Vitinha",
+    "rating": 92,
     "position": "CM",
     "rarity": "Thunderstruck",
-    "club": "Manchester City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67355954.5d60aed707923bcbce37cbb4a65c7b164d2b3812b28b33967347b23e07ed3245.webp",
-    "url": "https://www.fut.gg/players/247090-enzo-fernandez/27-67355954/",
-    "eaId": 67355954,
-    "slug": "27-67355954",
-    "price": null
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50586901.34d0b3ff727b716a65ed15463effa415d970eabd150eb45ec4ca0706067524c2.webp",
+    "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
+    "eaId": 50586901,
+    "slug": "27-50586901",
+    "price": 775000
   },
   {
-    "name": "Bergraaf",
-    "rating": 63,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "AZ",
-    "league": "Eredivisie",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50411796.6ffa18f8e3394be7d13d35df369056cc3c080257f95967b7cde6a91ef19e98e0.webp",
-    "url": "https://www.fut.gg/players/80148-jerolldino-bergraaf/27-50411796/",
-    "eaId": 50411796,
-    "slug": "27-50411796",
-    "price": null
-  },
-  {
-    "name": "Mikautadze",
+    "name": "Kerimoğlu",
     "rating": 87,
-    "position": "ST",
-    "rarity": "Star Performer",
-    "club": "Villarreal CF",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50586199.366d066cf07c6b0fc2e268e685f2c3e753979ad70d098549f8d6eb17e6fac155.webp",
-    "url": "https://www.fut.gg/players/254551-georges-mikautadze/27-50586199/",
-    "eaId": 50586199,
-    "slug": "27-50586199",
+    "position": "CDM",
+    "rarity": "PL Barclaysmen Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67114603.9e2b37069cac53540a2b41c867ea7629b1e7795f4771a3093ce276d9e402ee53.webp",
+    "url": "https://www.fut.gg/players/5739-tugay-kerimoglu/27-67114603/",
+    "eaId": 67114603,
+    "slug": "27-67114603",
     "price": null
   },
   {
@@ -221,30 +234,17 @@
     "price": null
   },
   {
-    "name": "Kerimoğlu",
+    "name": "Ramires",
     "rating": 87,
     "position": "CDM",
     "rarity": "PL Barclaysmen Hero",
     "club": "HERO",
     "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67114603.9e2b37069cac53540a2b41c867ea7629b1e7795f4771a3093ce276d9e402ee53.webp",
-    "url": "https://www.fut.gg/players/5739-tugay-kerimoglu/27-67114603/",
-    "eaId": 67114603,
-    "slug": "27-67114603",
-    "price": null
-  },
-  {
-    "name": "Richards",
-    "rating": 87,
-    "position": "CB",
-    "rarity": "Hall of FUT: Unleashed",
-    "club": "HALL OF FUT",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50501369.4a1797b783fdcdaa5d2c6a11d9ef3530d5438274c086d05acf9c6c7238d8e01d.webp",
-    "url": "https://www.fut.gg/players/169721-micah-richards/27-50501369/",
-    "eaId": 50501369,
-    "slug": "27-50501369",
-    "price": null
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84071023.08b900d263a6c54193dd30dafae8f8714d20b258d8db50d99c41df5ef4c1c67c.webp",
+    "url": "https://www.fut.gg/players/184943-ramires/27-84071023/",
+    "eaId": 84071023,
+    "slug": "27-84071023",
+    "price": 366000
   },
   {
     "name": "Alvarez",
