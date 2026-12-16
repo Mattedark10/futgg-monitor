@@ -1,29 +1,42 @@
 [
   {
-    "name": "Marcos Leonardo",
-    "rating": 85,
-    "position": "ST",
+    "name": "Vivian",
+    "rating": 86,
+    "position": "CB",
     "rarity": "Festive Showdown",
-    "club": "Ajax",
-    "league": "Eredivisie",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609445.eba1287ae7b947ffb12bf2b63ae414b03722af050a30de76a1e3acf350d9909c.webp",
-    "url": "https://www.fut.gg/players/277797-marcos-leonardo-santos-almeida-marcos-leonardo/27-50609445/",
-    "eaId": 50609445,
-    "slug": "27-50609445",
+    "club": "Athletic Club",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50580198.a809c0b04389ec8f0742ff22845b82e9213eee2ccd2ab320f8a4f21b22806a41.webp",
+    "url": "https://www.fut.gg/players/248550-vivian/27-50580198/",
+    "eaId": 50580198,
+    "slug": "27-50580198",
     "price": null
   },
   {
-    "name": "Borja Mayoral",
-    "rating": 85,
-    "position": "ST",
+    "name": "Natan",
+    "rating": 86,
+    "position": "CB",
     "rarity": "Festive Showdown",
-    "club": "Getafe CF",
+    "club": "Real Betis",
     "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560283.4f970dff8032246dd79b3e07ed530fd11cf1ef415fd8b68e660f11c6ce61206f.webp",
-    "url": "https://www.fut.gg/players/228635-borja-mayoral/27-50560283/",
-    "eaId": 50560283,
-    "slug": "27-50560283",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609185.8a11d08f34222be0b53aff717852a996b9c10cf848e06816a08987e2e45e22dd.webp",
+    "url": "https://www.fut.gg/players/277537-bernardo-de-souza-natan/27-50609185/",
+    "eaId": 50609185,
+    "slug": "27-50609185",
     "price": null
+  },
+  {
+    "name": "Estêvão",
+    "rating": 89,
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.fdde5c874432d64e93c559e7be545801783c55178b37b29fa3c0e545b4fee87a.webp",
+    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
+    "eaId": 50408335,
+    "slug": "27-50408335",
+    "price": 469000
   },
   {
     "name": "Karchaoui",
@@ -49,20 +62,7 @@
     "url": "https://www.fut.gg/players/242964-anthony-gordon/27-84129044/",
     "eaId": 84129044,
     "slug": "27-84129044",
-    "price": 303000
-  },
-  {
-    "name": "Estêvão",
-    "rating": 89,
-    "position": "RM",
-    "rarity": "Thunderstruck",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.fdde5c874432d64e93c559e7be545801783c55178b37b29fa3c0e545b4fee87a.webp",
-    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
-    "eaId": 50408335,
-    "slug": "27-50408335",
-    "price": 539000
+    "price": null
   },
   {
     "name": "Dembélé",
@@ -75,20 +75,7 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 673000
-  },
-  {
-    "name": "Álvaro Carreras",
-    "rating": 88,
-    "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.920999f3204f4a8421a42b02a45f4f35820b2e1b8a01f1c7cc1208493c3fb30d.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 690000
+    "price": 685000
   },
   {
     "name": "Mbappé",
@@ -101,20 +88,20 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1691000
+    "price": 1696000
   },
   {
-    "name": "Wesley",
-    "rating": 85,
+    "name": "Álvaro Carreras",
+    "rating": 88,
     "position": "LB",
-    "rarity": "Festive Showdown",
-    "club": "AS Roma",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50411818.52bced9863ad84d36cb7ce6f282068084a697601784a0dd9fba376e8481e8cb5.webp",
-    "url": "https://www.fut.gg/players/80170-wesley-vinicius-franca-lima-wesley/27-50411818/",
-    "eaId": 50411818,
-    "slug": "27-50411818",
-    "price": null
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.920999f3204f4a8421a42b02a45f4f35820b2e1b8a01f1c7cc1208493c3fb30d.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 640000
   },
   {
     "name": "Doku",
@@ -143,6 +130,19 @@
     "price": 360000
   },
   {
+    "name": "Alexandre Pato",
+    "rating": 88,
+    "position": "ST",
+    "rarity": "Hall of FUT: Unleashed",
+    "club": "HALL OF FUT",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50511823.991f27ac14e37ec9a1e8e1ffe50f74a332e093856bbbdb11ab92c646cdebd3fb.webp",
+    "url": "https://www.fut.gg/players/180175-alexandre-pato/27-50511823/",
+    "eaId": 50511823,
+    "slug": "27-50511823",
+    "price": null
+  },
+  {
     "name": "Salah",
     "rating": 90,
     "position": "RM",
@@ -153,32 +153,6 @@
     "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
     "eaId": 100872627,
     "slug": "27-100872627",
-    "price": null
-  },
-  {
-    "name": "Mbappé",
-    "rating": 92,
-    "position": "ST",
-    "rarity": "Star Performer",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-168003907.9353f421a349c2af780de60eb4e8a333a1de7c886fd7324d1a0f6dd2ed51b47a.webp",
-    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-168003907/",
-    "eaId": 168003907,
-    "slug": "27-168003907",
-    "price": 7800000
-  },
-  {
-    "name": "Okocha",
-    "rating": 89,
-    "position": "CAM",
-    "rarity": "PL Barclaysmen Hero",
-    "club": "HERO",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83886650.59c87b573d3453355cb181b62b66a280629cff7a36d167846357eb52fa86ad3f.webp",
-    "url": "https://www.fut.gg/players/570-jay-jay-okocha/27-83886650/",
-    "eaId": 83886650,
-    "slug": "27-83886650",
     "price": null
   },
   {
@@ -208,6 +182,58 @@
     "price": null
   },
   {
+    "name": "Okocha",
+    "rating": 89,
+    "position": "CAM",
+    "rarity": "PL Barclaysmen Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83886650.59c87b573d3453355cb181b62b66a280629cff7a36d167846357eb52fa86ad3f.webp",
+    "url": "https://www.fut.gg/players/570-jay-jay-okocha/27-83886650/",
+    "eaId": 83886650,
+    "slug": "27-83886650",
+    "price": null
+  },
+  {
+    "name": "Gouram",
+    "rating": 58,
+    "position": "CM",
+    "rarity": "Rare",
+    "club": "Hertha BSC",
+    "league": "Bundesliga 2",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50417596.3f11fcd8b86883d6fe470d506d7e01b96e98374bcc7d210748dc9408ef4c33b5.webp",
+    "url": "https://www.fut.gg/players/85948-soufian-gouram/27-50417596/",
+    "eaId": 50417596,
+    "slug": "27-50417596",
+    "price": null
+  },
+  {
+    "name": "Richards",
+    "rating": 87,
+    "position": "CB",
+    "rarity": "Hall of FUT: Unleashed",
+    "club": "HALL OF FUT",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50501369.4a1797b783fdcdaa5d2c6a11d9ef3530d5438274c086d05acf9c6c7238d8e01d.webp",
+    "url": "https://www.fut.gg/players/169721-micah-richards/27-50501369/",
+    "eaId": 50501369,
+    "slug": "27-50501369",
+    "price": null
+  },
+  {
+    "name": "Mbappé",
+    "rating": 92,
+    "position": "ST",
+    "rarity": "Star Performer",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-168003907.9353f421a349c2af780de60eb4e8a333a1de7c886fd7324d1a0f6dd2ed51b47a.webp",
+    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-168003907/",
+    "eaId": 168003907,
+    "slug": "27-168003907",
+    "price": 7580000
+  },
+  {
     "name": "Ramires",
     "rating": 87,
     "position": "CDM",
@@ -218,33 +244,7 @@
     "url": "https://www.fut.gg/players/184943-ramires/27-84071023/",
     "eaId": 84071023,
     "slug": "27-84071023",
-    "price": 333000
-  },
-  {
-    "name": "Alexandre Pato",
-    "rating": 88,
-    "position": "ST",
-    "rarity": "Hall of FUT: Unleashed",
-    "club": "HALL OF FUT",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50511823.991f27ac14e37ec9a1e8e1ffe50f74a332e093856bbbdb11ab92c646cdebd3fb.webp",
-    "url": "https://www.fut.gg/players/180175-alexandre-pato/27-50511823/",
-    "eaId": 50511823,
-    "slug": "27-50511823",
-    "price": null
-  },
-  {
-    "name": "Vitinha",
-    "rating": 92,
-    "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50586901.34d0b3ff727b716a65ed15463effa415d970eabd150eb45ec4ca0706067524c2.webp",
-    "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
-    "eaId": 50586901,
-    "slug": "27-50586901",
-    "price": 877000
+    "price": 393000
   },
   {
     "name": "Elena Julve",
