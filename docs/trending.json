@@ -23,7 +23,7 @@
     "url": "https://www.fut.gg/players/262531-claudia-pina/27-100925827/",
     "eaId": 100925827,
     "slug": "27-100925827",
-    "price": 3500000
+    "price": 1325000
   },
   {
     "name": "Fernandez-Pardo",
@@ -75,20 +75,7 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 689000
-  },
-  {
-    "name": "Estêvão",
-    "rating": 90,
-    "position": "RM",
-    "rarity": "Thunderstruck",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.2624961656cf11c2328fee5ca39fdd8645a7be9c29fde70bec389df5d2f539e0.webp",
-    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
-    "eaId": 50408335,
-    "slug": "27-50408335",
-    "price": 421000
+    "price": 680000
   },
   {
     "name": "Olsson",
@@ -104,6 +91,19 @@
     "price": null
   },
   {
+    "name": "Estêvão",
+    "rating": 90,
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.2624961656cf11c2328fee5ca39fdd8645a7be9c29fde70bec389df5d2f539e0.webp",
+    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
+    "eaId": 50408335,
+    "slug": "27-50408335",
+    "price": 468000
+  },
+  {
     "name": "Adeyemi",
     "rating": 85,
     "position": "RM",
@@ -114,19 +114,6 @@
     "url": "https://www.fut.gg/players/251852-karim-adeyemi/27-50583500/",
     "eaId": 50583500,
     "slug": "27-50583500",
-    "price": null
-  },
-  {
-    "name": "Jackson",
-    "rating": 84,
-    "position": "ST",
-    "rarity": "Team of the week",
-    "club": "Aston Villa",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-151254141.4c79c2d441c3d786d673a69c9e5f40c3a8a639f9fb9c20d463796e8023caa26b.webp",
-    "url": "https://www.fut.gg/players/259197-nicolas-jackson/27-151254141/",
-    "eaId": 151254141,
-    "slug": "27-151254141",
     "price": null
   },
   {
@@ -143,30 +130,17 @@
     "price": null
   },
   {
-    "name": "Alvarez",
-    "rating": 89,
+    "name": "Jackson",
+    "rating": 84,
     "position": "ST",
-    "rarity": "Thunderstruck",
-    "club": "Atlético de Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50577839.735684de6ae8bf1227d65a008ab0ffd8adbbcbf3bd0196c79a2dff88981da0a8.webp",
-    "url": "https://www.fut.gg/players/246191-julian-alvarez/27-50577839/",
-    "eaId": 50577839,
-    "slug": "27-50577839",
+    "rarity": "Team of the week",
+    "club": "Aston Villa",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-151254141.4c79c2d441c3d786d673a69c9e5f40c3a8a639f9fb9c20d463796e8023caa26b.webp",
+    "url": "https://www.fut.gg/players/259197-nicolas-jackson/27-151254141/",
+    "eaId": 151254141,
+    "slug": "27-151254141",
     "price": null
-  },
-  {
-    "name": "Vini Jr.",
-    "rating": 91,
-    "position": "LW",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50570442.3c59279980bb7d7bff7f47c0fe5e18679a2ecec05a559d30a13c7699d8ad31cd.webp",
-    "url": "https://www.fut.gg/players/238794-vinicius-jr/27-50570442/",
-    "eaId": 50570442,
-    "slug": "27-50570442",
-    "price": 1640000
   },
   {
     "name": "Dembélé",
@@ -179,20 +153,7 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 639000
-  },
-  {
-    "name": "Karchaoui",
-    "rating": 88,
-    "position": "RM",
-    "rarity": "UEFA Women's Champions League RTTK",
-    "club": "PSG",
-    "league": "Arkema Première Ligue",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50565310.3a41ea618415eddc24ab0987f2e8824e38b68c215d50a3575d01d45375a098a9.webp",
-    "url": "https://www.fut.gg/players/233662-sakina-karchaoui/27-50565310/",
-    "eaId": 50565310,
-    "slug": "27-50565310",
-    "price": null
+    "price": 670000
   },
   {
     "name": "van Bergen",
@@ -208,30 +169,43 @@
     "price": null
   },
   {
-    "name": "Salah",
-    "rating": 90,
-    "position": "RM",
-    "rarity": "Thunderstruck",
-    "club": "Trabzonspor",
-    "league": "Trendyol Süper Lig",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100872627.95d1c50804284c32433479e47fd5cfa48c2c29344352ad2ef4e3c24628128e7f.webp",
-    "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
-    "eaId": 100872627,
-    "slug": "27-100872627",
+    "name": "Okocha",
+    "rating": 89,
+    "position": "CAM",
+    "rarity": "PL Barclaysmen Hero",
+    "club": "HERO",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83886650.59c87b573d3453355cb181b62b66a280629cff7a36d167846357eb52fa86ad3f.webp",
+    "url": "https://www.fut.gg/players/570-jay-jay-okocha/27-83886650/",
+    "eaId": 83886650,
+    "slug": "27-83886650",
     "price": null
   },
   {
-    "name": "Graham Hansen",
-    "rating": 91,
-    "position": "RW",
+    "name": "Karchaoui",
+    "rating": 88,
+    "position": "RM",
+    "rarity": "UEFA Women's Champions League RTTK",
+    "club": "PSG",
+    "league": "Arkema Première Ligue",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50565310.618e69b72f370986c94c855d444f5251e4b909d33814a39718eb7ab98a2cc31a.webp",
+    "url": "https://www.fut.gg/players/233662-sakina-karchaoui/27-50565310/",
+    "eaId": 50565310,
+    "slug": "27-50565310",
+    "price": null
+  },
+  {
+    "name": "Alvarez",
+    "rating": 89,
+    "position": "ST",
     "rarity": "Thunderstruck",
-    "club": "FC Barcelona",
-    "league": "Liga F",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50558750.dfb18a8b69e6ab9126ec79b3ec14495a3b81af2c8d6ecced73a288d4e38f0a4f.webp",
-    "url": "https://www.fut.gg/players/227102-caroline-graham-hansen/27-50558750/",
-    "eaId": 50558750,
-    "slug": "27-50558750",
-    "price": 525000
+    "club": "Atlético de Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50577839.735684de6ae8bf1227d65a008ab0ffd8adbbcbf3bd0196c79a2dff88981da0a8.webp",
+    "url": "https://www.fut.gg/players/246191-julian-alvarez/27-50577839/",
+    "eaId": 50577839,
+    "slug": "27-50577839",
+    "price": null
   },
   {
     "name": "Zalazar",
@@ -257,6 +231,32 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1598000
+    "price": 1600000
+  },
+  {
+    "name": "Salah",
+    "rating": 90,
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Trabzonspor",
+    "league": "Trendyol Süper Lig",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100872627.95d1c50804284c32433479e47fd5cfa48c2c29344352ad2ef4e3c24628128e7f.webp",
+    "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
+    "eaId": 100872627,
+    "slug": "27-100872627",
+    "price": 303000
+  },
+  {
+    "name": "Lampard",
+    "rating": 88,
+    "position": "CM",
+    "rarity": "PL Barclaysmen ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83891551.7904eaccc51cb86f68293d456784fecdd5ec9b213a4fa10c2fe8c48bb99b353f.webp",
+    "url": "https://www.fut.gg/players/5471-frank-lampard/27-83891551/",
+    "eaId": 83891551,
+    "slug": "27-83891551",
+    "price": null
   }
 ]
