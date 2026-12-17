@@ -23,7 +23,7 @@
     "url": "https://www.fut.gg/players/262531-claudia-pina/27-100925827/",
     "eaId": 100925827,
     "slug": "27-100925827",
-    "price": 2000000
+    "price": 3500000
   },
   {
     "name": "Fernandez-Pardo",
@@ -52,6 +52,19 @@
     "price": null
   },
   {
+    "name": "Moore",
+    "rating": 82,
+    "position": "ST",
+    "rarity": "Team of the week",
+    "club": "1. FC Köln",
+    "league": "Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67181023.be0fe613df10e2606ed2c4a65ec06bf151bf4d87078f4aa1ba90a02a744193ec.webp",
+    "url": "https://www.fut.gg/players/72159-mikey-moore/27-67181023/",
+    "eaId": 67181023,
+    "slug": "27-67181023",
+    "price": null
+  },
+  {
     "name": "Álvaro Carreras",
     "rating": 89,
     "position": "LB",
@@ -62,7 +75,7 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 695000
+    "price": 689000
   },
   {
     "name": "Estêvão",
@@ -75,20 +88,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 418000
-  },
-  {
-    "name": "Moore",
-    "rating": 82,
-    "position": "ST",
-    "rarity": "Team of the week",
-    "club": "1. FC Köln",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67181023.be0fe613df10e2606ed2c4a65ec06bf151bf4d87078f4aa1ba90a02a744193ec.webp",
-    "url": "https://www.fut.gg/players/72159-mikey-moore/27-67181023/",
-    "eaId": 67181023,
-    "slug": "27-67181023",
-    "price": null
+    "price": 421000
   },
   {
     "name": "Olsson",
@@ -166,7 +166,7 @@
     "url": "https://www.fut.gg/players/238794-vinicius-jr/27-50570442/",
     "eaId": 50570442,
     "slug": "27-50570442",
-    "price": 1620000
+    "price": 1640000
   },
   {
     "name": "Dembélé",
@@ -179,7 +179,7 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 667000
+    "price": 639000
   },
   {
     "name": "Karchaoui",
@@ -192,6 +192,19 @@
     "url": "https://www.fut.gg/players/233662-sakina-karchaoui/27-50565310/",
     "eaId": 50565310,
     "slug": "27-50565310",
+    "price": null
+  },
+  {
+    "name": "van Bergen",
+    "rating": 82,
+    "position": "CAM",
+    "rarity": "Team of the week",
+    "club": "FC Groningen",
+    "league": "Eredivisie",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50603580.e5e56e6c511e8fb2bfa3c06e32d584df7a0aec7a97fb394d0b6dbf81dfa04a2f.webp",
+    "url": "https://www.fut.gg/players/271932-thom-van-bergen/27-50603580/",
+    "eaId": 50603580,
+    "slug": "27-50603580",
     "price": null
   },
   {
@@ -218,33 +231,20 @@
     "url": "https://www.fut.gg/players/227102-caroline-graham-hansen/27-50558750/",
     "eaId": 50558750,
     "slug": "27-50558750",
-    "price": 570000
+    "price": 525000
   },
   {
-    "name": "Vitinha",
-    "rating": 92,
-    "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50586901.34d0b3ff727b716a65ed15463effa415d970eabd150eb45ec4ca0706067524c2.webp",
-    "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
-    "eaId": 50586901,
-    "slug": "27-50586901",
-    "price": 760000
-  },
-  {
-    "name": "de Jong",
-    "rating": 91,
-    "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.f8e736c26d730f26e7caa402b38be20054cf83791d529e6549ccc92914524958.webp",
-    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
-    "eaId": 50560350,
-    "slug": "27-50560350",
-    "price": 370000
+    "name": "Zalazar",
+    "rating": 85,
+    "position": "CAM",
+    "rarity": "Team of the week",
+    "club": "Sporting CP",
+    "league": "Liga Portugal",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67360241.95312914da9d98d8609c58d4951d9f719ae857b4acce2421040e904a7e4734dd.webp",
+    "url": "https://www.fut.gg/players/251377-rodrigo-zalazar/27-67360241/",
+    "eaId": 67360241,
+    "slug": "27-67360241",
+    "price": null
   },
   {
     "name": "Mbappé",
@@ -257,6 +257,6 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1570000
+    "price": 1598000
   }
 ]
