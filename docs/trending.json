@@ -23,7 +23,7 @@
     "url": "https://www.fut.gg/players/262531-claudia-pina/27-100925827/",
     "eaId": 100925827,
     "slug": "27-100925827",
-    "price": 2596000
+    "price": 2000000
   },
   {
     "name": "Fernandez-Pardo",
@@ -62,7 +62,7 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 684000
+    "price": 695000
   },
   {
     "name": "Estêvão",
@@ -75,7 +75,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 458000
+    "price": 418000
   },
   {
     "name": "Moore",
@@ -104,19 +104,6 @@
     "price": null
   },
   {
-    "name": "Vini Jr.",
-    "rating": 91,
-    "position": "LW",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50570442.3c59279980bb7d7bff7f47c0fe5e18679a2ecec05a559d30a13c7699d8ad31cd.webp",
-    "url": "https://www.fut.gg/players/238794-vinicius-jr/27-50570442/",
-    "eaId": 50570442,
-    "slug": "27-50570442",
-    "price": 1700000
-  },
-  {
     "name": "Adeyemi",
     "rating": 85,
     "position": "RM",
@@ -127,6 +114,32 @@
     "url": "https://www.fut.gg/players/251852-karim-adeyemi/27-50583500/",
     "eaId": 50583500,
     "slug": "27-50583500",
+    "price": null
+  },
+  {
+    "name": "Jackson",
+    "rating": 84,
+    "position": "ST",
+    "rarity": "Team of the week",
+    "club": "Aston Villa",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-151254141.4c79c2d441c3d786d673a69c9e5f40c3a8a639f9fb9c20d463796e8023caa26b.webp",
+    "url": "https://www.fut.gg/players/259197-nicolas-jackson/27-151254141/",
+    "eaId": 151254141,
+    "slug": "27-151254141",
+    "price": null
+  },
+  {
+    "name": "Zaccagni",
+    "rating": 86,
+    "position": "LW",
+    "rarity": "Team of the week",
+    "club": "SS Lazio",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50552150.9274077099951e69674d2e15220f3999908e82a90cade5235f70e211720d6219.webp",
+    "url": "https://www.fut.gg/players/220502-mattia-zaccagni/27-50552150/",
+    "eaId": 50552150,
+    "slug": "27-50552150",
     "price": null
   },
   {
@@ -143,6 +156,19 @@
     "price": null
   },
   {
+    "name": "Vini Jr.",
+    "rating": 91,
+    "position": "LW",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50570442.3c59279980bb7d7bff7f47c0fe5e18679a2ecec05a559d30a13c7699d8ad31cd.webp",
+    "url": "https://www.fut.gg/players/238794-vinicius-jr/27-50570442/",
+    "eaId": 50570442,
+    "slug": "27-50570442",
+    "price": 1620000
+  },
+  {
     "name": "Dembélé",
     "rating": 90,
     "position": "ST",
@@ -153,20 +179,7 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 670000
-  },
-  {
-    "name": "Jackson",
-    "rating": 84,
-    "position": "ST",
-    "rarity": "Team of the week",
-    "club": "Aston Villa",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-151254141.4c79c2d441c3d786d673a69c9e5f40c3a8a639f9fb9c20d463796e8023caa26b.webp",
-    "url": "https://www.fut.gg/players/259197-nicolas-jackson/27-151254141/",
-    "eaId": 151254141,
-    "slug": "27-151254141",
-    "price": null
+    "price": 667000
   },
   {
     "name": "Karchaoui",
@@ -179,19 +192,6 @@
     "url": "https://www.fut.gg/players/233662-sakina-karchaoui/27-50565310/",
     "eaId": 50565310,
     "slug": "27-50565310",
-    "price": null
-  },
-  {
-    "name": "Zaccagni",
-    "rating": 86,
-    "position": "LW",
-    "rarity": "Team of the week",
-    "club": "SS Lazio",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50552150.9274077099951e69674d2e15220f3999908e82a90cade5235f70e211720d6219.webp",
-    "url": "https://www.fut.gg/players/220502-mattia-zaccagni/27-50552150/",
-    "eaId": 50552150,
-    "slug": "27-50552150",
     "price": null
   },
   {
@@ -218,7 +218,7 @@
     "url": "https://www.fut.gg/players/227102-caroline-graham-hansen/27-50558750/",
     "eaId": 50558750,
     "slug": "27-50558750",
-    "price": 550000
+    "price": 570000
   },
   {
     "name": "Vitinha",
@@ -231,7 +231,7 @@
     "url": "https://www.fut.gg/players/255253-vitinha/27-50586901/",
     "eaId": 50586901,
     "slug": "27-50586901",
-    "price": 779000
+    "price": 760000
   },
   {
     "name": "de Jong",
@@ -244,19 +244,19 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 380000
+    "price": 370000
   },
   {
-    "name": "Schlotterbeck",
-    "rating": 89,
-    "position": "CB",
-    "rarity": "Thunderstruck",
-    "club": "Borussia Dortmund",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50579467.2624181333fa25cc40ccd33bf38fd5476912f86f74a66f6b41b561b3c0c1097a.webp",
-    "url": "https://www.fut.gg/players/247819-nico-schlotterbeck/27-50579467/",
-    "eaId": 50579467,
-    "slug": "27-50579467",
-    "price": null
+    "name": "Mbappé",
+    "rating": 91,
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
+    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
+    "eaId": 231747,
+    "slug": "27-231747",
+    "price": 1570000
   }
 ]
