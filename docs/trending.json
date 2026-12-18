@@ -49,7 +49,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 417000
+    "price": 402000
   },
   {
     "name": "Dembélé",
@@ -62,7 +62,20 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 570000
+    "price": 472000
+  },
+  {
+    "name": "Mbappé",
+    "rating": 91,
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
+    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
+    "eaId": 231747,
+    "slug": "27-231747",
+    "price": 1490000
   },
   {
     "name": "Álvaro Carreras",
@@ -75,7 +88,20 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 692000
+    "price": 683000
+  },
+  {
+    "name": "Lescano",
+    "rating": 77,
+    "position": "CM",
+    "rarity": "Rare",
+    "club": "Argentinos Jrs.",
+    "league": "Liga Profesional de Fútbol",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-272350.6f13004bc0191d6816e6611ffde3550a92eeffdb34d7a38d21ddbe48eac8a322.webp",
+    "url": "https://www.fut.gg/players/272350-alan-lescano/27-272350/",
+    "eaId": 272350,
+    "slug": "27-272350",
+    "price": 360000
   },
   {
     "name": "Adeyemi",
@@ -91,19 +117,6 @@
     "price": null
   },
   {
-    "name": "Mbappé",
-    "rating": 91,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
-    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
-    "eaId": 231747,
-    "slug": "27-231747",
-    "price": 1480000
-  },
-  {
     "name": "Claudia Pina",
     "rating": 90,
     "position": "LW",
@@ -114,7 +127,7 @@
     "url": "https://www.fut.gg/players/262531-claudia-pina/27-100925827/",
     "eaId": 100925827,
     "slug": "27-100925827",
-    "price": 875000
+    "price": 930000
   },
   {
     "name": "Okocha",
@@ -127,32 +140,6 @@
     "url": "https://www.fut.gg/players/570-jay-jay-okocha/27-83886650/",
     "eaId": 83886650,
     "slug": "27-83886650",
-    "price": null
-  },
-  {
-    "name": "Fernandez-Pardo",
-    "rating": 85,
-    "position": "ST",
-    "rarity": "Team of the week",
-    "club": "Newcastle Utd",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67384912.6de6bf2bdd747d94373c1def01b4c057491b5adfbfeb0e07e64ed993f6bd94c1.webp",
-    "url": "https://www.fut.gg/players/276048-matias-fernandez-pardo/27-67384912/",
-    "eaId": 67384912,
-    "slug": "27-67384912",
-    "price": null
-  },
-  {
-    "name": "Adeyemi",
-    "rating": 85,
-    "position": "RM",
-    "rarity": "Ones to Watch",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50583500.177c013061dd9dee09ec634c698c9a5ec4554e5a4ac00a68f56ac8579408ea96.webp",
-    "url": "https://www.fut.gg/players/251852-karim-adeyemi/27-50583500/",
-    "eaId": 50583500,
-    "slug": "27-50583500",
     "price": null
   },
   {
@@ -169,17 +156,30 @@
     "price": null
   },
   {
-    "name": "Lescano",
-    "rating": 77,
-    "position": "CM",
-    "rarity": "Rare",
-    "club": "Argentinos Jrs.",
-    "league": "Liga Profesional de Fútbol",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-272350.6f13004bc0191d6816e6611ffde3550a92eeffdb34d7a38d21ddbe48eac8a322.webp",
-    "url": "https://www.fut.gg/players/272350-alan-lescano/27-272350/",
-    "eaId": 272350,
-    "slug": "27-272350",
-    "price": 359000
+    "name": "Fernandez-Pardo",
+    "rating": 85,
+    "position": "ST",
+    "rarity": "Team of the week",
+    "club": "Newcastle Utd",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67384912.6de6bf2bdd747d94373c1def01b4c057491b5adfbfeb0e07e64ed993f6bd94c1.webp",
+    "url": "https://www.fut.gg/players/276048-matias-fernandez-pardo/27-67384912/",
+    "eaId": 67384912,
+    "slug": "27-67384912",
+    "price": null
+  },
+  {
+    "name": "Salah",
+    "rating": 90,
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Trabzonspor",
+    "league": "Trendyol Süper Lig",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100872627.95d1c50804284c32433479e47fd5cfa48c2c29344352ad2ef4e3c24628128e7f.webp",
+    "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
+    "eaId": 100872627,
+    "slug": "27-100872627",
+    "price": 333000
   },
   {
     "name": "Lampard",
@@ -208,17 +208,17 @@
     "price": null
   },
   {
-    "name": "Salah",
-    "rating": 90,
+    "name": "Adeyemi",
+    "rating": 85,
     "position": "RM",
-    "rarity": "Thunderstruck",
-    "club": "Trabzonspor",
-    "league": "Trendyol Süper Lig",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100872627.95d1c50804284c32433479e47fd5cfa48c2c29344352ad2ef4e3c24628128e7f.webp",
-    "url": "https://www.fut.gg/players/209331-mohamed-salah/27-100872627/",
-    "eaId": 100872627,
-    "slug": "27-100872627",
-    "price": 333000
+    "rarity": "Ones to Watch",
+    "club": "FC Barcelona",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50583500.177c013061dd9dee09ec634c698c9a5ec4554e5a4ac00a68f56ac8579408ea96.webp",
+    "url": "https://www.fut.gg/players/251852-karim-adeyemi/27-50583500/",
+    "eaId": 50583500,
+    "slug": "27-50583500",
+    "price": null
   },
   {
     "name": "Alvarez",
@@ -244,19 +244,19 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 394000
+    "price": 360000
   },
   {
-    "name": "Ødegaard",
-    "rating": 88,
-    "position": "CAM",
-    "rarity": "Team of the week",
-    "club": "Arsenal",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117663177.740a1418920f86fac59d0c2a910e0f4f5ebb02e4897534ee469a63560b1a28d5.webp",
-    "url": "https://www.fut.gg/players/222665-martin-odegaard/27-117663177/",
-    "eaId": 117663177,
-    "slug": "27-117663177",
-    "price": null
+    "name": "Claudia Pina",
+    "rating": 89,
+    "position": "LW",
+    "rarity": "Rare",
+    "club": "FC Barcelona",
+    "league": "Liga F",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-262531.c3c6f3e70f27197a03a41f241cbd2fe035cf0d0d807333df7f55a139d3af7bf1.webp",
+    "url": "https://www.fut.gg/players/262531-claudia-pina/27-262531/",
+    "eaId": 262531,
+    "slug": "27-262531",
+    "price": 175000
   }
 ]
