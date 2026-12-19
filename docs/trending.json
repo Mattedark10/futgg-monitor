@@ -75,7 +75,7 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
     "eaId": 100853338,
     "slug": "27-100853338",
-    "price": 369000
+    "price": 397000
   },
   {
     "name": "Barcola",
@@ -88,7 +88,7 @@
     "url": "https://www.fut.gg/players/264652-bradley-barcola/27-100927948/",
     "eaId": 100927948,
     "slug": "27-100927948",
-    "price": 290000
+    "price": null
   },
   {
     "name": "Nico Paz",
@@ -101,19 +101,6 @@
     "url": "https://www.fut.gg/players/277846-nicolas-paz-martinez-nico-paz/27-151272790/",
     "eaId": 151272790,
     "slug": "27-151272790",
-    "price": null
-  },
-  {
-    "name": "McBurnie",
-    "rating": 87,
-    "position": "ST",
-    "rarity": "Winter Wildcards Red",
-    "club": "Hull City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117660543.5f4783f03b62714419f2550215dc1c1e2682329e9588a35a4af1624fea4aeee4.webp",
-    "url": "https://www.fut.gg/players/220031-oli-mcburnie/27-117660543/",
-    "eaId": 117660543,
-    "slug": "27-117660543",
     "price": null
   },
   {
@@ -130,19 +117,6 @@
     "price": null
   },
   {
-    "name": "Morgan",
-    "rating": 87,
-    "position": "RW",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100889597.381ba7e2735bd126f7ae036556284ae9a9fbd1beb2513ab1dd21f56163e2a5c1.webp",
-    "url": "https://www.fut.gg/players/226301-morgan/27-100889597/",
-    "eaId": 100889597,
-    "slug": "27-100889597",
-    "price": null
-  },
-  {
     "name": "Estêvão",
     "rating": 90,
     "position": "RM",
@@ -154,32 +128,6 @@
     "eaId": 50408335,
     "slug": "27-50408335",
     "price": 300000
-  },
-  {
-    "name": "Hernández",
-    "rating": 87,
-    "position": "CM",
-    "rarity": "Winter Wildcards",
-    "club": "Al Hilal",
-    "league": "ROSHN Saudi League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564304.35c32756768b272c71ef4dcf7fe07cc888a72a16c76bdc681d398a579616fee3.webp",
-    "url": "https://www.fut.gg/players/232656-theo-hernandez/27-50564304/",
-    "eaId": 50564304,
-    "slug": "27-50564304",
-    "price": null
-  },
-  {
-    "name": "Upamecano",
-    "rating": 90,
-    "position": "CDM",
-    "rarity": "Winter Wildcards",
-    "club": "FC Bayern München",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84115638.f4ef3c622f2f8ad281755fe580dd78b577f2d0726058ae2e2620a7cdd049dfbd.webp",
-    "url": "https://www.fut.gg/players/229558-dayot-upamecano/27-84115638/",
-    "eaId": 84115638,
-    "slug": "27-84115638",
-    "price": 339000
   },
   {
     "name": "Aimar",
@@ -195,6 +143,45 @@
     "price": null
   },
   {
+    "name": "Morgan",
+    "rating": 87,
+    "position": "RW",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100889597.381ba7e2735bd126f7ae036556284ae9a9fbd1beb2513ab1dd21f56163e2a5c1.webp",
+    "url": "https://www.fut.gg/players/226301-morgan/27-100889597/",
+    "eaId": 100889597,
+    "slug": "27-100889597",
+    "price": null
+  },
+  {
+    "name": "McBurnie",
+    "rating": 87,
+    "position": "ST",
+    "rarity": "Winter Wildcards Red",
+    "club": "Hull City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117660543.5f4783f03b62714419f2550215dc1c1e2682329e9588a35a4af1624fea4aeee4.webp",
+    "url": "https://www.fut.gg/players/220031-oli-mcburnie/27-117660543/",
+    "eaId": 117660543,
+    "slug": "27-117660543",
+    "price": null
+  },
+  {
+    "name": "Hernández",
+    "rating": 87,
+    "position": "CM",
+    "rarity": "Winter Wildcards",
+    "club": "Al Hilal",
+    "league": "ROSHN Saudi League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564304.35c32756768b272c71ef4dcf7fe07cc888a72a16c76bdc681d398a579616fee3.webp",
+    "url": "https://www.fut.gg/players/232656-theo-hernandez/27-50564304/",
+    "eaId": 50564304,
+    "slug": "27-50564304",
+    "price": null
+  },
+  {
     "name": "Dembélé",
     "rating": 90,
     "position": "ST",
@@ -205,7 +192,20 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 449000
+    "price": 439000
+  },
+  {
+    "name": "Upamecano",
+    "rating": 90,
+    "position": "CDM",
+    "rarity": "Winter Wildcards",
+    "club": "FC Bayern München",
+    "league": "Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84115638.f4ef3c622f2f8ad281755fe580dd78b577f2d0726058ae2e2620a7cdd049dfbd.webp",
+    "url": "https://www.fut.gg/players/229558-dayot-upamecano/27-84115638/",
+    "eaId": 84115638,
+    "slug": "27-84115638",
+    "price": null
   },
   {
     "name": "Mbappé",
@@ -218,7 +218,7 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1302000
+    "price": 1328000
   },
   {
     "name": "Jairzinho",
@@ -231,7 +231,20 @@
     "url": "https://www.fut.gg/players/268513-jairzinho/27-100931809/",
     "eaId": 100931809,
     "slug": "27-100931809",
-    "price": 1230000
+    "price": 1196000
+  },
+  {
+    "name": "Álvaro Carreras",
+    "rating": 89,
+    "position": "LB",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 718000
   },
   {
     "name": "Ona Batlle",
@@ -245,18 +258,5 @@
     "eaId": 50585084,
     "slug": "27-50585084",
     "price": null
-  },
-  {
-    "name": "Maradona",
-    "rating": 96,
-    "position": "CAM",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84076122.abbc07bb19c6f1db1a3a11e32a102b05d5b7ed07e869ad0ad9eaca8750e15b36.webp",
-    "url": "https://www.fut.gg/players/190042-diego-maradona/27-84076122/",
-    "eaId": 84076122,
-    "slug": "27-84076122",
-    "price": 7000000
   }
 ]
