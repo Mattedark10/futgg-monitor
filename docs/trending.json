@@ -39,19 +39,6 @@
     "price": null
   },
   {
-    "name": "McBurnie",
-    "rating": 87,
-    "position": "ST",
-    "rarity": "Winter Wildcards Red",
-    "club": "Hull City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117660543.5f4783f03b62714419f2550215dc1c1e2682329e9588a35a4af1624fea4aeee4.webp",
-    "url": "https://www.fut.gg/players/220031-oli-mcburnie/27-117660543/",
-    "eaId": 117660543,
-    "slug": "27-117660543",
-    "price": null
-  },
-  {
     "name": "Maradona",
     "rating": 87,
     "position": "CAM",
@@ -62,7 +49,7 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
     "eaId": 100853338,
     "slug": "27-100853338",
-    "price": 398000
+    "price": 397000
   },
   {
     "name": "Barcola",
@@ -75,7 +62,20 @@
     "url": "https://www.fut.gg/players/264652-bradley-barcola/27-100927948/",
     "eaId": 100927948,
     "slug": "27-100927948",
-    "price": 320000
+    "price": 324000
+  },
+  {
+    "name": "McBurnie",
+    "rating": 87,
+    "position": "ST",
+    "rarity": "Winter Wildcards Red",
+    "club": "Hull City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117660543.5f4783f03b62714419f2550215dc1c1e2682329e9588a35a4af1624fea4aeee4.webp",
+    "url": "https://www.fut.gg/players/220031-oli-mcburnie/27-117660543/",
+    "eaId": 117660543,
+    "slug": "27-117660543",
+    "price": null
   },
   {
     "name": "Nico Paz",
@@ -153,7 +153,7 @@
     "url": "https://www.fut.gg/players/231866-rodri/27-67340730/",
     "eaId": 67340730,
     "slug": "27-67340730",
-    "price": 864000
+    "price": 970000
   },
   {
     "name": "Jairzinho",
@@ -166,7 +166,20 @@
     "url": "https://www.fut.gg/players/268513-jairzinho/27-100931809/",
     "eaId": 100931809,
     "slug": "27-100931809",
-    "price": 1430000
+    "price": 1300000
+  },
+  {
+    "name": "Maradona",
+    "rating": 96,
+    "position": "CAM",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84076122.3096b1b803e1f87e66f354a1526947960fbfb8779fe276fb42774413890a0f9d.webp",
+    "url": "https://www.fut.gg/players/190042-diego-maradona/27-84076122/",
+    "eaId": 84076122,
+    "slug": "27-84076122",
+    "price": 7998000
   },
   {
     "name": "Ona Batlle",
@@ -182,17 +195,17 @@
     "price": null
   },
   {
-    "name": "Maradona",
-    "rating": 96,
-    "position": "CAM",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84076122.3096b1b803e1f87e66f354a1526947960fbfb8779fe276fb42774413890a0f9d.webp",
-    "url": "https://www.fut.gg/players/190042-diego-maradona/27-84076122/",
-    "eaId": 84076122,
-    "slug": "27-84076122",
-    "price": 6988000
+    "name": "Di María",
+    "rating": 88,
+    "position": "RW",
+    "rarity": "Winter Wildcards",
+    "club": "Rosario Central ",
+    "league": "Liga Profesional de Fútbol",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50515546.463f31283d032ac03a0eb4c8f9ce49f7dcabe9a6f69a9c58416e48303c636d79.webp",
+    "url": "https://www.fut.gg/players/183898-angel-di-maria/27-50515546/",
+    "eaId": 50515546,
+    "slug": "27-50515546",
+    "price": null
   },
   {
     "name": "Pajor",
@@ -205,20 +218,7 @@
     "url": "https://www.fut.gg/players/241846-ewa-pajor/27-117682358/",
     "eaId": 117682358,
     "slug": "27-117682358",
-    "price": 678000
-  },
-  {
-    "name": "Di María",
-    "rating": 88,
-    "position": "RW",
-    "rarity": "Winter Wildcards",
-    "club": "Rosario Central ",
-    "league": "Liga Profesional de Fútbol",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50515546.463f31283d032ac03a0eb4c8f9ce49f7dcabe9a6f69a9c58416e48303c636d79.webp",
-    "url": "https://www.fut.gg/players/183898-angel-di-maria/27-50515546/",
-    "eaId": 50515546,
-    "slug": "27-50515546",
-    "price": null
+    "price": 745000
   },
   {
     "name": "Martínez",
@@ -257,6 +257,6 @@
     "url": "https://www.fut.gg/players/1615-lilian-thuram/27-67110479/",
     "eaId": 67110479,
     "slug": "27-67110479",
-    "price": 2275000
+    "price": 2699000
   }
 ]
