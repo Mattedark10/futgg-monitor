@@ -62,7 +62,7 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
     "eaId": 100853338,
     "slug": "27-100853338",
-    "price": 467000
+    "price": 398000
   },
   {
     "name": "Barcola",
@@ -75,7 +75,7 @@
     "url": "https://www.fut.gg/players/264652-bradley-barcola/27-100927948/",
     "eaId": 100927948,
     "slug": "27-100927948",
-    "price": 356000
+    "price": 320000
   },
   {
     "name": "Nico Paz",
@@ -91,19 +91,6 @@
     "price": null
   },
   {
-    "name": "Hernández",
-    "rating": 87,
-    "position": "CM",
-    "rarity": "Winter Wildcards",
-    "club": "Al Hilal",
-    "league": "ROSHN Saudi League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564304.b639b2811064bd803dc5e5038b61acf7719c53390f9d9a17998d608b4bd04272.webp",
-    "url": "https://www.fut.gg/players/232656-theo-hernandez/27-50564304/",
-    "eaId": 50564304,
-    "slug": "27-50564304",
-    "price": null
-  },
-  {
     "name": "Morgan",
     "rating": 87,
     "position": "RW",
@@ -114,6 +101,19 @@
     "url": "https://www.fut.gg/players/226301-morgan/27-100889597/",
     "eaId": 100889597,
     "slug": "27-100889597",
+    "price": null
+  },
+  {
+    "name": "Hernández",
+    "rating": 87,
+    "position": "CM",
+    "rarity": "Winter Wildcards",
+    "club": "Al Hilal",
+    "league": "ROSHN Saudi League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564304.b639b2811064bd803dc5e5038b61acf7719c53390f9d9a17998d608b4bd04272.webp",
+    "url": "https://www.fut.gg/players/232656-theo-hernandez/27-50564304/",
+    "eaId": 50564304,
+    "slug": "27-50564304",
     "price": null
   },
   {
@@ -153,7 +153,7 @@
     "url": "https://www.fut.gg/players/231866-rodri/27-67340730/",
     "eaId": 67340730,
     "slug": "27-67340730",
-    "price": 1000000
+    "price": 864000
   },
   {
     "name": "Jairzinho",
@@ -166,7 +166,7 @@
     "url": "https://www.fut.gg/players/268513-jairzinho/27-100931809/",
     "eaId": 100931809,
     "slug": "27-100931809",
-    "price": 1438000
+    "price": 1430000
   },
   {
     "name": "Ona Batlle",
@@ -192,7 +192,7 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-84076122/",
     "eaId": 84076122,
     "slug": "27-84076122",
-    "price": 7004000
+    "price": 6988000
   },
   {
     "name": "Pajor",
@@ -205,7 +205,7 @@
     "url": "https://www.fut.gg/players/241846-ewa-pajor/27-117682358/",
     "eaId": 117682358,
     "slug": "27-117682358",
-    "price": 787000
+    "price": 678000
   },
   {
     "name": "Di María",
@@ -257,6 +257,6 @@
     "url": "https://www.fut.gg/players/1615-lilian-thuram/27-67110479/",
     "eaId": 67110479,
     "slug": "27-67110479",
-    "price": 2170000
+    "price": 2275000
   }
 ]
