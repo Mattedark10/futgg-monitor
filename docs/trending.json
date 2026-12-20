@@ -75,7 +75,7 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
     "eaId": 100853338,
     "slug": "27-100853338",
-    "price": 384000
+    "price": 345000
   },
   {
     "name": "Barcola",
@@ -114,7 +114,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 310000
+    "price": 304000
   },
   {
     "name": "Aimar",
@@ -127,19 +127,6 @@
     "url": "https://www.fut.gg/players/10959-pablo-cesar-aimar/27-83897039/",
     "eaId": 83897039,
     "slug": "27-83897039",
-    "price": null
-  },
-  {
-    "name": "Thuram",
-    "rating": 87,
-    "position": "RB",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83887695.4335b02b440490b11b63e4ef98b34d16d17d69b5e44b1b5a948bae754157f232.webp",
-    "url": "https://www.fut.gg/players/1615-lilian-thuram/27-83887695/",
-    "eaId": 83887695,
-    "slug": "27-83887695",
     "price": null
   },
   {
@@ -156,6 +143,19 @@
     "price": null
   },
   {
+    "name": "Thuram",
+    "rating": 87,
+    "position": "RB",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83887695.4335b02b440490b11b63e4ef98b34d16d17d69b5e44b1b5a948bae754157f232.webp",
+    "url": "https://www.fut.gg/players/1615-lilian-thuram/27-83887695/",
+    "eaId": 83887695,
+    "slug": "27-83887695",
+    "price": null
+  },
+  {
     "name": "Dembélé",
     "rating": 90,
     "position": "ST",
@@ -166,7 +166,7 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 444000
+    "price": 450000
   },
   {
     "name": "Mbappé",
@@ -179,20 +179,20 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1346000
+    "price": 1354000
   },
   {
-    "name": "Morgan",
-    "rating": 87,
-    "position": "RW",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100889597.381ba7e2735bd126f7ae036556284ae9a9fbd1beb2513ab1dd21f56163e2a5c1.webp",
-    "url": "https://www.fut.gg/players/226301-morgan/27-100889597/",
-    "eaId": 100889597,
-    "slug": "27-100889597",
-    "price": null
+    "name": "Álvaro Carreras",
+    "rating": 89,
+    "position": "LB",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 727000
   },
   {
     "name": "Upamecano",
@@ -208,17 +208,17 @@
     "price": null
   },
   {
-    "name": "Álvaro Carreras",
-    "rating": 89,
-    "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 715000
+    "name": "Morgan",
+    "rating": 87,
+    "position": "RW",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100889597.381ba7e2735bd126f7ae036556284ae9a9fbd1beb2513ab1dd21f56163e2a5c1.webp",
+    "url": "https://www.fut.gg/players/226301-morgan/27-100889597/",
+    "eaId": 100889597,
+    "slug": "27-100889597",
+    "price": null
   },
   {
     "name": "de Jong",
@@ -231,19 +231,19 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 424000
+    "price": 430000
   },
   {
-    "name": "McBurnie",
-    "rating": 87,
-    "position": "ST",
-    "rarity": "Winter Wildcards Red",
-    "club": "Hull City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117660543.5f4783f03b62714419f2550215dc1c1e2682329e9588a35a4af1624fea4aeee4.webp",
-    "url": "https://www.fut.gg/players/220031-oli-mcburnie/27-117660543/",
-    "eaId": 117660543,
-    "slug": "27-117660543",
+    "name": "Gerrard",
+    "rating": 91,
+    "position": "CM",
+    "rarity": "PL Barclaysmen ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83899823.acedc93f73d35e10b369e0684e9b9efb5b5809ef47bbb5aa57f92927f3720540.webp",
+    "url": "https://www.fut.gg/players/13743-steven-gerrard/27-83899823/",
+    "eaId": 83899823,
+    "slug": "27-83899823",
     "price": null
   },
   {
