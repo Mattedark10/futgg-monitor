@@ -1,5 +1,83 @@
 [
   {
+    "name": "De Gea",
+    "rating": 87,
+    "position": "GK",
+    "rarity": "Star Performer",
+    "club": "ACF Fiorentina",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67301944.00e85ee7c3ba78d19c4dd02bc7f56bf30541c71ee91f1a7debcba9ed895d2d75.webp",
+    "url": "https://www.fut.gg/players/193080-de-gea/27-67301944/",
+    "eaId": 67301944,
+    "slug": "27-67301944",
+    "price": null
+  },
+  {
+    "name": "Dumfries",
+    "rating": 87,
+    "position": "CB",
+    "rarity": "Winter Wildcards Red",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564744.fc17bd77d42b5056fe8e46f05fb95f7696314ed540f1a409cf78cf3aa2922a66.webp",
+    "url": "https://www.fut.gg/players/233096-denzel-dumfries/27-50564744/",
+    "eaId": 50564744,
+    "slug": "27-50564744",
+    "price": null
+  },
+  {
+    "name": "Cherki",
+    "rating": 89,
+    "position": "CAM",
+    "rarity": "Star Performer",
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67360434.648a518b29b451be74e43dcf6256f27600a953051d58456612eb75cfbb07f62d.webp",
+    "url": "https://www.fut.gg/players/251570-rayan-cherki/27-67360434/",
+    "eaId": 67360434,
+    "slug": "27-67360434",
+    "price": null
+  },
+  {
+    "name": "Timber",
+    "rating": 87,
+    "position": "CM",
+    "rarity": "Star Performer",
+    "club": "Crystal Palace",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67360670.ee3ac65e807ab295e30f9f0f6290c111cece99887a4d9ca5bb27c9ff1a10df75.webp",
+    "url": "https://www.fut.gg/players/251806-quinten-timber/27-67360670/",
+    "eaId": 67360670,
+    "slug": "27-67360670",
+    "price": null
+  },
+  {
+    "name": "McConnell",
+    "rating": 86,
+    "position": "CM",
+    "rarity": "Star Performer",
+    "club": "Liverpool",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609940.b2481d5324ef738cd3eedc4726b705b5ec2abf813319e3e5ae652746e1a808e1.webp",
+    "url": "https://www.fut.gg/players/278292-james-mcconnell/27-50609940/",
+    "eaId": 50609940,
+    "slug": "27-50609940",
+    "price": null
+  },
+  {
+    "name": "Mbangula",
+    "rating": 86,
+    "position": "CAM",
+    "rarity": "Star Performer",
+    "club": "Bologna FC",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-134292294.e928532663b0218b71d7077265ddf8ac8fb40ea17b3c2098792d9b0133657399.webp",
+    "url": "https://www.fut.gg/players/74566-samuel-mbangula/27-134292294/",
+    "eaId": 134292294,
+    "slug": "27-134292294",
+    "price": null
+  },
+  {
     "name": "Modrić",
     "rating": 89,
     "position": "CM",
@@ -10,6 +88,19 @@
     "url": "https://www.fut.gg/players/177003-luka-modric/27-117617515/",
     "eaId": 117617515,
     "slug": "27-117617515",
+    "price": null
+  },
+  {
+    "name": "Laborda",
+    "rating": 87,
+    "position": "CB",
+    "rarity": "Star Performer",
+    "club": "Whitecaps FC",
+    "league": "Major League Soccer",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50584944.4d9016e24f30119d5d191823cfea41bdcf3baa522ebedfeb0f85680b4e71b3b5.webp",
+    "url": "https://www.fut.gg/players/253296-mathias-laborda/27-50584944/",
+    "eaId": 50584944,
+    "slug": "27-50584944",
     "price": null
   },
   {
@@ -26,6 +117,19 @@
     "price": null
   },
   {
+    "name": "Walker",
+    "rating": 86,
+    "position": "RB",
+    "rarity": "Winter Wildcards",
+    "club": "Burnley",
+    "league": "EFL Championship",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50520025.e534e56cdc405cb382eae3913d873b530d52581b8a9f301ad50eeb1bf014c555.webp",
+    "url": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
+    "eaId": 50520025,
+    "slug": "27-50520025",
+    "price": null
+  },
+  {
     "name": "Jairzinho",
     "rating": 87,
     "position": "RW",
@@ -39,17 +143,17 @@
     "price": null
   },
   {
-    "name": "Walker",
-    "rating": 86,
-    "position": "RB",
-    "rarity": "Winter Wildcards",
-    "club": "Burnley",
-    "league": "EFL Championship",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50520025.e534e56cdc405cb382eae3913d873b530d52581b8a9f301ad50eeb1bf014c555.webp",
-    "url": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
-    "eaId": 50520025,
-    "slug": "27-50520025",
-    "price": null
+    "name": "Estêvão",
+    "rating": 90,
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.2624961656cf11c2328fee5ca39fdd8645a7be9c29fde70bec389df5d2f539e0.webp",
+    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
+    "eaId": 50408335,
+    "slug": "27-50408335",
+    "price": 302000
   },
   {
     "name": "Barcola",
@@ -75,7 +179,7 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
     "eaId": 100853338,
     "slug": "27-100853338",
-    "price": 325000
+    "price": 328000
   },
   {
     "name": "Nico Paz",
@@ -91,19 +195,6 @@
     "price": null
   },
   {
-    "name": "Estêvão",
-    "rating": 90,
-    "position": "RM",
-    "rarity": "Thunderstruck",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.2624961656cf11c2328fee5ca39fdd8645a7be9c29fde70bec389df5d2f539e0.webp",
-    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
-    "eaId": 50408335,
-    "slug": "27-50408335",
-    "price": 312000
-  },
-  {
     "name": "Álvaro Carreras",
     "rating": 81,
     "position": "LB",
@@ -117,30 +208,17 @@
     "price": null
   },
   {
-    "name": "Hamšík",
+    "name": "Álvaro Carreras",
     "rating": 89,
-    "position": "ST",
-    "rarity": "Winter Wildcards Hero Red",
-    "club": "HERO",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84057957.edc0260489013a9dbe25af80ef8bf8701b5ddb7cbafe1aed6d00f2f72676af44.webp",
-    "url": "https://www.fut.gg/players/171877-marek-hamsik/27-84057957/",
-    "eaId": 84057957,
-    "slug": "27-84057957",
-    "price": null
-  },
-  {
-    "name": "Geovany Quenda",
-    "rating": 87,
-    "position": "LW",
-    "rarity": "Winter Wildcards Red",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50610692.c77d7e096ef34fd2ea405c02a5e80481b4acff194dfb6d1bc8a6c22565121c7b.webp",
-    "url": "https://www.fut.gg/players/279044-geovany-tcherno-quenda-geovany-quenda/27-50610692/",
-    "eaId": 50610692,
-    "slug": "27-50610692",
-    "price": null
+    "position": "LB",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 677000
   },
   {
     "name": "Aimar",
@@ -169,94 +247,16 @@
     "price": null
   },
   {
-    "name": "Dembélé",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
-    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
-    "eaId": 231443,
-    "slug": "27-231443",
-    "price": 445000
-  },
-  {
-    "name": "Álvaro Carreras",
-    "rating": 89,
-    "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 703000
-  },
-  {
-    "name": "Mbappé",
-    "rating": 91,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
-    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
-    "eaId": 231747,
-    "slug": "27-231747",
-    "price": 1289000
-  },
-  {
-    "name": "Hernández",
+    "name": "Geovany Quenda",
     "rating": 87,
-    "position": "CM",
-    "rarity": "Winter Wildcards",
-    "club": "Al Hilal",
-    "league": "ROSHN Saudi League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564304.35c32756768b272c71ef4dcf7fe07cc888a72a16c76bdc681d398a579616fee3.webp",
-    "url": "https://www.fut.gg/players/232656-theo-hernandez/27-50564304/",
-    "eaId": 50564304,
-    "slug": "27-50564304",
-    "price": null
-  },
-  {
-    "name": "Adama Traoré",
-    "rating": 88,
-    "position": "ST",
+    "position": "LW",
     "rarity": "Winter Wildcards Red",
-    "club": "RC Deportivo",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50545604.f3c67e57d7ef5ea3a02f0072d8a5662cb4cf1f1ee5e69fd38101610ffd92bb63.webp",
-    "url": "https://www.fut.gg/players/213956-adama-traore/27-50545604/",
-    "eaId": 50545604,
-    "slug": "27-50545604",
-    "price": null
-  },
-  {
-    "name": "Gerrard",
-    "rating": 91,
-    "position": "CM",
-    "rarity": "PL Barclaysmen ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83899823.acedc93f73d35e10b369e0684e9b9efb5b5809ef47bbb5aa57f92927f3720540.webp",
-    "url": "https://www.fut.gg/players/13743-steven-gerrard/27-83899823/",
-    "eaId": 83899823,
-    "slug": "27-83899823",
-    "price": null
-  },
-  {
-    "name": "Cambiaso",
-    "rating": 87,
-    "position": "LB",
-    "rarity": "Festive Showdown Upgrade",
-    "club": "Juventus FC",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50590614.92e9beac2614d6f6ed9d0f178dc9a15f12b901a4c3c6e160153768b3a53144b5.webp",
-    "url": "https://www.fut.gg/players/258966-andrea-cambiaso/27-50590614/",
-    "eaId": 50590614,
-    "slug": "27-50590614",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50610692.c77d7e096ef34fd2ea405c02a5e80481b4acff194dfb6d1bc8a6c22565121c7b.webp",
+    "url": "https://www.fut.gg/players/279044-geovany-tcherno-quenda-geovany-quenda/27-50610692/",
+    "eaId": 50610692,
+    "slug": "27-50610692",
     "price": null
   }
 ]
