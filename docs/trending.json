@@ -26,16 +26,16 @@
     "price": null
   },
   {
-    "name": "Geovany Quenda",
-    "rating": 87,
-    "position": "LW",
+    "name": "O'Reilly",
+    "rating": 88,
+    "position": "CDM",
     "rarity": "Winter Wildcards Red",
-    "club": "Chelsea",
+    "club": "Manchester City",
     "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50610692.c77d7e096ef34fd2ea405c02a5e80481b4acff194dfb6d1bc8a6c22565121c7b.webp",
-    "url": "https://www.fut.gg/players/279044-geovany-tcherno-quenda-geovany-quenda/27-50610692/",
-    "eaId": 50610692,
-    "slug": "27-50610692",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609075.87712b88b11d0a2f4bd203e8f6e708afdecfba8078d0f3e0e9d8269c8cb7bcb1.webp",
+    "url": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/",
+    "eaId": 50609075,
+    "slug": "27-50609075",
     "price": null
   },
   {
@@ -52,16 +52,16 @@
     "price": null
   },
   {
-    "name": "O'Reilly",
-    "rating": 88,
-    "position": "CDM",
+    "name": "Geovany Quenda",
+    "rating": 87,
+    "position": "LW",
     "rarity": "Winter Wildcards Red",
-    "club": "Manchester City",
+    "club": "Chelsea",
     "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609075.87712b88b11d0a2f4bd203e8f6e708afdecfba8078d0f3e0e9d8269c8cb7bcb1.webp",
-    "url": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/",
-    "eaId": 50609075,
-    "slug": "27-50609075",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50610692.c77d7e096ef34fd2ea405c02a5e80481b4acff194dfb6d1bc8a6c22565121c7b.webp",
+    "url": "https://www.fut.gg/players/279044-geovany-tcherno-quenda-geovany-quenda/27-50610692/",
+    "eaId": 50610692,
+    "slug": "27-50610692",
     "price": null
   },
   {
@@ -78,19 +78,6 @@
     "price": null
   },
   {
-    "name": "Walker",
-    "rating": 86,
-    "position": "RB",
-    "rarity": "Winter Wildcards",
-    "club": "Burnley",
-    "league": "EFL Championship",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50520025.e534e56cdc405cb382eae3913d873b530d52581b8a9f301ad50eeb1bf014c555.webp",
-    "url": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
-    "eaId": 50520025,
-    "slug": "27-50520025",
-    "price": null
-  },
-  {
     "name": "Barcola",
     "rating": 90,
     "position": "ST",
@@ -104,6 +91,19 @@
     "price": null
   },
   {
+    "name": "Walker",
+    "rating": 86,
+    "position": "RB",
+    "rarity": "Winter Wildcards",
+    "club": "Burnley",
+    "league": "EFL Championship",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50520025.e534e56cdc405cb382eae3913d873b530d52581b8a9f301ad50eeb1bf014c555.webp",
+    "url": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
+    "eaId": 50520025,
+    "slug": "27-50520025",
+    "price": null
+  },
+  {
     "name": "Maradona",
     "rating": 87,
     "position": "CAM",
@@ -114,7 +114,7 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
     "eaId": 100853338,
     "slug": "27-100853338",
-    "price": 349000
+    "price": 325000
   },
   {
     "name": "Nico Paz",
@@ -140,7 +140,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 303000
+    "price": 295000
   },
   {
     "name": "Aimar",
@@ -179,20 +179,7 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 454000
-  },
-  {
-    "name": "Adama Traoré",
-    "rating": 88,
-    "position": "ST",
-    "rarity": "Winter Wildcards Red",
-    "club": "RC Deportivo",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50545604.f3c67e57d7ef5ea3a02f0072d8a5662cb4cf1f1ee5e69fd38101610ffd92bb63.webp",
-    "url": "https://www.fut.gg/players/213956-adama-traore/27-50545604/",
-    "eaId": 50545604,
-    "slug": "27-50545604",
-    "price": null
+    "price": 444000
   },
   {
     "name": "Hernández",
@@ -218,7 +205,7 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 700000
+    "price": 720000
   },
   {
     "name": "Mbappé",
@@ -231,7 +218,20 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1310000
+    "price": 1288000
+  },
+  {
+    "name": "Adama Traoré",
+    "rating": 88,
+    "position": "ST",
+    "rarity": "Winter Wildcards Red",
+    "club": "RC Deportivo",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50545604.f3c67e57d7ef5ea3a02f0072d8a5662cb4cf1f1ee5e69fd38101610ffd92bb63.webp",
+    "url": "https://www.fut.gg/players/213956-adama-traore/27-50545604/",
+    "eaId": 50545604,
+    "slug": "27-50545604",
+    "price": null
   },
   {
     "name": "Gerrard",
@@ -247,16 +247,16 @@
     "price": null
   },
   {
-    "name": "Morgan",
-    "rating": 87,
-    "position": "RW",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100889597.381ba7e2735bd126f7ae036556284ae9a9fbd1beb2513ab1dd21f56163e2a5c1.webp",
-    "url": "https://www.fut.gg/players/226301-morgan/27-100889597/",
-    "eaId": 100889597,
-    "slug": "27-100889597",
+    "name": "Havertz",
+    "rating": 88,
+    "position": "ST",
+    "rarity": "Festive Showdown Upgrade",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50567438.dd9ca5a1c9f397048c2ee593f16b36c29d0cc4d890f8602f058d59009487dec1.webp",
+    "url": "https://www.fut.gg/players/235790-kai-havertz/27-50567438/",
+    "eaId": 50567438,
+    "slug": "27-50567438",
     "price": null
   }
 ]
