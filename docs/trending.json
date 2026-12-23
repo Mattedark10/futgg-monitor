@@ -36,7 +36,7 @@
     "url": "https://www.fut.gg/players/251570-rayan-cherki/27-67360434/",
     "eaId": 67360434,
     "slug": "27-67360434",
-    "price": null
+    "price": 687000
   },
   {
     "name": "Timber",
@@ -140,7 +140,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 302000
+    "price": 300000
   },
   {
     "name": "Jairzinho",
@@ -156,6 +156,19 @@
     "price": null
   },
   {
+    "name": "Álvaro Carreras",
+    "rating": 89,
+    "position": "LB",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 681000
+  },
+  {
     "name": "Barcola",
     "rating": 90,
     "position": "ST",
@@ -167,19 +180,6 @@
     "eaId": 100927948,
     "slug": "27-100927948",
     "price": null
-  },
-  {
-    "name": "Álvaro Carreras",
-    "rating": 89,
-    "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 685000
   },
   {
     "name": "Álvaro Carreras",
@@ -218,7 +218,7 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
     "eaId": 100853338,
     "slug": "27-100853338",
-    "price": 320000
+    "price": 325000
   },
   {
     "name": "Aimar",
@@ -247,16 +247,16 @@
     "price": null
   },
   {
-    "name": "Dembélé",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
-    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
-    "eaId": 231443,
-    "slug": "27-231443",
-    "price": 440000
+    "name": "de Jong",
+    "rating": 91,
+    "position": "CM",
+    "rarity": "Thunderstruck",
+    "club": "FC Barcelona",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.f8e736c26d730f26e7caa402b38be20054cf83791d529e6549ccc92914524958.webp",
+    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
+    "eaId": 50560350,
+    "slug": "27-50560350",
+    "price": 402000
   }
 ]
