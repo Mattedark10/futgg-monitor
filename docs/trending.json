@@ -36,7 +36,7 @@
     "url": "https://www.fut.gg/players/251570-rayan-cherki/27-67360434/",
     "eaId": 67360434,
     "slug": "27-67360434",
-    "price": 687000
+    "price": 600000
   },
   {
     "name": "Timber",
@@ -49,7 +49,7 @@
     "url": "https://www.fut.gg/players/251806-quinten-timber/27-67360670/",
     "eaId": 67360670,
     "slug": "27-67360670",
-    "price": null
+    "price": 397000
   },
   {
     "name": "McConnell",
@@ -104,19 +104,6 @@
     "price": null
   },
   {
-    "name": "O'Reilly",
-    "rating": 88,
-    "position": "CDM",
-    "rarity": "Winter Wildcards Red",
-    "club": "Manchester City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609075.87712b88b11d0a2f4bd203e8f6e708afdecfba8078d0f3e0e9d8269c8cb7bcb1.webp",
-    "url": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/",
-    "eaId": 50609075,
-    "slug": "27-50609075",
-    "price": null
-  },
-  {
     "name": "Walker",
     "rating": 86,
     "position": "RB",
@@ -140,19 +127,19 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 300000
+    "price": 309000
   },
   {
-    "name": "Jairzinho",
-    "rating": 87,
-    "position": "RW",
-    "rarity": "Winter Wildcards ICON Red",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154593.8ee9d342bc2170cf0b0aa98a545af416ac3e48a52fa58a07689506b15a6f7022.webp",
-    "url": "https://www.fut.gg/players/268513-jairzinho/27-84154593/",
-    "eaId": 84154593,
-    "slug": "27-84154593",
+    "name": "O'Reilly",
+    "rating": 88,
+    "position": "CDM",
+    "rarity": "Winter Wildcards Red",
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609075.87712b88b11d0a2f4bd203e8f6e708afdecfba8078d0f3e0e9d8269c8cb7bcb1.webp",
+    "url": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/",
+    "eaId": 50609075,
+    "slug": "27-50609075",
     "price": null
   },
   {
@@ -166,7 +153,20 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 681000
+    "price": 694000
+  },
+  {
+    "name": "Jairzinho",
+    "rating": 87,
+    "position": "RW",
+    "rarity": "Winter Wildcards ICON Red",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154593.8ee9d342bc2170cf0b0aa98a545af416ac3e48a52fa58a07689506b15a6f7022.webp",
+    "url": "https://www.fut.gg/players/268513-jairzinho/27-84154593/",
+    "eaId": 84154593,
+    "slug": "27-84154593",
+    "price": null
   },
   {
     "name": "Barcola",
@@ -257,6 +257,6 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 402000
+    "price": 412000
   }
 ]
