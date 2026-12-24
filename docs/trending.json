@@ -26,19 +26,6 @@
     "price": null
   },
   {
-    "name": "De Gea",
-    "rating": 87,
-    "position": "GK",
-    "rarity": "Star Performer",
-    "club": "ACF Fiorentina",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67301944.00e85ee7c3ba78d19c4dd02bc7f56bf30541c71ee91f1a7debcba9ed895d2d75.webp",
-    "url": "https://www.fut.gg/players/193080-de-gea/27-67301944/",
-    "eaId": 67301944,
-    "slug": "27-67301944",
-    "price": null
-  },
-  {
     "name": "Kolo Muani",
     "rating": 82,
     "position": "LW",
@@ -49,6 +36,19 @@
     "url": "https://www.fut.gg/players/237679-randal-kolo-muani/27-50569327/",
     "eaId": 50569327,
     "slug": "27-50569327",
+    "price": null
+  },
+  {
+    "name": "De Gea",
+    "rating": 87,
+    "position": "GK",
+    "rarity": "Star Performer",
+    "club": "ACF Fiorentina",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67301944.00e85ee7c3ba78d19c4dd02bc7f56bf30541c71ee91f1a7debcba9ed895d2d75.webp",
+    "url": "https://www.fut.gg/players/193080-de-gea/27-67301944/",
+    "eaId": 67301944,
+    "slug": "27-67301944",
     "price": null
   },
   {
@@ -117,19 +117,6 @@
     "price": null
   },
   {
-    "name": "Dumfries",
-    "rating": 87,
-    "position": "CB",
-    "rarity": "Winter Wildcards Red",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564744.fc17bd77d42b5056fe8e46f05fb95f7696314ed540f1a409cf78cf3aa2922a66.webp",
-    "url": "https://www.fut.gg/players/233096-denzel-dumfries/27-50564744/",
-    "eaId": 50564744,
-    "slug": "27-50564744",
-    "price": null
-  },
-  {
     "name": "Estêvão",
     "rating": 90,
     "position": "RM",
@@ -140,33 +127,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 298000
-  },
-  {
-    "name": "Fernández",
-    "rating": 90,
-    "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "Manchester City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67355954.396f7fc9313d05fdaee8b078eb375ed247556efbfa1db79c1b7fac7bc702a61d.webp",
-    "url": "https://www.fut.gg/players/247090-enzo-fernandez/27-67355954/",
-    "eaId": 67355954,
-    "slug": "27-67355954",
-    "price": null
-  },
-  {
-    "name": "O'Reilly",
-    "rating": 88,
-    "position": "CDM",
-    "rarity": "Winter Wildcards Red",
-    "club": "Manchester City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609075.87712b88b11d0a2f4bd203e8f6e708afdecfba8078d0f3e0e9d8269c8cb7bcb1.webp",
-    "url": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/",
-    "eaId": 50609075,
-    "slug": "27-50609075",
-    "price": null
+    "price": 318000
   },
   {
     "name": "Barcola",
@@ -182,16 +143,16 @@
     "price": null
   },
   {
-    "name": "Walker",
-    "rating": 86,
-    "position": "RB",
-    "rarity": "Winter Wildcards",
-    "club": "Burnley",
-    "league": "EFL Championship",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50520025.e534e56cdc405cb382eae3913d873b530d52581b8a9f301ad50eeb1bf014c555.webp",
-    "url": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
-    "eaId": 50520025,
-    "slug": "27-50520025",
+    "name": "Fernández",
+    "rating": 90,
+    "position": "CM",
+    "rarity": "Thunderstruck",
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67355954.396f7fc9313d05fdaee8b078eb375ed247556efbfa1db79c1b7fac7bc702a61d.webp",
+    "url": "https://www.fut.gg/players/247090-enzo-fernandez/27-67355954/",
+    "eaId": 67355954,
+    "slug": "27-67355954",
     "price": null
   },
   {
@@ -208,30 +169,30 @@
     "price": null
   },
   {
-    "name": "Modrić",
-    "rating": 89,
-    "position": "CM",
+    "name": "O'Reilly",
+    "rating": 88,
+    "position": "CDM",
     "rarity": "Winter Wildcards Red",
-    "club": "Milano FC",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117617515.dace5f7dd78ad57aacd92a692a376a165195c109dccc9a6831160399444040f8.webp",
-    "url": "https://www.fut.gg/players/177003-luka-modric/27-117617515/",
-    "eaId": 117617515,
-    "slug": "27-117617515",
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609075.87712b88b11d0a2f4bd203e8f6e708afdecfba8078d0f3e0e9d8269c8cb7bcb1.webp",
+    "url": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/",
+    "eaId": 50609075,
+    "slug": "27-50609075",
     "price": null
   },
   {
-    "name": "Timber",
+    "name": "Dumfries",
     "rating": 87,
-    "position": "CM",
-    "rarity": "Star Performer",
-    "club": "Crystal Palace",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67360670.ee3ac65e807ab295e30f9f0f6290c111cece99887a4d9ca5bb27c9ff1a10df75.webp",
-    "url": "https://www.fut.gg/players/251806-quinten-timber/27-67360670/",
-    "eaId": 67360670,
-    "slug": "27-67360670",
-    "price": 349000
+    "position": "CB",
+    "rarity": "Winter Wildcards Red",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564744.fc17bd77d42b5056fe8e46f05fb95f7696314ed540f1a409cf78cf3aa2922a66.webp",
+    "url": "https://www.fut.gg/players/233096-denzel-dumfries/27-50564744/",
+    "eaId": 50564744,
+    "slug": "27-50564744",
+    "price": null
   },
   {
     "name": "Maradona",
@@ -244,19 +205,58 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
     "eaId": 100853338,
     "slug": "27-100853338",
-    "price": 291000
+    "price": null
   },
   {
-    "name": "Álvaro Carreras",
-    "rating": 89,
+    "name": "Walker",
+    "rating": 86,
+    "position": "RB",
+    "rarity": "Winter Wildcards",
+    "club": "Burnley",
+    "league": "EFL Championship",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50520025.e534e56cdc405cb382eae3913d873b530d52581b8a9f301ad50eeb1bf014c555.webp",
+    "url": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
+    "eaId": 50520025,
+    "slug": "27-50520025",
+    "price": null
+  },
+  {
+    "name": "Dimarco",
+    "rating": 87,
     "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 705000
+    "rarity": "Team of the week",
+    "club": "Lombardia FC",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50557916.f7ebd3cff33a87a564f608a3158c3da7fca2fdc420be966a0a9c3c45f99c4ac7.webp",
+    "url": "https://www.fut.gg/players/226268-federico-dimarco/27-50557916/",
+    "eaId": 50557916,
+    "slug": "27-50557916",
+    "price": null
+  },
+  {
+    "name": "Nico Paz",
+    "rating": 89,
+    "position": "ST",
+    "rarity": "Winter Wildcards",
+    "club": "Como 1907",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-151272790.959bc0310edc1e677181446ac72679311b7eb709121308d7ff7c3b446a8c3635.webp",
+    "url": "https://www.fut.gg/players/277846-nicolas-paz-martinez-nico-paz/27-151272790/",
+    "eaId": 151272790,
+    "slug": "27-151272790",
+    "price": null
+  },
+  {
+    "name": "Dembélé",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
+    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
+    "eaId": 231443,
+    "slug": "27-231443",
+    "price": 439000
   }
 ]
