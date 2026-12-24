@@ -13,19 +13,6 @@
     "price": null
   },
   {
-    "name": "De Gea",
-    "rating": 87,
-    "position": "GK",
-    "rarity": "Star Performer",
-    "club": "ACF Fiorentina",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67301944.00e85ee7c3ba78d19c4dd02bc7f56bf30541c71ee91f1a7debcba9ed895d2d75.webp",
-    "url": "https://www.fut.gg/players/193080-de-gea/27-67301944/",
-    "eaId": 67301944,
-    "slug": "27-67301944",
-    "price": null
-  },
-  {
     "name": "Marcos Llorente",
     "rating": 86,
     "position": "RB",
@@ -36,6 +23,19 @@
     "url": "https://www.fut.gg/players/226161-marcos-llorente/27-84112241/",
     "eaId": 84112241,
     "slug": "27-84112241",
+    "price": null
+  },
+  {
+    "name": "De Gea",
+    "rating": 87,
+    "position": "GK",
+    "rarity": "Star Performer",
+    "club": "ACF Fiorentina",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67301944.00e85ee7c3ba78d19c4dd02bc7f56bf30541c71ee91f1a7debcba9ed895d2d75.webp",
+    "url": "https://www.fut.gg/players/193080-de-gea/27-67301944/",
+    "eaId": 67301944,
+    "slug": "27-67301944",
     "price": null
   },
   {
@@ -62,19 +62,6 @@
     "url": "https://www.fut.gg/players/253072-darwin-nunez/27-50584720/",
     "eaId": 50584720,
     "slug": "27-50584720",
-    "price": null
-  },
-  {
-    "name": "Dumfries",
-    "rating": 87,
-    "position": "CB",
-    "rarity": "Winter Wildcards Red",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564744.fc17bd77d42b5056fe8e46f05fb95f7696314ed540f1a409cf78cf3aa2922a66.webp",
-    "url": "https://www.fut.gg/players/233096-denzel-dumfries/27-50564744/",
-    "eaId": 50564744,
-    "slug": "27-50564744",
     "price": null
   },
   {
@@ -130,6 +117,19 @@
     "price": null
   },
   {
+    "name": "Dumfries",
+    "rating": 87,
+    "position": "CB",
+    "rarity": "Winter Wildcards Red",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564744.fc17bd77d42b5056fe8e46f05fb95f7696314ed540f1a409cf78cf3aa2922a66.webp",
+    "url": "https://www.fut.gg/players/233096-denzel-dumfries/27-50564744/",
+    "eaId": 50564744,
+    "slug": "27-50564744",
+    "price": null
+  },
+  {
     "name": "Estêvão",
     "rating": 90,
     "position": "RM",
@@ -156,32 +156,6 @@
     "price": null
   },
   {
-    "name": "Timber",
-    "rating": 87,
-    "position": "CM",
-    "rarity": "Star Performer",
-    "club": "Crystal Palace",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67360670.ee3ac65e807ab295e30f9f0f6290c111cece99887a4d9ca5bb27c9ff1a10df75.webp",
-    "url": "https://www.fut.gg/players/251806-quinten-timber/27-67360670/",
-    "eaId": 67360670,
-    "slug": "27-67360670",
-    "price": 349000
-  },
-  {
-    "name": "Walker",
-    "rating": 86,
-    "position": "RB",
-    "rarity": "Winter Wildcards",
-    "club": "Burnley",
-    "league": "EFL Championship",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50520025.e534e56cdc405cb382eae3913d873b530d52581b8a9f301ad50eeb1bf014c555.webp",
-    "url": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
-    "eaId": 50520025,
-    "slug": "27-50520025",
-    "price": null
-  },
-  {
     "name": "O'Reilly",
     "rating": 88,
     "position": "CDM",
@@ -195,16 +169,29 @@
     "price": null
   },
   {
-    "name": "Modrić",
-    "rating": 89,
-    "position": "CM",
-    "rarity": "Winter Wildcards Red",
-    "club": "Milano FC",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117617515.dace5f7dd78ad57aacd92a692a376a165195c109dccc9a6831160399444040f8.webp",
-    "url": "https://www.fut.gg/players/177003-luka-modric/27-117617515/",
-    "eaId": 117617515,
-    "slug": "27-117617515",
+    "name": "Barcola",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "Winter Wildcards",
+    "club": "Liverpool",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100927948.49f2cc53c32ab097a71bacc527c166dd45ced649b9d4b13a4aaa31fc73fe872c.webp",
+    "url": "https://www.fut.gg/players/264652-bradley-barcola/27-100927948/",
+    "eaId": 100927948,
+    "slug": "27-100927948",
+    "price": null
+  },
+  {
+    "name": "Walker",
+    "rating": 86,
+    "position": "RB",
+    "rarity": "Winter Wildcards",
+    "club": "Burnley",
+    "league": "EFL Championship",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50520025.e534e56cdc405cb382eae3913d873b530d52581b8a9f301ad50eeb1bf014c555.webp",
+    "url": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
+    "eaId": 50520025,
+    "slug": "27-50520025",
     "price": null
   },
   {
@@ -221,30 +208,43 @@
     "price": null
   },
   {
-    "name": "Cherki",
+    "name": "Modrić",
     "rating": 89,
-    "position": "CAM",
-    "rarity": "Star Performer",
-    "club": "Manchester City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67360434.648a518b29b451be74e43dcf6256f27600a953051d58456612eb75cfbb07f62d.webp",
-    "url": "https://www.fut.gg/players/251570-rayan-cherki/27-67360434/",
-    "eaId": 67360434,
-    "slug": "27-67360434",
-    "price": 415000
+    "position": "CM",
+    "rarity": "Winter Wildcards Red",
+    "club": "Milano FC",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117617515.dace5f7dd78ad57aacd92a692a376a165195c109dccc9a6831160399444040f8.webp",
+    "url": "https://www.fut.gg/players/177003-luka-modric/27-117617515/",
+    "eaId": 117617515,
+    "slug": "27-117617515",
+    "price": null
   },
   {
-    "name": "Barcola",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Winter Wildcards",
-    "club": "Liverpool",
+    "name": "Timber",
+    "rating": 87,
+    "position": "CM",
+    "rarity": "Star Performer",
+    "club": "Crystal Palace",
     "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100927948.49f2cc53c32ab097a71bacc527c166dd45ced649b9d4b13a4aaa31fc73fe872c.webp",
-    "url": "https://www.fut.gg/players/264652-bradley-barcola/27-100927948/",
-    "eaId": 100927948,
-    "slug": "27-100927948",
-    "price": null
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67360670.ee3ac65e807ab295e30f9f0f6290c111cece99887a4d9ca5bb27c9ff1a10df75.webp",
+    "url": "https://www.fut.gg/players/251806-quinten-timber/27-67360670/",
+    "eaId": 67360670,
+    "slug": "27-67360670",
+    "price": 349000
+  },
+  {
+    "name": "Maradona",
+    "rating": 87,
+    "position": "CAM",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100853338.5172d0b237b1e3327646bed9a9cacc5eee93853d4bdd27ae278b1d6402827a61.webp",
+    "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
+    "eaId": 100853338,
+    "slug": "27-100853338",
+    "price": 291000
   },
   {
     "name": "Álvaro Carreras",
@@ -257,6 +257,6 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 712000
+    "price": 705000
   }
 ]
