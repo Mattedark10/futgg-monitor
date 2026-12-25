@@ -23,7 +23,7 @@
     "url": "https://www.fut.gg/players/242519-eusebio/27-100905815/",
     "eaId": 100905815,
     "slug": "27-100905815",
-    "price": 388000
+    "price": 319000
   },
   {
     "name": "Burn",
@@ -36,19 +36,6 @@
     "url": "https://www.fut.gg/players/198032-dan-burn/27-50529680/",
     "eaId": 50529680,
     "slug": "27-50529680",
-    "price": null
-  },
-  {
-    "name": "João Pedro",
-    "rating": 88,
-    "position": "ST",
-    "rarity": "Winter Wildcards Red",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50583690.76544aa984eca6f57c00bbe28d7ce4b01894a5330cdcd7c479f20c64ad1771ee.webp",
-    "url": "https://www.fut.gg/players/252042-joao-pedro/27-50583690/",
-    "eaId": 50583690,
-    "slug": "27-50583690",
     "price": null
   },
   {
@@ -65,6 +52,19 @@
     "price": null
   },
   {
+    "name": "João Pedro",
+    "rating": 88,
+    "position": "ST",
+    "rarity": "Winter Wildcards Red",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50583690.76544aa984eca6f57c00bbe28d7ce4b01894a5330cdcd7c479f20c64ad1771ee.webp",
+    "url": "https://www.fut.gg/players/252042-joao-pedro/27-50583690/",
+    "eaId": 50583690,
+    "slug": "27-50583690",
+    "price": null
+  },
+  {
     "name": "Pelé",
     "rating": 87,
     "position": "ST",
@@ -75,20 +75,7 @@
     "url": "https://www.fut.gg/players/237067-pele/27-100900363/",
     "eaId": 100900363,
     "slug": "27-100900363",
-    "price": 350000
-  },
-  {
-    "name": "Musiala",
-    "rating": 91,
-    "position": "ST",
-    "rarity": "Winter Wildcards",
-    "club": "FC Bayern München",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50588438.5035c3a760d5b9615c913489f535900f6c4afad5f96e6293b074ecc835467054.webp",
-    "url": "https://www.fut.gg/players/256790-jamal-musiala/27-50588438/",
-    "eaId": 50588438,
-    "slug": "27-50588438",
-    "price": 994000
+    "price": 345000
   },
   {
     "name": "Kanté",
@@ -101,7 +88,20 @@
     "url": "https://www.fut.gg/players/215914-ngolo-kante/27-50547562/",
     "eaId": 50547562,
     "slug": "27-50547562",
-    "price": 440000
+    "price": 358000
+  },
+  {
+    "name": "Musiala",
+    "rating": 91,
+    "position": "ST",
+    "rarity": "Winter Wildcards",
+    "club": "FC Bayern München",
+    "league": "Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50588438.5035c3a760d5b9615c913489f535900f6c4afad5f96e6293b074ecc835467054.webp",
+    "url": "https://www.fut.gg/players/256790-jamal-musiala/27-50588438/",
+    "eaId": 50588438,
+    "slug": "27-50588438",
+    "price": 894000
   },
   {
     "name": "El Shaarawy",
@@ -114,19 +114,6 @@
     "url": "https://www.fut.gg/players/190813-stephan-el-shaarawy/27-50522461/",
     "eaId": 50522461,
     "slug": "27-50522461",
-    "price": null
-  },
-  {
-    "name": "Ribéry",
-    "rating": 87,
-    "position": "LM",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100819912.4a07a95b218f80e7e06352a73ea813bce0087a56e588e123c566cb901b99e101.webp",
-    "url": "https://www.fut.gg/players/156616-franck-ribery/27-100819912/",
-    "eaId": 100819912,
-    "slug": "27-100819912",
     "price": null
   },
   {
@@ -143,16 +130,16 @@
     "price": null
   },
   {
-    "name": "Rabiot",
-    "rating": 89,
-    "position": "CB",
-    "rarity": "Winter Wildcards",
-    "club": "Milano FC",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117650520.5bb9c72fa75b0ec00cf8643eb5e391b32188f48c9e0b8e51e8e6fee6c03c1633.webp",
-    "url": "https://www.fut.gg/players/210008-adrien-rabiot/27-117650520/",
-    "eaId": 117650520,
-    "slug": "27-117650520",
+    "name": "Ribéry",
+    "rating": 87,
+    "position": "LM",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100819912.4a07a95b218f80e7e06352a73ea813bce0087a56e588e123c566cb901b99e101.webp",
+    "url": "https://www.fut.gg/players/156616-franck-ribery/27-100819912/",
+    "eaId": 100819912,
+    "slug": "27-100819912",
     "price": null
   },
   {
@@ -166,19 +153,32 @@
     "url": "https://www.fut.gg/players/247635-khvicha-kvaratskhelia/27-84133715/",
     "eaId": 84133715,
     "slug": "27-84133715",
-    "price": 775000
+    "price": 555000
   },
   {
-    "name": "Guti",
-    "rating": 87,
-    "position": "CM",
-    "rarity": "Winter Wildcards Hero",
-    "club": "HERO",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84148365.723574bbcb42f23c9ec9665f75345b42dea028c33f3deaeaaed0b306fb88ba03.webp",
-    "url": "https://www.fut.gg/players/262285-guti/27-84148365/",
-    "eaId": 84148365,
-    "slug": "27-84148365",
+    "name": "Ribéry",
+    "rating": 90,
+    "position": "LM",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84042696.8952bb6cf96c285bcf49454b627c9ff3dfa93c70520a8bb57ba9e844963bc924.webp",
+    "url": "https://www.fut.gg/players/156616-franck-ribery/27-84042696/",
+    "eaId": 84042696,
+    "slug": "27-84042696",
+    "price": 415000
+  },
+  {
+    "name": "Rabiot",
+    "rating": 89,
+    "position": "CB",
+    "rarity": "Winter Wildcards",
+    "club": "Milano FC",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117650520.5bb9c72fa75b0ec00cf8643eb5e391b32188f48c9e0b8e51e8e6fee6c03c1633.webp",
+    "url": "https://www.fut.gg/players/210008-adrien-rabiot/27-117650520/",
+    "eaId": 117650520,
+    "slug": "27-117650520",
     "price": null
   },
   {
@@ -192,20 +192,20 @@
     "url": "https://www.fut.gg/players/243715-william-saliba/27-50575363/",
     "eaId": 50575363,
     "slug": "27-50575363",
-    "price": 350000
+    "price": null
   },
   {
-    "name": "Ribéry",
-    "rating": 90,
-    "position": "LM",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84042696.8952bb6cf96c285bcf49454b627c9ff3dfa93c70520a8bb57ba9e844963bc924.webp",
-    "url": "https://www.fut.gg/players/156616-franck-ribery/27-84042696/",
-    "eaId": 84042696,
-    "slug": "27-84042696",
-    "price": 379000
+    "name": "Guti",
+    "rating": 87,
+    "position": "CM",
+    "rarity": "Winter Wildcards Hero",
+    "club": "HERO",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84148365.723574bbcb42f23c9ec9665f75345b42dea028c33f3deaeaaed0b306fb88ba03.webp",
+    "url": "https://www.fut.gg/players/262285-guti/27-84148365/",
+    "eaId": 84148365,
+    "slug": "27-84148365",
+    "price": null
   },
   {
     "name": "Park Ji Sung",
@@ -231,7 +231,7 @@
     "url": "https://www.fut.gg/players/237067-pele/27-84123147/",
     "eaId": 84123147,
     "slug": "27-84123147",
-    "price": 11994000
+    "price": 6749000
   },
   {
     "name": "Eusébio",
@@ -244,7 +244,7 @@
     "url": "https://www.fut.gg/players/242519-eusebio/27-84128599/",
     "eaId": 84128599,
     "slug": "27-84128599",
-    "price": 4600000
+    "price": 4000000
   },
   {
     "name": "Debinha",
