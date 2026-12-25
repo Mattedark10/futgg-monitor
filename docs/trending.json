@@ -26,19 +26,6 @@
     "price": null
   },
   {
-    "name": "Griezmann",
-    "rating": 88,
-    "position": "CAM",
-    "rarity": "Winter Wildcards Red",
-    "club": "Orlando City",
-    "league": "Major League Soccer",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117635277.de3ef563978adc6002f916034d17066347a37c566df982089b01b8d4b3bbfcf7.webp",
-    "url": "https://www.fut.gg/players/194765-antoine-griezmann/27-117635277/",
-    "eaId": 117635277,
-    "slug": "27-117635277",
-    "price": null
-  },
-  {
     "name": "De Gea",
     "rating": 87,
     "position": "GK",
@@ -52,6 +39,19 @@
     "price": null
   },
   {
+    "name": "Griezmann",
+    "rating": 88,
+    "position": "CAM",
+    "rarity": "Winter Wildcards Red",
+    "club": "Orlando City",
+    "league": "Major League Soccer",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117635277.de3ef563978adc6002f916034d17066347a37c566df982089b01b8d4b3bbfcf7.webp",
+    "url": "https://www.fut.gg/players/194765-antoine-griezmann/27-117635277/",
+    "eaId": 117635277,
+    "slug": "27-117635277",
+    "price": null
+  },
+  {
     "name": "Estêvão",
     "rating": 90,
     "position": "RM",
@@ -62,20 +62,7 @@
     "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
     "eaId": 50408335,
     "slug": "27-50408335",
-    "price": 303000
-  },
-  {
-    "name": "Barcola",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Winter Wildcards",
-    "club": "Liverpool",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100927948.49f2cc53c32ab097a71bacc527c166dd45ced649b9d4b13a4aaa31fc73fe872c.webp",
-    "url": "https://www.fut.gg/players/264652-bradley-barcola/27-100927948/",
-    "eaId": 100927948,
-    "slug": "27-100927948",
-    "price": null
+    "price": 296000
   },
   {
     "name": "O'Reilly",
@@ -88,6 +75,19 @@
     "url": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/",
     "eaId": 50609075,
     "slug": "27-50609075",
+    "price": null
+  },
+  {
+    "name": "Barcola",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "Winter Wildcards",
+    "club": "Liverpool",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100927948.49f2cc53c32ab097a71bacc527c166dd45ced649b9d4b13a4aaa31fc73fe872c.webp",
+    "url": "https://www.fut.gg/players/264652-bradley-barcola/27-100927948/",
+    "eaId": 100927948,
+    "slug": "27-100927948",
     "price": null
   },
   {
@@ -127,7 +127,7 @@
     "url": "https://www.fut.gg/players/190042-diego-maradona/27-100853338/",
     "eaId": 100853338,
     "slug": "27-100853338",
-    "price": null
+    "price": 295000
   },
   {
     "name": "Walker",
@@ -140,6 +140,32 @@
     "url": "https://www.fut.gg/players/188377-kyle-walker/27-50520025/",
     "eaId": 50520025,
     "slug": "27-50520025",
+    "price": null
+  },
+  {
+    "name": "Dembélé",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
+    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
+    "eaId": 231443,
+    "slug": "27-231443",
+    "price": 438000
+  },
+  {
+    "name": "Thuram",
+    "rating": 87,
+    "position": "RB",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83887695.4335b02b440490b11b63e4ef98b34d16d17d69b5e44b1b5a948bae754157f232.webp",
+    "url": "https://www.fut.gg/players/1615-lilian-thuram/27-83887695/",
+    "eaId": 83887695,
+    "slug": "27-83887695",
     "price": null
   },
   {
@@ -156,32 +182,6 @@
     "price": null
   },
   {
-    "name": "Marcos Llorente",
-    "rating": 86,
-    "position": "RB",
-    "rarity": "Team of the week",
-    "club": "Atlético de Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84112241.4cb6f904fe0c9a345ae7d32647016c1e3ca7767385aa629da1b93c3a5e3d49eb.webp",
-    "url": "https://www.fut.gg/players/226161-marcos-llorente/27-84112241/",
-    "eaId": 84112241,
-    "slug": "27-84112241",
-    "price": null
-  },
-  {
-    "name": "Dembélé",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
-    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
-    "eaId": 231443,
-    "slug": "27-231443",
-    "price": 443000
-  },
-  {
     "name": "Nico Paz",
     "rating": 89,
     "position": "ST",
@@ -193,32 +193,6 @@
     "eaId": 151272790,
     "slug": "27-151272790",
     "price": null
-  },
-  {
-    "name": "Thuram",
-    "rating": 87,
-    "position": "RB",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83887695.4335b02b440490b11b63e4ef98b34d16d17d69b5e44b1b5a948bae754157f232.webp",
-    "url": "https://www.fut.gg/players/1615-lilian-thuram/27-83887695/",
-    "eaId": 83887695,
-    "slug": "27-83887695",
-    "price": null
-  },
-  {
-    "name": "Álvaro Carreras",
-    "rating": 89,
-    "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 712000
   },
   {
     "name": "Gerrard",
@@ -234,17 +208,30 @@
     "price": null
   },
   {
+    "name": "Marcos Llorente",
+    "rating": 86,
+    "position": "RB",
+    "rarity": "Team of the week",
+    "club": "Atlético de Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84112241.4cb6f904fe0c9a345ae7d32647016c1e3ca7767385aa629da1b93c3a5e3d49eb.webp",
+    "url": "https://www.fut.gg/players/226161-marcos-llorente/27-84112241/",
+    "eaId": 84112241,
+    "slug": "27-84112241",
+    "price": null
+  },
+  {
     "name": "Álvaro Carreras",
-    "rating": 81,
+    "rating": 89,
     "position": "LB",
-    "rarity": "Rare",
+    "rarity": "Thunderstruck",
     "club": "Real Madrid",
     "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-268889.72c406c9c350d8fd7c1fe3a68474f2a358b95dc796ff6303e66e821161fa59f7.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-268889/",
-    "eaId": 268889,
-    "slug": "27-268889",
-    "price": null
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 727000
   },
   {
     "name": "Mbappé",
@@ -257,6 +244,19 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1271000
+    "price": 1251000
+  },
+  {
+    "name": "Álvaro Carreras",
+    "rating": 81,
+    "position": "LB",
+    "rarity": "Rare",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-268889.72c406c9c350d8fd7c1fe3a68474f2a358b95dc796ff6303e66e821161fa59f7.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-268889/",
+    "eaId": 268889,
+    "slug": "27-268889",
+    "price": null
   }
 ]
