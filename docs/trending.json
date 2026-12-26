@@ -26,19 +26,6 @@
     "price": null
   },
   {
-    "name": "Hoeneß",
-    "rating": 89,
-    "position": "ST",
-    "rarity": "Winter Wildcards Hero Red",
-    "club": "HERO",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83967724.036499aca8b9ab1952554d84737438b05e8010ae152c8277e9f631931be8e48b.webp",
-    "url": "https://www.fut.gg/players/81644-ulrich-hoeness/27-83967724/",
-    "eaId": 83967724,
-    "slug": "27-83967724",
-    "price": null
-  },
-  {
     "name": "Casillas",
     "rating": 87,
     "position": "GK",
@@ -52,16 +39,16 @@
     "price": null
   },
   {
-    "name": "João Pedro",
-    "rating": 88,
+    "name": "Hoeneß",
+    "rating": 89,
     "position": "ST",
-    "rarity": "Winter Wildcards Red",
-    "club": "Chelsea",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50583690.76544aa984eca6f57c00bbe28d7ce4b01894a5330cdcd7c479f20c64ad1771ee.webp",
-    "url": "https://www.fut.gg/players/252042-joao-pedro/27-50583690/",
-    "eaId": 50583690,
-    "slug": "27-50583690",
+    "rarity": "Winter Wildcards Hero Red",
+    "club": "HERO",
+    "league": "Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83967724.7b4fe6deaebbfed4499d269d897b11ddfa4583b95d879b4783696048150e22af.webp",
+    "url": "https://www.fut.gg/players/81644-ulrich-hoeness/27-83967724/",
+    "eaId": 83967724,
+    "slug": "27-83967724",
     "price": null
   },
   {
@@ -88,7 +75,7 @@
     "url": "https://www.fut.gg/players/215914-ngolo-kante/27-50547562/",
     "eaId": 50547562,
     "slug": "27-50547562",
-    "price": 298000
+    "price": 302000
   },
   {
     "name": "Musiala",
@@ -101,7 +88,20 @@
     "url": "https://www.fut.gg/players/256790-jamal-musiala/27-50588438/",
     "eaId": 50588438,
     "slug": "27-50588438",
-    "price": 830000
+    "price": 854000
+  },
+  {
+    "name": "João Pedro",
+    "rating": 88,
+    "position": "ST",
+    "rarity": "Winter Wildcards Red",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50583690.c14bb5edbd6d70cb2c473a680fc323e397534d12ffe70b1539a7aea1cdb8d442.webp",
+    "url": "https://www.fut.gg/players/252042-joao-pedro/27-50583690/",
+    "eaId": 50583690,
+    "slug": "27-50583690",
+    "price": null
   },
   {
     "name": "Barella",
@@ -117,19 +117,6 @@
     "price": null
   },
   {
-    "name": "El Shaarawy",
-    "rating": 87,
-    "position": "CAM",
-    "rarity": "Winter Wildcards Red",
-    "club": "Genoa CFC",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50522461.100f68d5352d73563a750c2b96b1d5586815e6bb8345d06480edd78827ee5b14.webp",
-    "url": "https://www.fut.gg/players/190813-stephan-el-shaarawy/27-50522461/",
-    "eaId": 50522461,
-    "slug": "27-50522461",
-    "price": null
-  },
-  {
     "name": "Ribéry",
     "rating": 90,
     "position": "LM",
@@ -140,7 +127,7 @@
     "url": "https://www.fut.gg/players/156616-franck-ribery/27-84042696/",
     "eaId": 84042696,
     "slug": "27-84042696",
-    "price": 366000
+    "price": 398000
   },
   {
     "name": "Ribéry",
@@ -166,7 +153,7 @@
     "url": "https://www.fut.gg/players/247635-khvicha-kvaratskhelia/27-84133715/",
     "eaId": 84133715,
     "slug": "27-84133715",
-    "price": 529000
+    "price": 550000
   },
   {
     "name": "Rabiot",
@@ -179,6 +166,19 @@
     "url": "https://www.fut.gg/players/210008-adrien-rabiot/27-117650520/",
     "eaId": 117650520,
     "slug": "27-117650520",
+    "price": null
+  },
+  {
+    "name": "El Shaarawy",
+    "rating": 87,
+    "position": "CAM",
+    "rarity": "Winter Wildcards Red",
+    "club": "Genoa CFC",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50522461.1060df54712e3400803730fbaf55e5442cb1a1f3f412f58b8113d5d57979abd6.webp",
+    "url": "https://www.fut.gg/players/190813-stephan-el-shaarawy/27-50522461/",
+    "eaId": 50522461,
+    "slug": "27-50522461",
     "price": null
   },
   {
@@ -221,19 +221,6 @@
     "price": null
   },
   {
-    "name": "Pelé",
-    "rating": 96,
-    "position": "CAM",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84123147.a3012dabe7b396d782a506c0e9999772b488224010d6fe0eaef846c65734ceb7.webp",
-    "url": "https://www.fut.gg/players/237067-pele/27-84123147/",
-    "eaId": 84123147,
-    "slug": "27-84123147",
-    "price": 6950000
-  },
-  {
     "name": "Casillas",
     "rating": 91,
     "position": "GK",
@@ -247,16 +234,29 @@
     "price": null
   },
   {
-    "name": "Eusébio",
-    "rating": 93,
-    "position": "LW",
+    "name": "Pelé",
+    "rating": 96,
+    "position": "CAM",
     "rarity": "Winter Wildcards ICON",
     "club": "ICON",
     "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84128599.f8e573fb7a2e1ae1a860df0c63743292cf1ab8d09dc9029fa96fc9439090047a.webp",
-    "url": "https://www.fut.gg/players/242519-eusebio/27-84128599/",
-    "eaId": 84128599,
-    "slug": "27-84128599",
-    "price": 3881000
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84123147.a3012dabe7b396d782a506c0e9999772b488224010d6fe0eaef846c65734ceb7.webp",
+    "url": "https://www.fut.gg/players/237067-pele/27-84123147/",
+    "eaId": 84123147,
+    "slug": "27-84123147",
+    "price": 6880000
+  },
+  {
+    "name": "Debinha",
+    "rating": 90,
+    "position": "CAM",
+    "rarity": "Winter Wildcards",
+    "club": "KC Current",
+    "league": "National Women's Soccer League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117667405.f85b76f6bcdb5153866bb449541d9bac9ed8c99a2a2a53e31e67fd978666900e.webp",
+    "url": "https://www.fut.gg/players/226893-debinha/27-117667405/",
+    "eaId": 117667405,
+    "slug": "27-117667405",
+    "price": null
   }
 ]
