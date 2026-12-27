@@ -1,18 +1,5 @@
 [
   {
-    "name": "Stanway",
-    "rating": 89,
-    "position": "CDM",
-    "rarity": "Winter Wildcards",
-    "club": "Arsenal",
-    "league": "Barclays Women’s Super League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117683916.c6c9d8fd52eb5a1815f4a157e436c59459dbb6c185ba7456e6b328dd753dd90f.webp",
-    "url": "https://www.fut.gg/players/243404-georgia-stanway/27-117683916/",
-    "eaId": 117683916,
-    "slug": "27-117683916",
-    "price": 300000
-  },
-  {
     "name": "Koundé",
     "rating": 88,
     "position": "CB",
@@ -24,19 +11,6 @@
     "eaId": 50573134,
     "slug": "27-50573134",
     "price": null
-  },
-  {
-    "name": "Kaká",
-    "rating": 91,
-    "position": "CAM",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84024529.cd92409dc87dce071c6f78f68d2b71449eb6f91410cf8d66a59e7ae995fe9cc8.webp",
-    "url": "https://www.fut.gg/players/138449-kaka/27-84024529/",
-    "eaId": 84024529,
-    "slug": "27-84024529",
-    "price": 1408000
   },
   {
     "name": "Marchisio",
@@ -52,6 +26,19 @@
     "price": null
   },
   {
+    "name": "Stanway",
+    "rating": 89,
+    "position": "CDM",
+    "rarity": "Winter Wildcards",
+    "club": "Arsenal",
+    "league": "Barclays Women’s Super League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117683916.c6c9d8fd52eb5a1815f4a157e436c59459dbb6c185ba7456e6b328dd753dd90f.webp",
+    "url": "https://www.fut.gg/players/243404-georgia-stanway/27-117683916/",
+    "eaId": 117683916,
+    "slug": "27-117683916",
+    "price": 299000
+  },
+  {
     "name": "Dumornay",
     "rating": 90,
     "position": "ST",
@@ -62,7 +49,20 @@
     "url": "https://www.fut.gg/players/265898-melchie-dumornay/27-84151978/",
     "eaId": 84151978,
     "slug": "27-84151978",
-    "price": 2000000
+    "price": 1949000
+  },
+  {
+    "name": "Thierry Correia",
+    "rating": 86,
+    "position": "RB",
+    "rarity": "Thunderstruck",
+    "club": "Venezia FC",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50579480.37463c55791fd157c4c9976b619f82e2720327280682e454f096e588c9a76d0b.webp",
+    "url": "https://www.fut.gg/players/247832-thierry-correia/27-50579480/",
+    "eaId": 50579480,
+    "slug": "27-50579480",
+    "price": null
   },
   {
     "name": "Marcelo",
@@ -75,46 +75,7 @@
     "url": "https://www.fut.gg/players/176676-marcelo/27-84062756/",
     "eaId": 84062756,
     "slug": "27-84062756",
-    "price": 410000
-  },
-  {
-    "name": "Doué",
-    "rating": 89,
-    "position": "ST",
-    "rarity": "Winter Wildcards",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84157501.6afa1f14ca7796f4a68cd9b1287ba0f2b6b7135d1168639fbdcbf824caef8a33.webp",
-    "url": "https://www.fut.gg/players/271421-desire-doue/27-84157501/",
-    "eaId": 84157501,
-    "slug": "27-84157501",
-    "price": 402000
-  },
-  {
-    "name": "Bailly",
-    "rating": 87,
-    "position": "CB",
-    "rarity": "Winter Wildcards",
-    "club": "Columbus Crew",
-    "league": "Major League Soccer",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50557156.04c7be7d84fb1619ef2ca6852f97fe8d3ae083f6682ca2124a5fd5a8d3efdb60.webp",
-    "url": "https://www.fut.gg/players/225508-eric-bailly/27-50557156/",
-    "eaId": 50557156,
-    "slug": "27-50557156",
-    "price": null
-  },
-  {
-    "name": "Saka",
-    "rating": 89,
-    "position": "LW",
-    "rarity": "Winter Wildcards Red",
-    "club": "Arsenal",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50578317.8b4401b68c3f6e5f23f37ddff632c43a1728bdd545bb2226fafe674ca92be034.webp",
-    "url": "https://www.fut.gg/players/246669-bukayo-saka/27-50578317/",
-    "eaId": 50578317,
-    "slug": "27-50578317",
-    "price": null
+    "price": 440000
   },
   {
     "name": "Estêvão",
@@ -143,43 +104,17 @@
     "price": null
   },
   {
-    "name": "Malard",
-    "rating": 88,
-    "position": "LM",
-    "rarity": "Winter Wildcards",
-    "club": "Chelsea",
-    "league": "Barclays Women’s Super League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50590354.1ff294af764f9215e43b2ea61fd1e7d2aa8176e926cbfa0ad7a6edf3e578dfc5.webp",
-    "url": "https://www.fut.gg/players/258706-melvine-malard/27-50590354/",
-    "eaId": 50590354,
-    "slug": "27-50590354",
-    "price": null
-  },
-  {
-    "name": "Burn",
-    "rating": 88,
+    "name": "Doué",
+    "rating": 89,
     "position": "ST",
     "rarity": "Winter Wildcards",
-    "club": "Newcastle Utd",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50529680.73e6963fffc29479c9669ed6b284498b765f9861b4b2b9d5c67b6e89b01f4189.webp",
-    "url": "https://www.fut.gg/players/198032-dan-burn/27-50529680/",
-    "eaId": 50529680,
-    "slug": "27-50529680",
-    "price": null
-  },
-  {
-    "name": "Paulo Futre",
-    "rating": 90,
-    "position": "LW",
-    "rarity": "Winter Wildcards Hero",
-    "club": "HERO",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84100181.6329e12e14ee84a75c667eee2c748f5c6a9e629665410e20e213b99eb3a6bade.webp",
-    "url": "https://www.fut.gg/players/214101-paulo-futre/27-84100181/",
-    "eaId": 84100181,
-    "slug": "27-84100181",
-    "price": 299000
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84157501.6afa1f14ca7796f4a68cd9b1287ba0f2b6b7135d1168639fbdcbf824caef8a33.webp",
+    "url": "https://www.fut.gg/players/271421-desire-doue/27-84157501/",
+    "eaId": 84157501,
+    "slug": "27-84157501",
+    "price": 430000
   },
   {
     "name": "Álvaro Carreras",
@@ -195,6 +130,32 @@
     "price": null
   },
   {
+    "name": "Saka",
+    "rating": 89,
+    "position": "LW",
+    "rarity": "Winter Wildcards Red",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50578317.8b4401b68c3f6e5f23f37ddff632c43a1728bdd545bb2226fafe674ca92be034.webp",
+    "url": "https://www.fut.gg/players/246669-bukayo-saka/27-50578317/",
+    "eaId": 50578317,
+    "slug": "27-50578317",
+    "price": null
+  },
+  {
+    "name": "Malard",
+    "rating": 88,
+    "position": "LM",
+    "rarity": "Winter Wildcards",
+    "club": "Chelsea",
+    "league": "Barclays Women’s Super League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50590354.1ff294af764f9215e43b2ea61fd1e7d2aa8176e926cbfa0ad7a6edf3e578dfc5.webp",
+    "url": "https://www.fut.gg/players/258706-melvine-malard/27-50590354/",
+    "eaId": 50590354,
+    "slug": "27-50590354",
+    "price": null
+  },
+  {
     "name": "Mbappé",
     "rating": 91,
     "position": "ST",
@@ -205,33 +166,33 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1029000
+    "price": 1050000
   },
   {
-    "name": "Iñaki Williams",
+    "name": "Burn",
     "rating": 88,
     "position": "ST",
     "rarity": "Winter Wildcards",
-    "club": "Athletic Club",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50547849.b784594788b203097e83f6f4be8d9a268ddebd2885b00c0980fd639883ed6737.webp",
-    "url": "https://www.fut.gg/players/216201-inaki-williams/27-50547849/",
-    "eaId": 50547849,
-    "slug": "27-50547849",
+    "club": "Newcastle Utd",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50529680.73e6963fffc29479c9669ed6b284498b765f9861b4b2b9d5c67b6e89b01f4189.webp",
+    "url": "https://www.fut.gg/players/198032-dan-burn/27-50529680/",
+    "eaId": 50529680,
+    "slug": "27-50529680",
     "price": null
   },
   {
-    "name": "Dembélé",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
-    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
-    "eaId": 231443,
-    "slug": "27-231443",
-    "price": 325000
+    "name": "Álvaro Carreras",
+    "rating": 89,
+    "position": "LB",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 700000
   },
   {
     "name": "Casillas",
@@ -247,16 +208,55 @@
     "price": null
   },
   {
-    "name": "Koeman",
+    "name": "Dembélé",
     "rating": 90,
-    "position": "CB",
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
+    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
+    "eaId": 231443,
+    "slug": "27-231443",
+    "price": 342000
+  },
+  {
+    "name": "Kaká",
+    "rating": 91,
+    "position": "CAM",
     "rarity": "Winter Wildcards ICON",
     "club": "ICON",
     "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84053760.8cda468805e9f7aa03f6e7eed22368b2e0bf5029cc5c84adced5a64d52b1d1ef.webp",
-    "url": "https://www.fut.gg/players/167680-ronald-koeman/27-84053760/",
-    "eaId": 84053760,
-    "slug": "27-84053760",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84024529.cd92409dc87dce071c6f78f68d2b71449eb6f91410cf8d66a59e7ae995fe9cc8.webp",
+    "url": "https://www.fut.gg/players/138449-kaka/27-84024529/",
+    "eaId": 84024529,
+    "slug": "27-84024529",
+    "price": 1489000
+  },
+  {
+    "name": "Jairzinho",
+    "rating": 87,
+    "position": "RW",
+    "rarity": "Winter Wildcards ICON Red",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154593.8ee9d342bc2170cf0b0aa98a545af416ac3e48a52fa58a07689506b15a6f7022.webp",
+    "url": "https://www.fut.gg/players/268513-jairzinho/27-84154593/",
+    "eaId": 84154593,
+    "slug": "27-84154593",
+    "price": null
+  },
+  {
+    "name": "O'Reilly",
+    "rating": 88,
+    "position": "CDM",
+    "rarity": "Winter Wildcards Red",
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50609075.87712b88b11d0a2f4bd203e8f6e708afdecfba8078d0f3e0e9d8269c8cb7bcb1.webp",
+    "url": "https://www.fut.gg/players/277427-nico-oreilly/27-50609075/",
+    "eaId": 50609075,
+    "slug": "27-50609075",
     "price": null
   }
 ]
