@@ -13,19 +13,6 @@
     "price": 300000
   },
   {
-    "name": "Saka",
-    "rating": 89,
-    "position": "LW",
-    "rarity": "Winter Wildcards Red",
-    "club": "Arsenal",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50578317.8b4401b68c3f6e5f23f37ddff632c43a1728bdd545bb2226fafe674ca92be034.webp",
-    "url": "https://www.fut.gg/players/246669-bukayo-saka/27-50578317/",
-    "eaId": 50578317,
-    "slug": "27-50578317",
-    "price": null
-  },
-  {
     "name": "Dumornay",
     "rating": 90,
     "position": "ST",
@@ -39,6 +26,19 @@
     "price": 2000000
   },
   {
+    "name": "Saka",
+    "rating": 89,
+    "position": "LW",
+    "rarity": "Winter Wildcards Red",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50578317.8b4401b68c3f6e5f23f37ddff632c43a1728bdd545bb2226fafe674ca92be034.webp",
+    "url": "https://www.fut.gg/players/246669-bukayo-saka/27-50578317/",
+    "eaId": 50578317,
+    "slug": "27-50578317",
+    "price": null
+  },
+  {
     "name": "Marcelo",
     "rating": 90,
     "position": "CM",
@@ -49,7 +49,7 @@
     "url": "https://www.fut.gg/players/176676-marcelo/27-84062756/",
     "eaId": 84062756,
     "slug": "27-84062756",
-    "price": 535000
+    "price": 520000
   },
   {
     "name": "Doué",
@@ -62,7 +62,20 @@
     "url": "https://www.fut.gg/players/271421-desire-doue/27-84157501/",
     "eaId": 84157501,
     "slug": "27-84157501",
-    "price": 504000
+    "price": 369000
+  },
+  {
+    "name": "Kaká",
+    "rating": 91,
+    "position": "CAM",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84024529.cd92409dc87dce071c6f78f68d2b71449eb6f91410cf8d66a59e7ae995fe9cc8.webp",
+    "url": "https://www.fut.gg/players/138449-kaka/27-84024529/",
+    "eaId": 84024529,
+    "slug": "27-84024529",
+    "price": 1488000
   },
   {
     "name": "Iñaki Williams",
@@ -76,19 +89,6 @@
     "eaId": 50547849,
     "slug": "27-50547849",
     "price": null
-  },
-  {
-    "name": "Kaká",
-    "rating": 91,
-    "position": "CAM",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84024529.cd92409dc87dce071c6f78f68d2b71449eb6f91410cf8d66a59e7ae995fe9cc8.webp",
-    "url": "https://www.fut.gg/players/138449-kaka/27-84024529/",
-    "eaId": 84024529,
-    "slug": "27-84024529",
-    "price": 1588000
   },
   {
     "name": "Malard",
@@ -221,19 +221,6 @@
     "price": null
   },
   {
-    "name": "Casillas",
-    "rating": 87,
-    "position": "GK",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100668775.9345c2c9964769904c2747b93f48efac3e6d3420ea61f0557f8acdfe71d5c7a7.webp",
-    "url": "https://www.fut.gg/players/5479-casillas/27-100668775/",
-    "eaId": 100668775,
-    "slug": "27-100668775",
-    "price": null
-  },
-  {
     "name": "Estêvão",
     "rating": 90,
     "position": "RM",
@@ -247,16 +234,29 @@
     "price": null
   },
   {
-    "name": "Álvaro Carreras",
-    "rating": 81,
-    "position": "LB",
-    "rarity": "Rare",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-268889.72c406c9c350d8fd7c1fe3a68474f2a358b95dc796ff6303e66e821161fa59f7.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-268889/",
-    "eaId": 268889,
-    "slug": "27-268889",
+    "name": "Farías",
+    "rating": 86,
+    "position": "ST",
+    "rarity": "Winter Wildcards",
+    "club": "San Lorenzo",
+    "league": "Liga Profesional de Fútbol",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67365151.f799aae9d31b09e035d6e88968ba849859fb28ee610666b9e7e6d772741f827b.webp",
+    "url": "https://www.fut.gg/players/256287-facundo-farias/27-67365151/",
+    "eaId": 67365151,
+    "slug": "27-67365151",
+    "price": null
+  },
+  {
+    "name": "Casillas",
+    "rating": 87,
+    "position": "GK",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100668775.9345c2c9964769904c2747b93f48efac3e6d3420ea61f0557f8acdfe71d5c7a7.webp",
+    "url": "https://www.fut.gg/players/5479-casillas/27-100668775/",
+    "eaId": 100668775,
+    "slug": "27-100668775",
     "price": null
   }
 ]
