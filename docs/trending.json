@@ -1,5 +1,18 @@
 [
   {
+    "name": "Stanway",
+    "rating": 89,
+    "position": "CDM",
+    "rarity": "Winter Wildcards",
+    "club": "Arsenal",
+    "league": "Barclays Women’s Super League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117683916.c6c9d8fd52eb5a1815f4a157e436c59459dbb6c185ba7456e6b328dd753dd90f.webp",
+    "url": "https://www.fut.gg/players/243404-georgia-stanway/27-117683916/",
+    "eaId": 117683916,
+    "slug": "27-117683916",
+    "price": 300000
+  },
+  {
     "name": "Saka",
     "rating": 89,
     "position": "LW",
@@ -23,20 +36,7 @@
     "url": "https://www.fut.gg/players/265898-melchie-dumornay/27-84151978/",
     "eaId": 84151978,
     "slug": "27-84151978",
-    "price": 1900000
-  },
-  {
-    "name": "Stanway",
-    "rating": 89,
-    "position": "CDM",
-    "rarity": "Winter Wildcards",
-    "club": "Arsenal",
-    "league": "Barclays Women’s Super League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117683916.c6c9d8fd52eb5a1815f4a157e436c59459dbb6c185ba7456e6b328dd753dd90f.webp",
-    "url": "https://www.fut.gg/players/243404-georgia-stanway/27-117683916/",
-    "eaId": 117683916,
-    "slug": "27-117683916",
-    "price": null
+    "price": 2000000
   },
   {
     "name": "Marcelo",
@@ -49,7 +49,7 @@
     "url": "https://www.fut.gg/players/176676-marcelo/27-84062756/",
     "eaId": 84062756,
     "slug": "27-84062756",
-    "price": 621000
+    "price": 535000
   },
   {
     "name": "Doué",
@@ -62,7 +62,7 @@
     "url": "https://www.fut.gg/players/271421-desire-doue/27-84157501/",
     "eaId": 84157501,
     "slug": "27-84157501",
-    "price": 550000
+    "price": 504000
   },
   {
     "name": "Iñaki Williams",
@@ -78,17 +78,17 @@
     "price": null
   },
   {
-    "name": "Paulo Futre",
-    "rating": 90,
-    "position": "LW",
-    "rarity": "Winter Wildcards Hero",
-    "club": "HERO",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84100181.6329e12e14ee84a75c667eee2c748f5c6a9e629665410e20e213b99eb3a6bade.webp",
-    "url": "https://www.fut.gg/players/214101-paulo-futre/27-84100181/",
-    "eaId": 84100181,
-    "slug": "27-84100181",
-    "price": null
+    "name": "Kaká",
+    "rating": 91,
+    "position": "CAM",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84024529.cd92409dc87dce071c6f78f68d2b71449eb6f91410cf8d66a59e7ae995fe9cc8.webp",
+    "url": "https://www.fut.gg/players/138449-kaka/27-84024529/",
+    "eaId": 84024529,
+    "slug": "27-84024529",
+    "price": 1588000
   },
   {
     "name": "Malard",
@@ -104,17 +104,17 @@
     "price": null
   },
   {
-    "name": "Kaká",
-    "rating": 91,
-    "position": "CAM",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84024529.cd92409dc87dce071c6f78f68d2b71449eb6f91410cf8d66a59e7ae995fe9cc8.webp",
-    "url": "https://www.fut.gg/players/138449-kaka/27-84024529/",
-    "eaId": 84024529,
-    "slug": "27-84024529",
-    "price": 1900000
+    "name": "Paulo Futre",
+    "rating": 90,
+    "position": "LW",
+    "rarity": "Winter Wildcards Hero",
+    "club": "HERO",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84100181.6329e12e14ee84a75c667eee2c748f5c6a9e629665410e20e213b99eb3a6bade.webp",
+    "url": "https://www.fut.gg/players/214101-paulo-futre/27-84100181/",
+    "eaId": 84100181,
+    "slug": "27-84100181",
+    "price": 299000
   },
   {
     "name": "Kessié",
@@ -127,32 +127,6 @@
     "url": "https://www.fut.gg/players/230938-franck-yannick-kessie/27-50562586/",
     "eaId": 50562586,
     "slug": "27-50562586",
-    "price": null
-  },
-  {
-    "name": "Sullivan",
-    "rating": 87,
-    "position": "RM",
-    "rarity": "Winter Wildcards Red",
-    "club": "Philadelphia",
-    "league": "Major League Soccer",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117514377.f75218c25d6e1b44f80d0ac130210ee06e63dcff8791844db8f9269a35650603.webp",
-    "url": "https://www.fut.gg/players/73865-cavan-sullivan/27-117514377/",
-    "eaId": 117514377,
-    "slug": "27-117514377",
-    "price": null
-  },
-  {
-    "name": "Semenyo",
-    "rating": 88,
-    "position": "RW",
-    "rarity": "Winter Wildcards",
-    "club": "Manchester City",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84127316.e483f3331acc2e9de013a70606fbce8500c633b45f54331dedd85c7a3d32041f.webp",
-    "url": "https://www.fut.gg/players/241236-antoine-semenyo/27-84127316/",
-    "eaId": 84127316,
-    "slug": "27-84127316",
     "price": null
   },
   {
@@ -169,29 +143,29 @@
     "price": null
   },
   {
-    "name": "Burn",
+    "name": "Semenyo",
     "rating": 88,
-    "position": "ST",
+    "position": "RW",
     "rarity": "Winter Wildcards",
-    "club": "Newcastle Utd",
+    "club": "Manchester City",
     "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50529680.73e6963fffc29479c9669ed6b284498b765f9861b4b2b9d5c67b6e89b01f4189.webp",
-    "url": "https://www.fut.gg/players/198032-dan-burn/27-50529680/",
-    "eaId": 50529680,
-    "slug": "27-50529680",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84127316.e483f3331acc2e9de013a70606fbce8500c633b45f54331dedd85c7a3d32041f.webp",
+    "url": "https://www.fut.gg/players/241236-antoine-semenyo/27-84127316/",
+    "eaId": 84127316,
+    "slug": "27-84127316",
     "price": null
   },
   {
-    "name": "Eusébio",
+    "name": "Sullivan",
     "rating": 87,
-    "position": "ST",
-    "rarity": "Winter Wildcards ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100905815.1fe2ec3477c38a588f01ea6edc5413f87d95ce9eb6f31d3e365ead7dc4ea8f45.webp",
-    "url": "https://www.fut.gg/players/242519-eusebio/27-100905815/",
-    "eaId": 100905815,
-    "slug": "27-100905815",
+    "position": "RM",
+    "rarity": "Winter Wildcards Red",
+    "club": "Philadelphia",
+    "league": "Major League Soccer",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117514377.f75218c25d6e1b44f80d0ac130210ee06e63dcff8791844db8f9269a35650603.webp",
+    "url": "https://www.fut.gg/players/73865-cavan-sullivan/27-117514377/",
+    "eaId": 117514377,
+    "slug": "27-117514377",
     "price": null
   },
   {
@@ -221,6 +195,32 @@
     "price": null
   },
   {
+    "name": "Burn",
+    "rating": 88,
+    "position": "ST",
+    "rarity": "Winter Wildcards",
+    "club": "Newcastle Utd",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50529680.73e6963fffc29479c9669ed6b284498b765f9861b4b2b9d5c67b6e89b01f4189.webp",
+    "url": "https://www.fut.gg/players/198032-dan-burn/27-50529680/",
+    "eaId": 50529680,
+    "slug": "27-50529680",
+    "price": null
+  },
+  {
+    "name": "Eusébio",
+    "rating": 87,
+    "position": "ST",
+    "rarity": "Winter Wildcards ICON",
+    "club": "ICON",
+    "league": "Icons",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100905815.1fe2ec3477c38a588f01ea6edc5413f87d95ce9eb6f31d3e365ead7dc4ea8f45.webp",
+    "url": "https://www.fut.gg/players/242519-eusebio/27-100905815/",
+    "eaId": 100905815,
+    "slug": "27-100905815",
+    "price": null
+  },
+  {
     "name": "Casillas",
     "rating": 87,
     "position": "GK",
@@ -234,6 +234,19 @@
     "price": null
   },
   {
+    "name": "Estêvão",
+    "rating": 90,
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.2624961656cf11c2328fee5ca39fdd8645a7be9c29fde70bec389df5d2f539e0.webp",
+    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
+    "eaId": 50408335,
+    "slug": "27-50408335",
+    "price": null
+  },
+  {
     "name": "Álvaro Carreras",
     "rating": 81,
     "position": "LB",
@@ -244,19 +257,6 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-268889/",
     "eaId": 268889,
     "slug": "27-268889",
-    "price": null
-  },
-  {
-    "name": "Kanté",
-    "rating": 90,
-    "position": "CDM",
-    "rarity": "Winter Wildcards",
-    "club": "Fenerbahçe",
-    "league": "Trendyol Süper Lig",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50547562.16d62cc2c9a7a7a5be561b29599687bc649e96b3dafe8c335ba9d214f4534e20.webp",
-    "url": "https://www.fut.gg/players/215914-ngolo-kante/27-50547562/",
-    "eaId": 50547562,
-    "slug": "27-50547562",
     "price": null
   }
 ]
