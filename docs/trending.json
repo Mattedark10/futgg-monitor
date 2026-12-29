@@ -1,5 +1,18 @@
 [
   {
+    "name": "Barry",
+    "rating": 87,
+    "position": "ST",
+    "rarity": "Winter Wildcards Red",
+    "club": "Everton",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117716807.0d95f548622e4541d3b1f26fb82babd87fa13461d0642fbb39e4bd5473a9ab18.webp",
+    "url": "https://www.fut.gg/players/276295-thierno-barry/27-117716807/",
+    "eaId": 117716807,
+    "slug": "27-117716807",
+    "price": null
+  },
+  {
     "name": "Bellingham",
     "rating": 88,
     "position": "CM",
@@ -101,7 +114,7 @@
     "url": "https://www.fut.gg/players/176676-marcelo/27-84062756/",
     "eaId": 84062756,
     "slug": "27-84062756",
-    "price": 379000
+    "price": 391000
   },
   {
     "name": "Eusébio",
@@ -127,20 +140,7 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1032000
-  },
-  {
-    "name": "Álvaro Carreras",
-    "rating": 89,
-    "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 689000
+    "price": 1050000
   },
   {
     "name": "Dembélé",
@@ -153,20 +153,7 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 327000
-  },
-  {
-    "name": "Dumornay",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Winter Wildcards",
-    "club": "OL Lyonnes",
-    "league": "Arkema Première Ligue",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84151978.6887851432d29c4e2eafd20a99b31edee2c3304bbcd66d437a245b47f088afb4.webp",
-    "url": "https://www.fut.gg/players/265898-melchie-dumornay/27-84151978/",
-    "eaId": 84151978,
-    "slug": "27-84151978",
-    "price": 1491000
+    "price": 335000
   },
   {
     "name": "Burn",
@@ -182,6 +169,32 @@
     "price": null
   },
   {
+    "name": "Álvaro Carreras",
+    "rating": 89,
+    "position": "LB",
+    "rarity": "Thunderstruck",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
+    "eaId": 84154969,
+    "slug": "27-84154969",
+    "price": 730000
+  },
+  {
+    "name": "Dumornay",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "Winter Wildcards",
+    "club": "OL Lyonnes",
+    "league": "Arkema Première Ligue",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84151978.6887851432d29c4e2eafd20a99b31edee2c3304bbcd66d437a245b47f088afb4.webp",
+    "url": "https://www.fut.gg/players/265898-melchie-dumornay/27-84151978/",
+    "eaId": 84151978,
+    "slug": "27-84151978",
+    "price": 1462000
+  },
+  {
     "name": "de Jong",
     "rating": 91,
     "position": "CM",
@@ -192,7 +205,33 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 370000
+    "price": 366000
+  },
+  {
+    "name": "De Gea",
+    "rating": 87,
+    "position": "GK",
+    "rarity": "Star Performer",
+    "club": "ACF Fiorentina",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67301944.00e85ee7c3ba78d19c4dd02bc7f56bf30541c71ee91f1a7debcba9ed895d2d75.webp",
+    "url": "https://www.fut.gg/players/193080-de-gea/27-67301944/",
+    "eaId": 67301944,
+    "slug": "27-67301944",
+    "price": null
+  },
+  {
+    "name": "Malard",
+    "rating": 88,
+    "position": "LM",
+    "rarity": "Winter Wildcards",
+    "club": "Chelsea",
+    "league": "Barclays Women’s Super League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50590354.1ff294af764f9215e43b2ea61fd1e7d2aa8176e926cbfa0ad7a6edf3e578dfc5.webp",
+    "url": "https://www.fut.gg/players/258706-melvine-malard/27-50590354/",
+    "eaId": 50590354,
+    "slug": "27-50590354",
+    "price": null
   },
   {
     "name": "Casillas",
@@ -218,45 +257,6 @@
     "url": "https://www.fut.gg/players/268513-jairzinho/27-84154593/",
     "eaId": 84154593,
     "slug": "27-84154593",
-    "price": null
-  },
-  {
-    "name": "Malard",
-    "rating": 88,
-    "position": "LM",
-    "rarity": "Winter Wildcards",
-    "club": "Chelsea",
-    "league": "Barclays Women’s Super League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50590354.1ff294af764f9215e43b2ea61fd1e7d2aa8176e926cbfa0ad7a6edf3e578dfc5.webp",
-    "url": "https://www.fut.gg/players/258706-melvine-malard/27-50590354/",
-    "eaId": 50590354,
-    "slug": "27-50590354",
-    "price": null
-  },
-  {
-    "name": "De Gea",
-    "rating": 87,
-    "position": "GK",
-    "rarity": "Star Performer",
-    "club": "ACF Fiorentina",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67301944.00e85ee7c3ba78d19c4dd02bc7f56bf30541c71ee91f1a7debcba9ed895d2d75.webp",
-    "url": "https://www.fut.gg/players/193080-de-gea/27-67301944/",
-    "eaId": 67301944,
-    "slug": "27-67301944",
-    "price": null
-  },
-  {
-    "name": "Gerrard",
-    "rating": 91,
-    "position": "CM",
-    "rarity": "PL Barclaysmen ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83899823.acedc93f73d35e10b369e0684e9b9efb5b5809ef47bbb5aa57f92927f3720540.webp",
-    "url": "https://www.fut.gg/players/13743-steven-gerrard/27-83899823/",
-    "eaId": 83899823,
-    "slug": "27-83899823",
     "price": null
   }
 ]
