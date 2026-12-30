@@ -1,5 +1,122 @@
 [
   {
+    "name": "Víctor Muñoz",
+    "rating": 88,
+    "position": "LM",
+    "rarity": "Winter Wildcards Red",
+    "club": "Liverpool",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50407690.027d4a72fd1c33ab7eec1a8511b14fcb6d3754b2f6f4b3387086db2271547c4d.webp",
+    "url": "https://www.fut.gg/players/76042-victor-munoz-villanueva-victor-munoz/27-50407690/",
+    "eaId": 50407690,
+    "slug": "27-50407690",
+    "price": null
+  },
+  {
+    "name": "Rashford",
+    "rating": 85,
+    "position": "ST",
+    "rarity": "Team of the week",
+    "club": "Man Utd",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67340541.af53f2aa44a5408b94b59e2c7fef8fc41b742ea8681fb8ad77673ed8a4ba58d0.webp",
+    "url": "https://www.fut.gg/players/231677-marcus-rashford/27-67340541/",
+    "eaId": 67340541,
+    "slug": "27-67340541",
+    "price": null
+  },
+  {
+    "name": "Haaland",
+    "rating": 93,
+    "position": "ST",
+    "rarity": "Team of the week",
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-151234029.29ae94028ad6c848e27a6f0d899c4c3533abbf1b59842f8c6d358817bbd3ce58.webp",
+    "url": "https://www.fut.gg/players/239085-erling-haaland/27-151234029/",
+    "eaId": 151234029,
+    "slug": "27-151234029",
+    "price": 385000
+  },
+  {
+    "name": "Hinshelwood",
+    "rating": 85,
+    "position": "CAM",
+    "rarity": "Team of the week",
+    "club": "Brighton",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50608931.4023cb2f28ae7f7aa60760fc73564d54feed10dee04e2aad21b12921439463d8.webp",
+    "url": "https://www.fut.gg/players/277283-jack-hinshelwood/27-50608931/",
+    "eaId": 50608931,
+    "slug": "27-50608931",
+    "price": null
+  },
+  {
+    "name": "Palmer",
+    "rating": 86,
+    "position": "RM",
+    "rarity": "Team of the week",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84143614.f50ee74d7edcf20af79b9db8c40fee7f05d01ab568379fb82bfb65237ed825fb.webp",
+    "url": "https://www.fut.gg/players/257534-cole-palmer/27-84143614/",
+    "eaId": 84143614,
+    "slug": "27-84143614",
+    "price": null
+  },
+  {
+    "name": "Manzambi",
+    "rating": 83,
+    "position": "LM",
+    "rarity": "Team of the week",
+    "club": "Aston Villa",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67385558.26657079a57fdce90c758b168eca5b231e9ee9912b271a11a1d9fd0f144dff16.webp",
+    "url": "https://www.fut.gg/players/276694-johan-manzambi/27-67385558/",
+    "eaId": 67385558,
+    "slug": "27-67385558",
+    "price": null
+  },
+  {
+    "name": "Stanway",
+    "rating": 89,
+    "position": "CDM",
+    "rarity": "Winter Wildcards",
+    "club": "Arsenal",
+    "league": "Barclays Women’s Super League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117683916.c6c9d8fd52eb5a1815f4a157e436c59459dbb6c185ba7456e6b328dd753dd90f.webp",
+    "url": "https://www.fut.gg/players/243404-georgia-stanway/27-117683916/",
+    "eaId": 117683916,
+    "slug": "27-117683916",
+    "price": null
+  },
+  {
+    "name": "Gabriel Silva",
+    "rating": 82,
+    "position": "RM",
+    "rarity": "Team of the week",
+    "club": "SC Braga",
+    "league": "Liga Portugal",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84157212.b67cc35a35435750d04a711d41f07dc6e011e8eb515c6a88b64e64f77a56766b.webp",
+    "url": "https://www.fut.gg/players/271132-gabriel-silva-vieira-gabriel-silva/27-84157212/",
+    "eaId": 84157212,
+    "slug": "27-84157212",
+    "price": null
+  },
+  {
+    "name": "Estêvão",
+    "rating": 90,
+    "position": "RM",
+    "rarity": "Thunderstruck",
+    "club": "Chelsea",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.2624961656cf11c2328fee5ca39fdd8645a7be9c29fde70bec389df5d2f539e0.webp",
+    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
+    "eaId": 50408335,
+    "slug": "27-50408335",
+    "price": null
+  },
+  {
     "name": "Barry",
     "rating": 87,
     "position": "ST",
@@ -26,29 +143,16 @@
     "price": null
   },
   {
-    "name": "Stanway",
-    "rating": 89,
-    "position": "CDM",
-    "rarity": "Winter Wildcards",
-    "club": "Arsenal",
-    "league": "Barclays Women’s Super League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117683916.c6c9d8fd52eb5a1815f4a157e436c59459dbb6c185ba7456e6b328dd753dd90f.webp",
-    "url": "https://www.fut.gg/players/243404-georgia-stanway/27-117683916/",
-    "eaId": 117683916,
-    "slug": "27-117683916",
-    "price": null
-  },
-  {
-    "name": "Estêvão",
-    "rating": 90,
-    "position": "RM",
-    "rarity": "Thunderstruck",
-    "club": "Chelsea",
+    "name": "van Hecke",
+    "rating": 85,
+    "position": "CB",
+    "rarity": "Team of the week",
+    "club": "Spurs",
     "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50408335.2624961656cf11c2328fee5ca39fdd8645a7be9c29fde70bec389df5d2f539e0.webp",
-    "url": "https://www.fut.gg/players/76687-estevao-willian-almeida-estevao/27-50408335/",
-    "eaId": 50408335,
-    "slug": "27-50408335",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117699420.136e6706ec1d544ae25f57be0f45ec245f6211516ffbcc89449cc9c52b9278e9.webp",
+    "url": "https://www.fut.gg/players/258908-jan-paul-van-hecke/27-117699420/",
+    "eaId": 117699420,
+    "slug": "27-117699420",
     "price": null
   },
   {
@@ -78,19 +182,6 @@
     "price": null
   },
   {
-    "name": "Álvaro Carreras",
-    "rating": 81,
-    "position": "LB",
-    "rarity": "Rare",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-268889.72c406c9c350d8fd7c1fe3a68474f2a358b95dc796ff6303e66e821161fa59f7.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-268889/",
-    "eaId": 268889,
-    "slug": "27-268889",
-    "price": null
-  },
-  {
     "name": "Eusébio",
     "rating": 87,
     "position": "ST",
@@ -104,6 +195,19 @@
     "price": null
   },
   {
+    "name": "Álvaro Carreras",
+    "rating": 81,
+    "position": "LB",
+    "rarity": "Rare",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-268889.72c406c9c350d8fd7c1fe3a68474f2a358b95dc796ff6303e66e821161fa59f7.webp",
+    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-268889/",
+    "eaId": 268889,
+    "slug": "27-268889",
+    "price": null
+  },
+  {
     "name": "Marcelo",
     "rating": 90,
     "position": "CM",
@@ -114,7 +218,7 @@
     "url": "https://www.fut.gg/players/176676-marcelo/27-84062756/",
     "eaId": 84062756,
     "slug": "27-84062756",
-    "price": 385000
+    "price": 386000
   },
   {
     "name": "Mbappé",
@@ -127,7 +231,7 @@
     "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
     "eaId": 231747,
     "slug": "27-231747",
-    "price": 1065000
+    "price": 1069000
   },
   {
     "name": "Burn",
@@ -143,19 +247,6 @@
     "price": null
   },
   {
-    "name": "Bellingham",
-    "rating": 88,
-    "position": "CM",
-    "rarity": "Winter Wildcards Red",
-    "club": "Borussia Dortmund",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50602612.c015d504e451b6cce56b717b51a573e76ac74a9a5ec7a6c5dc12eb96d006ac40.webp",
-    "url": "https://www.fut.gg/players/270964-jobe-bellingham/27-50602612/",
-    "eaId": 50602612,
-    "slug": "27-50602612",
-    "price": null
-  },
-  {
     "name": "Dembélé",
     "rating": 90,
     "position": "ST",
@@ -166,97 +257,6 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 346000
-  },
-  {
-    "name": "Álvaro Carreras",
-    "rating": 89,
-    "position": "LB",
-    "rarity": "Thunderstruck",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154969.43d44fa6685c9f61f5d78ef9320c813fd7b33ac47f7a1472faf48206699efe12.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
-    "eaId": 84154969,
-    "slug": "27-84154969",
-    "price": 738000
-  },
-  {
-    "name": "Lamine Yamal",
-    "rating": 93,
-    "position": "RW",
-    "rarity": "Thunderstruck",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117718155.6da4c1babce60f9df2d6437d84d3eb9fa264131b6c76d8f54b049623c9b183d4.webp",
-    "url": "https://www.fut.gg/players/277643-lamine-yamal-lamine-yamal/27-117718155/",
-    "eaId": 117718155,
-    "slug": "27-117718155",
-    "price": 1901000
-  },
-  {
-    "name": "Yılmaz",
-    "rating": 87,
-    "position": "ST",
-    "rarity": "Star Performer",
-    "club": "Galatasaray",
-    "league": "Trendyol Süper Lig",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50594853.54433710e890a6f9d98dae4282d3ade7c9eafbb309facf8bbe46a21698881ba1.webp",
-    "url": "https://www.fut.gg/players/263205-baris-alper-yilmaz/27-50594853/",
-    "eaId": 50594853,
-    "slug": "27-50594853",
-    "price": 999000
-  },
-  {
-    "name": "Dumornay",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Winter Wildcards",
-    "club": "OL Lyonnes",
-    "league": "Arkema Première Ligue",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84151978.6887851432d29c4e2eafd20a99b31edee2c3304bbcd66d437a245b47f088afb4.webp",
-    "url": "https://www.fut.gg/players/265898-melchie-dumornay/27-84151978/",
-    "eaId": 84151978,
-    "slug": "27-84151978",
-    "price": 1425000
-  },
-  {
-    "name": "de Jong",
-    "rating": 91,
-    "position": "CM",
-    "rarity": "Thunderstruck",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50560350.f8e736c26d730f26e7caa402b38be20054cf83791d529e6549ccc92914524958.webp",
-    "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
-    "eaId": 50560350,
-    "slug": "27-50560350",
-    "price": 389000
-  },
-  {
-    "name": "Gerrard",
-    "rating": 91,
-    "position": "CM",
-    "rarity": "PL Barclaysmen ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83899823.acedc93f73d35e10b369e0684e9b9efb5b5809ef47bbb5aa57f92927f3720540.webp",
-    "url": "https://www.fut.gg/players/13743-steven-gerrard/27-83899823/",
-    "eaId": 83899823,
-    "slug": "27-83899823",
-    "price": null
-  },
-  {
-    "name": "Jairzinho",
-    "rating": 87,
-    "position": "RW",
-    "rarity": "Winter Wildcards ICON Red",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84154593.8ee9d342bc2170cf0b0aa98a545af416ac3e48a52fa58a07689506b15a6f7022.webp",
-    "url": "https://www.fut.gg/players/268513-jairzinho/27-84154593/",
-    "eaId": 84154593,
-    "slug": "27-84154593",
-    "price": null
+    "price": 340000
   }
 ]
