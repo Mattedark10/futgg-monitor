@@ -36,20 +36,7 @@
     "url": "https://www.fut.gg/players/239085-erling-haaland/27-151234029/",
     "eaId": 151234029,
     "slug": "27-151234029",
-    "price": 545000
-  },
-  {
-    "name": "Hinshelwood",
-    "rating": 85,
-    "position": "CAM",
-    "rarity": "Team of the week",
-    "club": "Brighton",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50608931.4023cb2f28ae7f7aa60760fc73564d54feed10dee04e2aad21b12921439463d8.webp",
-    "url": "https://www.fut.gg/players/277283-jack-hinshelwood/27-50608931/",
-    "eaId": 50608931,
-    "slug": "27-50608931",
-    "price": null
+    "price": 394000
   },
   {
     "name": "Palmer",
@@ -62,6 +49,19 @@
     "url": "https://www.fut.gg/players/257534-cole-palmer/27-84143614/",
     "eaId": 84143614,
     "slug": "27-84143614",
+    "price": null
+  },
+  {
+    "name": "Hinshelwood",
+    "rating": 85,
+    "position": "CAM",
+    "rarity": "Team of the week",
+    "club": "Brighton",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50608931.4023cb2f28ae7f7aa60760fc73564d54feed10dee04e2aad21b12921439463d8.webp",
+    "url": "https://www.fut.gg/players/277283-jack-hinshelwood/27-50608931/",
+    "eaId": 50608931,
+    "slug": "27-50608931",
     "price": null
   },
   {
@@ -169,32 +169,6 @@
     "price": null
   },
   {
-    "name": "Marchisio",
-    "rating": 89,
-    "position": "CM",
-    "rarity": "Winter Wildcards Hero Red",
-    "club": "HERO",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84059290.7dd17c3a664c7b17df4e32f9ebb2cc1cf88a75cdd0ac5a17b8591c873e7802b5.webp",
-    "url": "https://www.fut.gg/players/173210-claudio-marchisio/27-84059290/",
-    "eaId": 84059290,
-    "slug": "27-84059290",
-    "price": null
-  },
-  {
-    "name": "Barry",
-    "rating": 87,
-    "position": "ST",
-    "rarity": "Winter Wildcards Red",
-    "club": "Everton",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117716807.0d95f548622e4541d3b1f26fb82babd87fa13461d0642fbb39e4bd5473a9ab18.webp",
-    "url": "https://www.fut.gg/players/276295-thierno-barry/27-117716807/",
-    "eaId": 117716807,
-    "slug": "27-117716807",
-    "price": null
-  },
-  {
     "name": "Marcelo",
     "rating": 90,
     "position": "CM",
@@ -205,33 +179,20 @@
     "url": "https://www.fut.gg/players/176676-marcelo/27-84062756/",
     "eaId": 84062756,
     "slug": "27-84062756",
-    "price": 348000
+    "price": 364000
   },
   {
-    "name": "Álvaro Carreras",
-    "rating": 81,
-    "position": "LB",
-    "rarity": "Rare",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-268889.72c406c9c350d8fd7c1fe3a68474f2a358b95dc796ff6303e66e821161fa59f7.webp",
-    "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-268889/",
-    "eaId": 268889,
-    "slug": "27-268889",
+    "name": "Kamada",
+    "rating": 83,
+    "position": "CM",
+    "rarity": "Team of the week",
+    "club": "Crystal Palace",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50564378.5402f7676088b675ef7b084ed69b779253527ade03069a017f0024f64e029c1d.webp",
+    "url": "https://www.fut.gg/players/232730-daichi-kamada/27-50564378/",
+    "eaId": 50564378,
+    "slug": "27-50564378",
     "price": null
-  },
-  {
-    "name": "Mbappé",
-    "rating": 91,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
-    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
-    "eaId": 231747,
-    "slug": "27-231747",
-    "price": 1035000
   },
   {
     "name": "Luis Guilherme",
@@ -247,6 +208,32 @@
     "price": null
   },
   {
+    "name": "Marchisio",
+    "rating": 89,
+    "position": "CM",
+    "rarity": "Winter Wildcards Hero Red",
+    "club": "HERO",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84059290.7dd17c3a664c7b17df4e32f9ebb2cc1cf88a75cdd0ac5a17b8591c873e7802b5.webp",
+    "url": "https://www.fut.gg/players/173210-claudio-marchisio/27-84059290/",
+    "eaId": 84059290,
+    "slug": "27-84059290",
+    "price": null
+  },
+  {
+    "name": "Mbappé",
+    "rating": 91,
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
+    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
+    "eaId": 231747,
+    "slug": "27-231747",
+    "price": 1050000
+  },
+  {
     "name": "Kim Min Su",
     "rating": 82,
     "position": "CAM",
@@ -258,5 +245,18 @@
     "eaId": 67184301,
     "slug": "27-67184301",
     "price": null
+  },
+  {
+    "name": "Dembélé",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231443.67311458ebec2afebc5f4e102d3719e813d97b4a994445cffa173343331f927b.webp",
+    "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
+    "eaId": 231443,
+    "slug": "27-231443",
+    "price": 325000
   }
 ]
