@@ -39,19 +39,6 @@
     "price": null
   },
   {
-    "name": "Víctor Muñoz",
-    "rating": 88,
-    "position": "LM",
-    "rarity": "Winter Wildcards Red",
-    "club": "Liverpool",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50407690.027d4a72fd1c33ab7eec1a8511b14fcb6d3754b2f6f4b3387086db2271547c4d.webp",
-    "url": "https://www.fut.gg/players/76042-victor-munoz-villanueva-victor-munoz/27-50407690/",
-    "eaId": 50407690,
-    "slug": "27-50407690",
-    "price": null
-  },
-  {
     "name": "Eusébio",
     "rating": 87,
     "position": "ST",
@@ -75,7 +62,7 @@
     "url": "https://www.fut.gg/players/176676-marcelo/27-84062756/",
     "eaId": 84062756,
     "slug": "27-84062756",
-    "price": 327000
+    "price": 338000
   },
   {
     "name": "Koundé",
@@ -88,6 +75,19 @@
     "url": "https://www.fut.gg/players/241486-jules-kounde/27-50573134/",
     "eaId": 50573134,
     "slug": "27-50573134",
+    "price": null
+  },
+  {
+    "name": "Víctor Muñoz",
+    "rating": 88,
+    "position": "LM",
+    "rarity": "Winter Wildcards Red",
+    "club": "Liverpool",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50407690.027d4a72fd1c33ab7eec1a8511b14fcb6d3754b2f6f4b3387086db2271547c4d.webp",
+    "url": "https://www.fut.gg/players/76042-victor-munoz-villanueva-victor-munoz/27-50407690/",
+    "eaId": 50407690,
+    "slug": "27-50407690",
     "price": null
   },
   {
@@ -104,19 +104,6 @@
     "price": null
   },
   {
-    "name": "Rashford",
-    "rating": 85,
-    "position": "ST",
-    "rarity": "Team of the week",
-    "club": "Man Utd",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67340541.af53f2aa44a5408b94b59e2c7fef8fc41b742ea8681fb8ad77673ed8a4ba58d0.webp",
-    "url": "https://www.fut.gg/players/231677-marcus-rashford/27-67340541/",
-    "eaId": 67340541,
-    "slug": "27-67340541",
-    "price": null
-  },
-  {
     "name": "Dembélé",
     "rating": 90,
     "position": "ST",
@@ -127,7 +114,20 @@
     "url": "https://www.fut.gg/players/231443-ousmane-dembele/27-231443/",
     "eaId": 231443,
     "slug": "27-231443",
-    "price": 330000
+    "price": 325000
+  },
+  {
+    "name": "Mbappé",
+    "rating": 91,
+    "position": "ST",
+    "rarity": "Rare",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
+    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
+    "eaId": 231747,
+    "slug": "27-231747",
+    "price": 1080000
   },
   {
     "name": "Marchisio",
@@ -143,19 +143,6 @@
     "price": null
   },
   {
-    "name": "Mbappé",
-    "rating": 91,
-    "position": "ST",
-    "rarity": "Rare",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-231747.fd427fcf948ab38a69d74b43d5753b5deb00981076ed2339777256654a38f70f.webp",
-    "url": "https://www.fut.gg/players/231747-kylian-mbappe/27-231747/",
-    "eaId": 231747,
-    "slug": "27-231747",
-    "price": 1070000
-  },
-  {
     "name": "Lamine Yamal",
     "rating": 93,
     "position": "RW",
@@ -166,7 +153,7 @@
     "url": "https://www.fut.gg/players/277643-lamine-yamal-lamine-yamal/27-117718155/",
     "eaId": 117718155,
     "slug": "27-117718155",
-    "price": 1949000
+    "price": 1928000
   },
   {
     "name": "Álvaro Carreras",
@@ -179,7 +166,7 @@
     "url": "https://www.fut.gg/players/268889-alvaro-fernandez/27-84154969/",
     "eaId": 84154969,
     "slug": "27-84154969",
-    "price": 774000
+    "price": 781000
   },
   {
     "name": "de Jong",
@@ -192,7 +179,20 @@
     "url": "https://www.fut.gg/players/228702-frenkie-de-jong/27-50560350/",
     "eaId": 50560350,
     "slug": "27-50560350",
-    "price": 400000
+    "price": 396000
+  },
+  {
+    "name": "Dumornay",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "Winter Wildcards",
+    "club": "OL Lyonnes",
+    "league": "Arkema Première Ligue",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84151978.6887851432d29c4e2eafd20a99b31edee2c3304bbcd66d437a245b47f088afb4.webp",
+    "url": "https://www.fut.gg/players/265898-melchie-dumornay/27-84151978/",
+    "eaId": 84151978,
+    "slug": "27-84151978",
+    "price": 1174000
   },
   {
     "name": "Casillas",
@@ -205,6 +205,19 @@
     "url": "https://www.fut.gg/players/5479-casillas/27-100668775/",
     "eaId": 100668775,
     "slug": "27-100668775",
+    "price": null
+  },
+  {
+    "name": "Rashford",
+    "rating": 85,
+    "position": "ST",
+    "rarity": "Team of the week",
+    "club": "Man Utd",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67340541.af53f2aa44a5408b94b59e2c7fef8fc41b742ea8681fb8ad77673ed8a4ba58d0.webp",
+    "url": "https://www.fut.gg/players/231677-marcus-rashford/27-67340541/",
+    "eaId": 67340541,
+    "slug": "27-67340541",
     "price": null
   },
   {
@@ -221,32 +234,6 @@
     "price": null
   },
   {
-    "name": "Dumornay",
-    "rating": 90,
-    "position": "ST",
-    "rarity": "Winter Wildcards",
-    "club": "OL Lyonnes",
-    "league": "Arkema Première Ligue",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84151978.6887851432d29c4e2eafd20a99b31edee2c3304bbcd66d437a245b47f088afb4.webp",
-    "url": "https://www.fut.gg/players/265898-melchie-dumornay/27-84151978/",
-    "eaId": 84151978,
-    "slug": "27-84151978",
-    "price": 1234000
-  },
-  {
-    "name": "Gerrard",
-    "rating": 91,
-    "position": "CM",
-    "rarity": "PL Barclaysmen ICON",
-    "club": "ICON",
-    "league": "Icons",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-83899823.acedc93f73d35e10b369e0684e9b9efb5b5809ef47bbb5aa57f92927f3720540.webp",
-    "url": "https://www.fut.gg/players/13743-steven-gerrard/27-83899823/",
-    "eaId": 83899823,
-    "slug": "27-83899823",
-    "price": null
-  },
-  {
     "name": "Jairzinho",
     "rating": 87,
     "position": "RW",
@@ -257,6 +244,19 @@
     "url": "https://www.fut.gg/players/268513-jairzinho/27-84154593/",
     "eaId": 84154593,
     "slug": "27-84154593",
+    "price": null
+  },
+  {
+    "name": "Fernández",
+    "rating": 90,
+    "position": "CM",
+    "rarity": "Thunderstruck",
+    "club": "Manchester City",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-67355954.396f7fc9313d05fdaee8b078eb375ed247556efbfa1db79c1b7fac7bc702a61d.webp",
+    "url": "https://www.fut.gg/players/247090-enzo-fernandez/27-67355954/",
+    "eaId": 67355954,
+    "slug": "27-67355954",
     "price": null
   }
 ]
