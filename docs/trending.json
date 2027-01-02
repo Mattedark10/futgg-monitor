@@ -13,19 +13,6 @@
     "price": null
   },
   {
-    "name": "Raphinha",
-    "rating": 91,
-    "position": "ST",
-    "rarity": "Running Riot",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-201560011.3a5b0a9f7792ee06898571d646369311d0c567ffe1a316b5032fd8716d9fc89d.webp",
-    "url": "https://www.fut.gg/players/233419-raphinha/27-201560011/",
-    "eaId": 201560011,
-    "slug": "27-201560011",
-    "price": 9800000
-  },
-  {
     "name": "Groß",
     "rating": 90,
     "position": "CDM",
@@ -36,7 +23,20 @@
     "url": "https://www.fut.gg/players/190765-pascal-gross/27-100854061/",
     "eaId": 100854061,
     "slug": "27-100854061",
-    "price": 323000
+    "price": 390000
+  },
+  {
+    "name": "Raphinha",
+    "rating": 91,
+    "position": "ST",
+    "rarity": "Running Riot",
+    "club": "FC Barcelona",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-201560011.3a5b0a9f7792ee06898571d646369311d0c567ffe1a316b5032fd8716d9fc89d.webp",
+    "url": "https://www.fut.gg/players/233419-raphinha/27-201560011/",
+    "eaId": 201560011,
+    "slug": "27-201560011",
+    "price": 2499000
   },
   {
     "name": "Zabiri",
@@ -49,7 +49,33 @@
     "url": "https://www.fut.gg/players/74698-yassir-zabiri/27-134292426/",
     "eaId": 134292426,
     "slug": "27-134292426",
-    "price": 1000000
+    "price": 752000
+  },
+  {
+    "name": "Kimmich",
+    "rating": 89,
+    "position": "CDM",
+    "rarity": "Running Riot",
+    "club": "FC Bayern München",
+    "league": "Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50544270.e1500c8b6aec0c8f1d0f2e1d475390120ab40ce42da5b1c811c4df41129f1139.webp",
+    "url": "https://www.fut.gg/players/212622-joshua-kimmich/27-50544270/",
+    "eaId": 50544270,
+    "slug": "27-50544270",
+    "price": null
+  },
+  {
+    "name": "Salma Paralluelo",
+    "rating": 89,
+    "position": "LW",
+    "rarity": "Running Riot",
+    "club": "OL Lyonnes",
+    "league": "Arkema Première Ligue",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84155484.7dc5e9466f2217f2332241aa1269f8c0aec89d79d8d942552364d1567cd1c819.webp",
+    "url": "https://www.fut.gg/players/269404-salma-paralluelo/27-84155484/",
+    "eaId": 84155484,
+    "slug": "27-84155484",
+    "price": 1200000
   },
   {
     "name": "Güler",
@@ -78,19 +104,6 @@
     "price": null
   },
   {
-    "name": "Kimmich",
-    "rating": 89,
-    "position": "CDM",
-    "rarity": "Running Riot",
-    "club": "FC Bayern München",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50544270.e1500c8b6aec0c8f1d0f2e1d475390120ab40ce42da5b1c811c4df41129f1139.webp",
-    "url": "https://www.fut.gg/players/212622-joshua-kimmich/27-50544270/",
-    "eaId": 50544270,
-    "slug": "27-50544270",
-    "price": null
-  },
-  {
     "name": "Taylor",
     "rating": 86,
     "position": "CM",
@@ -101,19 +114,6 @@
     "url": "https://www.fut.gg/players/255009-kenneth-taylor/27-50586657/",
     "eaId": 50586657,
     "slug": "27-50586657",
-    "price": null
-  },
-  {
-    "name": "Scherhant",
-    "rating": 87,
-    "position": "LW",
-    "rarity": "Running Riot",
-    "club": "SC Freiburg",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117710217.9789f2bb5ceaca3673b1ac93ab729d42a3a20f7fedf632113f20b72810d53071.webp",
-    "url": "https://www.fut.gg/players/269705-derry-scherhant/27-117710217/",
-    "eaId": 117710217,
-    "slug": "27-117710217",
     "price": null
   },
   {
@@ -130,17 +130,17 @@
     "price": null
   },
   {
-    "name": "Salma Paralluelo",
-    "rating": 89,
+    "name": "Scherhant",
+    "rating": 87,
     "position": "LW",
     "rarity": "Running Riot",
-    "club": "OL Lyonnes",
-    "league": "Arkema Première Ligue",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84155484.7dc5e9466f2217f2332241aa1269f8c0aec89d79d8d942552364d1567cd1c819.webp",
-    "url": "https://www.fut.gg/players/269404-salma-paralluelo/27-84155484/",
-    "eaId": 84155484,
-    "slug": "27-84155484",
-    "price": 2700000
+    "club": "SC Freiburg",
+    "league": "Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117710217.9789f2bb5ceaca3673b1ac93ab729d42a3a20f7fedf632113f20b72810d53071.webp",
+    "url": "https://www.fut.gg/players/269705-derry-scherhant/27-117710217/",
+    "eaId": 117710217,
+    "slug": "27-117710217",
+    "price": null
   },
   {
     "name": "Malen",
@@ -166,7 +166,7 @@
     "url": "https://www.fut.gg/players/205431-niclas-fullkrug/27-100868727/",
     "eaId": 100868727,
     "slug": "27-100868727",
-    "price": 501000
+    "price": null
   },
   {
     "name": "Peddemors",
@@ -179,19 +179,6 @@
     "url": "https://www.fut.gg/players/76201-ella-peddemors/27-117516713/",
     "eaId": 117516713,
     "slug": "27-117516713",
-    "price": null
-  },
-  {
-    "name": "Marquinhos",
-    "rating": 90,
-    "position": "CB",
-    "rarity": "Running Riot",
-    "club": "PSG",
-    "league": "Ligue 1 McDonald's",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84093945.2b23b851efa593584ae29ea3eacc8b77e3cf3c26a6c7a28f26700237a44429cc.webp",
-    "url": "https://www.fut.gg/players/207865-marquinhos/27-84093945/",
-    "eaId": 84093945,
-    "slug": "27-84093945",
     "price": null
   },
   {
@@ -208,16 +195,16 @@
     "price": null
   },
   {
-    "name": "Rodríguez",
-    "rating": 87,
-    "position": "CAM",
-    "rarity": "Winter Wildcards Red",
-    "club": "Atl. Nacional",
-    "league": "Liga Colombia",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50530358.bb2e2c3a95463663ad5bc79565af0fefdcf651c6613ed7102ea922c50a6586c6.webp",
-    "url": "https://www.fut.gg/players/198710-james-rodriguez/27-50530358/",
-    "eaId": 50530358,
-    "slug": "27-50530358",
+    "name": "Marquinhos",
+    "rating": 90,
+    "position": "CB",
+    "rarity": "Running Riot",
+    "club": "PSG",
+    "league": "Ligue 1 McDonald's",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84093945.2b23b851efa593584ae29ea3eacc8b77e3cf3c26a6c7a28f26700237a44429cc.webp",
+    "url": "https://www.fut.gg/players/207865-marquinhos/27-84093945/",
+    "eaId": 84093945,
+    "slug": "27-84093945",
     "price": null
   },
   {
@@ -244,6 +231,19 @@
     "url": "https://www.fut.gg/players/270571-gabriel-sara/27-50602219/",
     "eaId": 50602219,
     "slug": "27-50602219",
+    "price": null
+  },
+  {
+    "name": "Konsa",
+    "rating": 88,
+    "position": "CB",
+    "rarity": "Running Riot",
+    "club": "Arsenal",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84113758.40a3c5237358c531d6850c3f6dc67f0b2cbb36969782b8d0c49a39e400c88500.webp",
+    "url": "https://www.fut.gg/players/227678-ezri-konsa/27-84113758/",
+    "eaId": 84113758,
+    "slug": "27-84113758",
     "price": null
   },
   {
