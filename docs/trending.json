@@ -23,20 +23,7 @@
     "url": "https://www.fut.gg/players/190765-pascal-gross/27-100854061/",
     "eaId": 100854061,
     "slug": "27-100854061",
-    "price": 390000
-  },
-  {
-    "name": "Raphinha",
-    "rating": 91,
-    "position": "ST",
-    "rarity": "Running Riot",
-    "club": "FC Barcelona",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-201560011.3a5b0a9f7792ee06898571d646369311d0c567ffe1a316b5032fd8716d9fc89d.webp",
-    "url": "https://www.fut.gg/players/233419-raphinha/27-201560011/",
-    "eaId": 201560011,
-    "slug": "27-201560011",
-    "price": 2499000
+    "price": 376000
   },
   {
     "name": "Zabiri",
@@ -49,7 +36,20 @@
     "url": "https://www.fut.gg/players/74698-yassir-zabiri/27-134292426/",
     "eaId": 134292426,
     "slug": "27-134292426",
-    "price": 752000
+    "price": 664000
+  },
+  {
+    "name": "Raphinha",
+    "rating": 91,
+    "position": "ST",
+    "rarity": "Running Riot",
+    "club": "FC Barcelona",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-201560011.3a5b0a9f7792ee06898571d646369311d0c567ffe1a316b5032fd8716d9fc89d.webp",
+    "url": "https://www.fut.gg/players/233419-raphinha/27-201560011/",
+    "eaId": 201560011,
+    "slug": "27-201560011",
+    "price": 2600000
   },
   {
     "name": "Kimmich",
@@ -75,20 +75,7 @@
     "url": "https://www.fut.gg/players/269404-salma-paralluelo/27-84155484/",
     "eaId": 84155484,
     "slug": "27-84155484",
-    "price": 1200000
-  },
-  {
-    "name": "Güler",
-    "rating": 87,
-    "position": "RM",
-    "rarity": "Running Riot",
-    "club": "Real Madrid",
-    "league": "LALIGA EA SPORTS",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-134482037.e2b746a63f616a60cccb70353d83372a3ac59e7451fe43a8b7009342985f5016.webp",
-    "url": "https://www.fut.gg/players/264309-arda-guler/27-134482037/",
-    "eaId": 134482037,
-    "slug": "27-134482037",
-    "price": null
+    "price": 1221000
   },
   {
     "name": "Wirtz",
@@ -117,6 +104,19 @@
     "price": null
   },
   {
+    "name": "Güler",
+    "rating": 87,
+    "position": "RM",
+    "rarity": "Running Riot",
+    "club": "Real Madrid",
+    "league": "LALIGA EA SPORTS",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-134482037.e2b746a63f616a60cccb70353d83372a3ac59e7451fe43a8b7009342985f5016.webp",
+    "url": "https://www.fut.gg/players/264309-arda-guler/27-134482037/",
+    "eaId": 134482037,
+    "slug": "27-134482037",
+    "price": null
+  },
+  {
     "name": "Anderson",
     "rating": 88,
     "position": "CDM",
@@ -130,19 +130,6 @@
     "price": null
   },
   {
-    "name": "Scherhant",
-    "rating": 87,
-    "position": "LW",
-    "rarity": "Running Riot",
-    "club": "SC Freiburg",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117710217.9789f2bb5ceaca3673b1ac93ab729d42a3a20f7fedf632113f20b72810d53071.webp",
-    "url": "https://www.fut.gg/players/269705-derry-scherhant/27-117710217/",
-    "eaId": 117710217,
-    "slug": "27-117710217",
-    "price": null
-  },
-  {
     "name": "Malen",
     "rating": 89,
     "position": "ST",
@@ -153,19 +140,19 @@
     "url": "https://www.fut.gg/players/231447-donyell-malen/27-151226391/",
     "eaId": 151226391,
     "slug": "27-151226391",
-    "price": null
+    "price": 320000
   },
   {
-    "name": "Füllkrug",
-    "rating": 90,
-    "position": "ST",
+    "name": "Scherhant",
+    "rating": 87,
+    "position": "LW",
     "rarity": "Running Riot",
-    "club": "SV Werder Bremen",
+    "club": "SC Freiburg",
     "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100868727.99691c7b1836f72233308f7da29055dbc2ce03f41d52dcb3389aadb5f6fcd5f2.webp",
-    "url": "https://www.fut.gg/players/205431-niclas-fullkrug/27-100868727/",
-    "eaId": 100868727,
-    "slug": "27-100868727",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117710217.9789f2bb5ceaca3673b1ac93ab729d42a3a20f7fedf632113f20b72810d53071.webp",
+    "url": "https://www.fut.gg/players/269705-derry-scherhant/27-117710217/",
+    "eaId": 117710217,
+    "slug": "27-117710217",
     "price": null
   },
   {
@@ -195,6 +182,19 @@
     "price": null
   },
   {
+    "name": "Füllkrug",
+    "rating": 90,
+    "position": "ST",
+    "rarity": "Running Riot",
+    "club": "SV Werder Bremen",
+    "league": "Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-100868727.99691c7b1836f72233308f7da29055dbc2ce03f41d52dcb3389aadb5f6fcd5f2.webp",
+    "url": "https://www.fut.gg/players/205431-niclas-fullkrug/27-100868727/",
+    "eaId": 100868727,
+    "slug": "27-100868727",
+    "price": null
+  },
+  {
     "name": "Marquinhos",
     "rating": 90,
     "position": "CB",
@@ -221,19 +221,6 @@
     "price": null
   },
   {
-    "name": "Gabriel Sara",
-    "rating": 86,
-    "position": "CM",
-    "rarity": "Running Riot",
-    "club": "Galatasaray",
-    "league": "Trendyol Süper Lig",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50602219.4cbcd28a9dfbf0298cbdd5c02831a3ff59d74d3e0cf527312bd0877f2b432e75.webp",
-    "url": "https://www.fut.gg/players/270571-gabriel-sara/27-50602219/",
-    "eaId": 50602219,
-    "slug": "27-50602219",
-    "price": null
-  },
-  {
     "name": "Konsa",
     "rating": 88,
     "position": "CB",
@@ -244,6 +231,19 @@
     "url": "https://www.fut.gg/players/227678-ezri-konsa/27-84113758/",
     "eaId": 84113758,
     "slug": "27-84113758",
+    "price": null
+  },
+  {
+    "name": "Gabriel Sara",
+    "rating": 86,
+    "position": "CM",
+    "rarity": "Running Riot",
+    "club": "Galatasaray",
+    "league": "Trendyol Süper Lig",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50602219.4cbcd28a9dfbf0298cbdd5c02831a3ff59d74d3e0cf527312bd0877f2b432e75.webp",
+    "url": "https://www.fut.gg/players/270571-gabriel-sara/27-50602219/",
+    "eaId": 50602219,
+    "slug": "27-50602219",
     "price": null
   },
   {
