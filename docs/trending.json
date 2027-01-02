@@ -23,7 +23,7 @@
     "url": "https://www.fut.gg/players/190765-pascal-gross/27-100854061/",
     "eaId": 100854061,
     "slug": "27-100854061",
-    "price": 376000
+    "price": 444000
   },
   {
     "name": "Zabiri",
@@ -36,7 +36,7 @@
     "url": "https://www.fut.gg/players/74698-yassir-zabiri/27-134292426/",
     "eaId": 134292426,
     "slug": "27-134292426",
-    "price": 664000
+    "price": 711000
   },
   {
     "name": "Raphinha",
@@ -49,7 +49,7 @@
     "url": "https://www.fut.gg/players/233419-raphinha/27-201560011/",
     "eaId": 201560011,
     "slug": "27-201560011",
-    "price": 2600000
+    "price": 2241000
   },
   {
     "name": "Kimmich",
@@ -75,20 +75,7 @@
     "url": "https://www.fut.gg/players/269404-salma-paralluelo/27-84155484/",
     "eaId": 84155484,
     "slug": "27-84155484",
-    "price": 1221000
-  },
-  {
-    "name": "Wirtz",
-    "rating": 89,
-    "position": "CAM",
-    "rarity": "Running Riot",
-    "club": "Liverpool",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-134474358.dcd112d9432f6a1796fa9e096a465e7a36602045f758e0d6899a8d1002ad1d41.webp",
-    "url": "https://www.fut.gg/players/256630-florian-wirtz/27-134474358/",
-    "eaId": 134474358,
-    "slug": "27-134474358",
-    "price": null
+    "price": 1320000
   },
   {
     "name": "Taylor",
@@ -101,6 +88,19 @@
     "url": "https://www.fut.gg/players/255009-kenneth-taylor/27-50586657/",
     "eaId": 50586657,
     "slug": "27-50586657",
+    "price": null
+  },
+  {
+    "name": "Wirtz",
+    "rating": 89,
+    "position": "CAM",
+    "rarity": "Running Riot",
+    "club": "Liverpool",
+    "league": "Premier League",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-134474358.dcd112d9432f6a1796fa9e096a465e7a36602045f758e0d6899a8d1002ad1d41.webp",
+    "url": "https://www.fut.gg/players/256630-florian-wirtz/27-134474358/",
+    "eaId": 134474358,
+    "slug": "27-134474358",
     "price": null
   },
   {
@@ -130,32 +130,6 @@
     "price": null
   },
   {
-    "name": "Malen",
-    "rating": 89,
-    "position": "ST",
-    "rarity": "Running Riot",
-    "club": "AS Roma",
-    "league": "Serie A Enilive",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-151226391.fc9bd4845c5a90d39212fb50a0f41114000ce9867d8f459d601f3254856c1c07.webp",
-    "url": "https://www.fut.gg/players/231447-donyell-malen/27-151226391/",
-    "eaId": 151226391,
-    "slug": "27-151226391",
-    "price": 320000
-  },
-  {
-    "name": "Scherhant",
-    "rating": 87,
-    "position": "LW",
-    "rarity": "Running Riot",
-    "club": "SC Freiburg",
-    "league": "Bundesliga",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117710217.9789f2bb5ceaca3673b1ac93ab729d42a3a20f7fedf632113f20b72810d53071.webp",
-    "url": "https://www.fut.gg/players/269705-derry-scherhant/27-117710217/",
-    "eaId": 117710217,
-    "slug": "27-117710217",
-    "price": null
-  },
-  {
     "name": "Peddemors",
     "rating": 88,
     "position": "CM",
@@ -167,6 +141,19 @@
     "eaId": 117516713,
     "slug": "27-117516713",
     "price": null
+  },
+  {
+    "name": "Malen",
+    "rating": 89,
+    "position": "ST",
+    "rarity": "Running Riot",
+    "club": "AS Roma",
+    "league": "Serie A Enilive",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-151226391.fc9bd4845c5a90d39212fb50a0f41114000ce9867d8f459d601f3254856c1c07.webp",
+    "url": "https://www.fut.gg/players/231447-donyell-malen/27-151226391/",
+    "eaId": 151226391,
+    "slug": "27-151226391",
+    "price": 361000
   },
   {
     "name": "Hasegawa",
@@ -182,6 +169,19 @@
     "price": null
   },
   {
+    "name": "Scherhant",
+    "rating": 87,
+    "position": "LW",
+    "rarity": "Running Riot",
+    "club": "SC Freiburg",
+    "league": "Bundesliga",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117710217.9789f2bb5ceaca3673b1ac93ab729d42a3a20f7fedf632113f20b72810d53071.webp",
+    "url": "https://www.fut.gg/players/269705-derry-scherhant/27-117710217/",
+    "eaId": 117710217,
+    "slug": "27-117710217",
+    "price": null
+  },
+  {
     "name": "Füllkrug",
     "rating": 90,
     "position": "ST",
@@ -192,7 +192,7 @@
     "url": "https://www.fut.gg/players/205431-niclas-fullkrug/27-100868727/",
     "eaId": 100868727,
     "slug": "27-100868727",
-    "price": null
+    "price": 392000
   },
   {
     "name": "Marquinhos",
@@ -205,19 +205,6 @@
     "url": "https://www.fut.gg/players/207865-marquinhos/27-84093945/",
     "eaId": 84093945,
     "slug": "27-84093945",
-    "price": null
-  },
-  {
-    "name": "Orban",
-    "rating": 88,
-    "position": "ST",
-    "rarity": "Running Riot",
-    "club": "Amed",
-    "league": "Trendyol Süper Lig",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84159644.acee482e93b216419ae7d81c6a2eff31208ad7f729ecca07bb0affb4252f1605.webp",
-    "url": "https://www.fut.gg/players/273564-gift-emmanuel-orban/27-84159644/",
-    "eaId": 84159644,
-    "slug": "27-84159644",
     "price": null
   },
   {
@@ -234,6 +221,19 @@
     "price": null
   },
   {
+    "name": "Orban",
+    "rating": 88,
+    "position": "ST",
+    "rarity": "Running Riot",
+    "club": "Amed",
+    "league": "Trendyol Süper Lig",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-84159644.acee482e93b216419ae7d81c6a2eff31208ad7f729ecca07bb0affb4252f1605.webp",
+    "url": "https://www.fut.gg/players/273564-gift-emmanuel-orban/27-84159644/",
+    "eaId": 84159644,
+    "slug": "27-84159644",
+    "price": null
+  },
+  {
     "name": "Gabriel Sara",
     "rating": 86,
     "position": "CM",
@@ -247,16 +247,16 @@
     "price": null
   },
   {
-    "name": "Trafford",
-    "rating": 86,
-    "position": "GK",
+    "name": "Schröder",
+    "rating": 88,
+    "position": "ST",
     "rarity": "Running Riot",
-    "club": "Leeds United",
-    "league": "Premier League",
-    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-50594711.b97b1911a6d5083f6a515d52aa6ef584f0cc0eb38363702ffdf3881607f20be9.webp",
-    "url": "https://www.fut.gg/players/263063-james-trafford/27-50594711/",
-    "eaId": 50594711,
-    "slug": "27-50594711",
+    "club": "Real Madrid",
+    "league": "Liga F",
+    "img": "https://game-assets.fut.gg/cdn-cgi/image/quality=85,format=auto,width=300/2027/futgg-player-item-card/27-117525784.e855e792cd7d9e002120c79a99a8551fec8a72640c41b80b72be70f2c156a1d0.webp",
+    "url": "https://www.fut.gg/players/85272-felicia-schroder/27-117525784/",
+    "eaId": 117525784,
+    "slug": "27-117525784",
     "price": null
   }
 ]
